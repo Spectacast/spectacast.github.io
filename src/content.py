@@ -14,7 +14,6 @@ VALUES = {
         'REFUND_DAYS': '14',
         'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '€ 0.10',
-        'MIC_PRIVACY_URL': '<a href="https://regiamic.com/privacy/">regiamic.com/privacy</a>',
     },
     'de': {
         'SELLER': 'Spectacast',
@@ -26,7 +25,6 @@ VALUES = {
         'REFUND_DAYS': '14',
         'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '0,10 €',
-        'MIC_PRIVACY_URL': '<a href="https://regiamic.com/privacy/">regiamic.com/privacy</a>',
     },
     'es': {
         'SELLER': 'Spectacast',
@@ -38,7 +36,6 @@ VALUES = {
         'REFUND_DAYS': '14',
         'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '0,10 €',
-        'MIC_PRIVACY_URL': '<a href="https://regiamic.com/privacy/">regiamic.com/privacy</a>',
     },
     'it': {
         'SELLER': 'Spectacast',
@@ -50,7 +47,6 @@ VALUES = {
         'REFUND_DAYS': '14',
         'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '€ 0,10',
-        'MIC_PRIVACY_URL': '<a href="https://regiamic.com/privacy/">regiamic.com/privacy</a>',
     },
 }
 

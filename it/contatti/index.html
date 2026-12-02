@@ -39,6 +39,24 @@
 <h1>Contatti</h1>
 <p class="lede">Raccontaci il tuo evento, o chiedi aiuto per uno che è in corso. Ogni indirizzo qui sotto arriva direttamente alla persona giusta.</p>
 </header>
+<form class="c-form" id="write" data-contact lang="it" hidden
+  data-sending="Invio in corso…" data-many="Oggi da qui sono arrivati troppi messaggi. Scrivi a" data-fallback="Questa pagina non è riuscita a inviare il messaggio. Invialo dal tuo programma di posta:" data-open="Apri il mio programma di posta" data-subject="Spectacast">
+  <h2>Scrivici</h2>
+  <div class="c-fields">
+    <label class="sc-field wide"><span>Di cosa si tratta?</span><select class="sc-select" name="topic"><option value="demo" data-to="info@spectacast.com">Una demo o un preventivo</option><option value="support" data-to="support@spectacast.com">Aiuto con Spectacast</option><option value="billing" data-to="billing@spectacast.com">Un ordine o una fattura</option><option value="privacy" data-to="privacy@spectacast.com">Privacy e dati</option></select></label>
+    <label class="sc-field"><span>Il tuo nome</span><input class="sc-input" name="name" required maxlength="200" autocomplete="name"></label>
+    <label class="sc-field"><span>Email</span><input class="sc-input" type="email" name="email" required maxlength="254" autocomplete="email"></label>
+    <label class="sc-field wide"><span>Organizzazione <small>facoltativo</small></span><input class="sc-input" name="company" maxlength="200" autocomplete="organization"></label>
+    <label class="sc-field for-demo"><span>Numero di sale <small>facoltativo</small></span><input class="sc-input" name="halls" maxlength="60" inputmode="numeric"></label>
+    <label class="sc-field for-demo"><span>Data dell&#x27;evento <small>facoltativo</small></span><input class="sc-input" name="date" maxlength="60"></label>
+    <label class="sc-field wide"><span>Messaggio</span><textarea class="sc-textarea" name="message" required maxlength="4000" rows="6" aria-describedby="c-hint"></textarea>
+      <span class="sc-hint for-demo" id="c-hint">Per una demo, di&#x27; cosa deve fare ogni sala: relatori remoti, telefoni come microfoni, traduzione, badge agli ingressi.</span></label>
+    <label class="c-trap" aria-hidden="true"><span>Lascia vuoto questo campo</span><input name="website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <p class="c-note">Usiamo quello che scrivi solo per risponderti. Il messaggio ci arriva via email e non viene conservato sul sito. <a href="/it/privacy/">Privacy</a></p>
+  <p class="c-send"><button class="sc-btn sc-btn--primary" type="submit">Invia il messaggio</button><span class="c-status" role="status" aria-live="polite"></span></p>
+  <div class="c-done" hidden tabindex="-1"><h2>Grazie. Il tuo messaggio è in arrivo.</h2><p>Ti rispondiamo via email, all&#x27;indirizzo che hai indicato.</p></div>
+</form>
 <div class="c-grid">
 <section class="c-card">
 <h2>Vendite e demo</h2>

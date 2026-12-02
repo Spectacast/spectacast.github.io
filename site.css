@@ -255,6 +255,21 @@ mark.todo {
 .eyebrow { font: 600 13px/1.3 var(--sc-font); letter-spacing: 0.12em; text-transform: uppercase; color: var(--sc-muted); margin: 0; }
 .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 40px; }
 .cta-row .sc-btn { height: 46px; padding: 0 22px; font-size: 16px; text-decoration: none; border-radius: 999px; }
+/* The overview film: a play button beside the other two, and the box it plays in. */
+.film-btn { display: inline-flex; align-items: center; gap: 10px; height: 46px; padding: 0 10px 0 4px; border-radius: 999px; color: var(--sc-ink); font-size: 16px; font-weight: 600; white-space: nowrap; }
+.sc .film-btn { text-decoration: none; }
+.film-btn i { position: relative; flex: none; width: 34px; height: 34px; border-radius: 50%; border: 1.5px solid currentColor; transition: background 0.2s, color 0.2s; }
+.film-btn i::after { content: ""; position: absolute; left: 13px; top: 10px; border-left: 10px solid currentColor; border-top: 6px solid transparent; border-bottom: 6px solid transparent; }
+.film-btn small { font-size: 13px; font-weight: 500; color: var(--sc-muted); }
+.film-btn:hover i { background: var(--sc-ink); color: var(--sc-bg); }
+.film-btn:focus-visible { outline: none; box-shadow: var(--sc-focus); }
+.home .hero .film-btn { height: 52px; font-size: 17px; }
+.film-box { width: min(1280px, 94vw); max-width: none; max-height: none; padding: 0; border: 0; border-radius: 16px; background: #0c0d10; overflow: visible; }
+.film-box::backdrop { background: rgba(8, 9, 11, 0.86); }
+.film-box video { display: block; width: 100%; height: auto; max-height: 84vh; aspect-ratio: 16 / 9; border-radius: 16px; background: #0c0d10; }
+.film-x { position: absolute; right: 0; top: -52px; width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid #f4f1ea; background: none; color: #f4f1ea; font: 400 24px/1 var(--sc-font); cursor: pointer; }
+.film-x:hover { background: #f4f1ea; color: #0c0d10; }
+.film-x:focus-visible { outline: none; box-shadow: 0 0 0 3px rgba(244, 241, 234, 0.5); }
 .ticks { list-style: none; margin: 0; padding: 0; }
 .ticks li { position: relative; padding: 5px 0 5px 26px; }
 .ticks li::before { content: "✓"; position: absolute; left: 0; color: var(--sc-ok); font-weight: 700; }
@@ -652,6 +667,29 @@ mark.todo {
 .info .p-text th, .info .p-text td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--sc-line); min-width: 9em; }
 .info .p-text th { font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sc-muted); }
 .info .p-text tr:last-child td { border-bottom: 0; }
+/* The contact form: shown once site.js is there to send it (it takes off "hidden"). */
+.c-form { margin: 0 0 24px; padding: 36px; background: var(--sc-surface); border: 1px solid var(--sc-line); border-radius: 20px; }
+.sc .c-form h2 { font-size: clamp(26px, 3vw, 34px); font-weight: 800; letter-spacing: -0.03em; margin: 0 0 24px; }
+.c-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 20px; }
+.c-fields .wide { grid-column: 1 / -1; }
+.c-form .sc-field { font-size: 15px; gap: 8px; }
+.c-form .sc-field small { font-weight: 400; font-size: 13px; color: var(--sc-muted); }
+.c-form .sc-input, .c-form .sc-select, .c-form .sc-textarea { font-size: 16px; height: 48px; padding: 0 14px; border-radius: 10px; background: var(--sc-bg); }
+.c-form .sc-textarea { height: auto; min-height: 150px; padding: 12px 14px; line-height: 1.5; }
+.c-form .sc-hint { font-size: 14px; font-weight: 400; }
+.c-form:not([data-topic="demo"]) .for-demo { display: none; }
+/* A field no person sees or reaches: what fills it in is a robot. */
+.c-trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.c-note { margin: 20px 0 0; font-size: 14px; color: var(--sc-muted); max-width: 70ch; }
+.c-send { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: 20px 0 0; }
+.c-send .sc-btn { height: 52px; padding: 0 28px; font-size: 17px; border-radius: 999px; }
+.c-send .sc-btn[disabled] { opacity: 0.6; cursor: default; }
+.c-status { font-size: 15px; color: var(--sc-ink); max-width: 60ch; }
+.c-status a { font-weight: 600; }
+.c-done:focus { outline: none; }
+.sc .c-done h2 { margin: 0 0 8px; }
+.c-done p { margin: 0; color: var(--sc-muted); font-size: 18px; }
+.c-form.sent > :not(.c-done) { display: none; }
 .c-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
 .c-card {
   display: flex; flex-direction: column; padding: 32px 36px;
@@ -684,6 +722,8 @@ mark.todo {
   .guide td:first-child code { white-space: normal; overflow-wrap: anywhere; }
   .guide td + td { color: var(--sc-ink); }
   .c-card { padding: 24px; }
+  .c-form { padding: 24px; }
+  .c-fields { grid-template-columns: minmax(0, 1fr); }
 }
 .in-plans {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 24px 0 0;

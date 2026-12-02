@@ -20,6 +20,9 @@ python3 src/build.py --check
   `{{phone:name|alt}}`, `{{plans:Director,Show}}` and `{{cta}}`.
 - `tools/screenshots/run.sh ../pass ../director ../translator ../meet`: retakes the screenshots from the apps' own code with an invented
   Demo Congress 2027 (see the comments in each script).
+- `tools/film/make.py` and `tools/film/record.js`: the overview film behind the "Watch the film" button
+  (`img/film/overview-<lang>.mp4`), made from the venue picture and its texts. Record it again when those change;
+  how is at the top of `make.py`.
 - `src/content.py`: seller details, plans, prices and VAT.
 - `src/build.py`: the shared header and footer, the page list, and `LAUNCHED`, which shows the sign-in,
   free trial and download buttons only from the 1.0 launch.

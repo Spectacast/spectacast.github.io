@@ -2,7 +2,7 @@
 
 Última actualización: {{date}}
 
-Esta política explica qué datos personales trata Spectacast, por qué y qué derechos tienes. Abarca el sitio web spectacast.com, la cuenta de cliente de Spectacast, Spectacast Pass, Spectacast Translator y la comprobación de la licencia en Spectacast Director, Meet y Mic. La aplicación para teléfono Spectacast Mic tiene su propia política breve, enlazada al final.
+Esta política explica qué datos personales trata Spectacast, por qué y qué derechos tienes. Abarca el sitio web spectacast.com, la cuenta de cliente de Spectacast, Spectacast Pass, Spectacast Translator y la comprobación de la licencia en Spectacast Director, Meet y Mic. Lo que hace la aplicación para teléfono Spectacast Mic con tu voz está en el apartado 11.
 
 ## Quiénes somos
 
@@ -98,4 +98,49 @@ Spectacast es una herramienta para organizar eventos. No está dirigida a menore
 
 Si esta política cambia, publicamos aquí la nueva versión con una nueva fecha y avisamos a los clientes por correo electrónico cuando el cambio es importante.
 
-La política de privacidad de la aplicación para teléfono Spectacast Mic: {{MIC_PRIVACY_URL}}.
+## 11. La aplicación para teléfono Spectacast Mic
+
+Spectacast Mic convierte un teléfono en un micrófono para un ordenador de la misma red en el que funciona Spectacast Mic.
+
+**En resumen: tu voz va directamente de tu teléfono al ordenador que eliges, por tu red local, y a ningún servidor.** No hay cuenta, ni publicidad, ni seguimiento. Nunca recibimos tu voz ni ningún dato sobre ti.
+
+### Qué envía la aplicación al ordenador
+
+Solo mientras estás en un canal, y solo al ordenador de ese canal:
+
+- **Tu voz**, en directo, mientras tu micrófono está activado. La aplicación no la graba. El ordenador la reproduce en un micrófono que sus programas (Zoom, Teams, OBS y otros) pueden usar; lo que hagan con ella depende de sus propias condiciones y de quien gestiona el ordenador.
+- **El nombre que eliges** en los ajustes (hasta que elijas uno, el modelo de tu teléfono). El ordenador lo muestra a quien lo gestiona y a los demás teléfonos del canal.
+- **Un número aleatorio** creado al instalar la aplicación, para que el ordenador reconozca tu teléfono después del emparejamiento.
+- **El estado de la conexión**, para que quien gestiona el ordenador vea por qué una voz se entrecorta: intensidad de la señal, banda, canal y velocidad de la wifi, cuántas veces el teléfono pasa a otro punto de acceso, pérdida de paquetes y retardo, y si la pantalla está apagada o el ahorro de batería activado.
+
+El ordenador también ve la dirección de tu teléfono en la red, como cualquier dispositivo al que te conectas.
+
+### Qué no recoge la aplicación
+
+Tu ubicación, tus contactos, archivos o fotos, el nombre de tu red wifi, ni cómo usas la aplicación. La aplicación no contiene código de analítica, de informes de fallos ni de publicidad.
+
+### Cifrado
+
+La primera vez que te unes a un ordenador, emparejas el teléfono con un código que el ordenador muestra. Desde entonces, todo lo que pasa entre tu teléfono y ese ordenador va cifrado (intercambio de claves X25519, XChaCha20-Poly1305), con claves que solo tienen tu teléfono y el ordenador. Quien gestiona un ordenador puede desactivar el emparejamiento para un canal; tu voz hacia ese ordenador viaja entonces sin cifrar por la red local.
+
+### Lectura del código de emparejamiento
+
+En un iPhone o iPad, la aplicación lee el código QR con la cámara, después de pedirte permiso, y la imagen nunca sale del teléfono.
+
+En Android, si escaneas el código QR en lugar de escribir el código, la lectura la hacen los servicios de Google Play, sin que la aplicación tenga acceso a tu cámara. Google puede recoger datos de diagnóstico sobre la lectura, como se describe en la [información sobre datos de ML Kit](https://developers.google.com/ml-kit/android-data-disclosure) y en la [política de privacidad](https://policies.google.com/privacy?hl=es) de Google. Si escribes el código, lo evitas.
+
+### Qué se queda en tu teléfono
+
+Tus ajustes, tu nombre, la última dirección que escribiste y las claves de emparejamiento.
+
+En Android están protegidos con una clave del almacenamiento seguro de Android y no se guardan en la nube. Al desinstalar la aplicación se borran.
+
+En un iPhone o iPad, las claves de emparejamiento están en el llavero solo de este dispositivo: no están en ninguna copia de seguridad ni en ningún otro dispositivo. Los ajustes, el nombre y la dirección forman parte de la copia de seguridad del teléfono, como los ajustes de cualquier aplicación. Al eliminar la aplicación se borran los ajustes; iOS puede conservar las claves, que no sirven sin el ordenador que tiene la otra mitad.
+
+### En el ordenador
+
+El ordenador lo gestiona quien creó el canal, por ejemplo tu organización o el evento, no nosotros. Guarda el nombre de tu teléfono, su número y la clave de emparejamiento, para que no tengas que emparejarlo de nuevo, y un registro de la calidad de la conexión que empieza de cero cada vez que se inicia Spectacast Mic. No guarda tu voz. Quien gestiona el ordenador puede quitar tu teléfono de los emparejados.
+
+### Tus derechos
+
+Como no tenemos datos tuyos procedentes de la aplicación, no hay nada que podamos entregarte ni borrar; tus datos en un ordenador están en manos de quien lo gestiona. Si tienes preguntas, escribe a {{PRIVACY_EMAIL}}.
