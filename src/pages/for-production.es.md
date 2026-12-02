@@ -41,7 +41,7 @@ Spectacast Mic convierte cada teléfono en una entrada de audio en el PC de sala
 
 ## En la red del propio recinto
 
-Director habla con los PC de sala por la red local, así que el evento sigue aunque falle internet. La página de la flota muestra de un vistazo el PC, la reunión y la salida de cada sala, y una sala nueva es una copia más de un panel, no un diseño nuevo.
+Director habla con los PC de sala por la red local, así que el evento sigue aunque falle internet. La página de la flota muestra de un vistazo el PC, la reunión y la salida de cada sala, y una sala nueva es una copia más, no un diseño nuevo.
 
 ## Para un solo trabajo o para todo el año
 

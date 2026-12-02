@@ -18,7 +18,7 @@ Nadie tiene que ir pasando un micrófono. Con la app gratuita Spectacast Mic, un
 
 ## Dos idiomas en una misma reunión
 
-Spectacast Translator escucha a quien habla y lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que puedas comprobarla.
+Spectacast Translator escucha a quien habla, y una voz de IA lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que puedas comprobarla.
 
 {{story:translate}}
 

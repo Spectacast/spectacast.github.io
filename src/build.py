@@ -261,17 +261,17 @@ def header(lang, key):
     whom = [item(k, html.escape(l[k][0], quote=False), l[k][1]) for k in AUDIENCES]
     in_product = ' aria-current="true"' if key in PRODUCTS + ('how',) else ''
     in_for = ' aria-current="true"' if key in AUDIENCES else ''
-    nav = (f'<div class="menu"><a class="menu-btn" href="{url(lang, "how")}" aria-haspopup="true" aria-expanded="false"{in_product}>{l["product"]}</a>'
+    nav = (f'<div class="menu"><a class="menu-btn" href="{url(lang, "how")}" aria-expanded="false"{in_product}>{l["product"]}</a>'
            f'<div class="menu-panel two">{"".join(product)}</div></div>'
-           f'<div class="menu"><a class="menu-btn" href="{url(lang, "home")}#for" aria-haspopup="true" aria-expanded="false"{in_for}>{l["for"]}</a>'
+           f'<div class="menu"><a class="menu-btn" href="{url(lang, "home")}#for" aria-expanded="false"{in_for}>{l["for"]}</a>'
            f'<div class="menu-panel">{"".join(whom)}</div></div>'
            f'<a href="{url(lang, "pricing")}"{cur("pricing")}>{l["pricing"]}</a>'
            f'<a href="{url(lang, "docs")}"{" aria-current=" + chr(34) + "true" + chr(34) if key in DOCS else ""}>{l["docs_menu"]}</a>')
     lang_links = ''.join(
         f'<a class="m-lang" href="{url(x, key)}" hreflang="{x}" lang="{x}"{" aria-current=" + chr(34) + "true" + chr(34) if x == lang else ""}>{NAMES[x]}</a>'
         for x in LANGS)
-    langs = (f'<div class="menu langs"><a class="menu-btn" href="#languages" aria-haspopup="true" aria-expanded="false" '
-             f'aria-label="{l["lang_now"]}">{lang.upper()}</a><div class="menu-panel">{lang_links}</div></div>')
+    langs = (f'<div class="menu langs"><a class="menu-btn" href="#languages" aria-expanded="false" '
+             f'aria-label="{lang.upper()}, {l["lang_now"]}">{lang.upper()}</a><div class="menu-panel">{lang_links}</div></div>')
     if LAUNCHED:
         cta = (f'<a class="signin" href="{SIGN_IN}">{l["signin"]}</a>'
                f'<a class="sc-btn sc-btn--primary" href="{TRIAL}">{l["trial"]}</a>')
@@ -287,8 +287,8 @@ def header(lang, key):
     <nav class="main-nav" aria-label="{l['menu']}">{nav}</nav>
     {langs}
     <div class="cta">{cta}</div>
-    <details class="burger"><summary><span class="burger-icon" aria-hidden="true"></span><span class="burger-word">{l['burger']}</span></summary>
-      <nav class="sheet" aria-label="{l['menu']}">{sheet}</nav></details>
+    <details class="burger"><summary aria-label="{l['burger']}"><span class="burger-icon" aria-hidden="true"></span><span class="burger-word">{l['burger']}</span></summary>
+      <nav class="sheet" aria-label="{l['burger']}">{sheet}</nav></details>
   </header>'''
 
 
@@ -390,6 +390,9 @@ def og_image(body):
     return f'{SITE}/img/og/{name}.jpg'
 
 
+SKIP = {'en': 'Skip to content', 'de': 'Zum Inhalt springen', 'es': 'Saltar al contenido', 'it': 'Vai al contenuto'}
+
+
 def frame(lang, key, title, description, body, main_class):
     """A whole page: head tags, header, the page's own body and the footer."""
     full_title = title if key == 'home' or title.startswith('Spectacast') else f'{title} · Spectacast'
@@ -417,9 +420,10 @@ def frame(lang, key, title, description, body, main_class):
 <link rel="stylesheet" href="/site.css">{script}
 </head>
 <body>
+<a class="skip" href="#main">{SKIP[lang]}</a>
 <div class="wrap">
   {header(lang, key)}
-  <main class="{main_class}">
+  <main id="main" class="{main_class}">
 {body}
   </main>
   {footer(lang, key)}
@@ -437,22 +441,22 @@ PICK = {
                            ('A control room for your halls, without the online meeting', 'Director'),
                            ('Hybrid halls: remote speakers on screen and phones as microphones', 'Show'),
                            ('All of it, with live translation and Pass', 'Complete')),
-           'What is a hall?', 'One room with its own PC for the show. One control-room PC is included in every plan.'),
+           'What is a hall?', 'One room with its own hall PC. For Pass, you count doors instead. One control-room PC is included in every plan.'),
     'de': ('Welcher Plan?', (('Nur Badges, Einlass und Anwesenheit', 'Pass'),
                              ('Eine Regie für Ihre Säle, ohne Online-Meeting', 'Director'),
                              ('Hybride Säle: zugeschaltete Vortragende auf der Leinwand und Telefone als Mikrofone', 'Show'),
                              ('Alles, mit Live-Übersetzung und Pass', 'Complete')),
-           'Was ist ein Saal?', 'Ein Raum mit eigenem PC für die Show. Ein Regie-PC ist in jedem Plan enthalten.'),
+           'Was ist ein Saal?', 'Ein Raum mit eigenem Saal-PC. Bei Pass zählen stattdessen die Eingänge. Ein Regie-PC ist in jedem Plan enthalten.'),
     'es': ('¿Qué plan?', (('Solo acreditaciones, accesos y asistencia', 'Pass'),
                           ('Una sala de control para tus salas, sin la reunión en línea', 'Director'),
                           ('Salas híbridas: ponentes remotos en pantalla y teléfonos como micrófonos', 'Show'),
                           ('Todo, con traducción en directo y Pass', 'Complete')),
-           '¿Qué es una sala?', 'Un espacio con su propio PC para el show. Un PC de control está incluido en todos los planes.'),
+           '¿Qué es una sala?', 'Un espacio con su propio PC de sala. En Pass se cuentan las puertas. Un PC de control está incluido en todos los planes.'),
     'it': ('Quale piano?', (('Solo badge, ingressi e presenze', 'Pass'),
                             ('Una regia per le tue sale, senza la riunione online', 'Director'),
                             ('Sale ibride: relatori remoti sullo schermo e telefoni come microfoni', 'Show'),
                             ('Tutto, con traduzione simultanea e Pass', 'Complete')),
-           "Che cos'è una sala?", 'Un ambiente con il proprio PC per lo show. Un PC di regia è incluso in ogni piano.'),
+           "Che cos'è una sala?", 'Un ambiente con il proprio PC di sala. Per Pass si contano invece gli ingressi. Un PC di regia è incluso in ogni piano.'),
 }
 
 
@@ -468,6 +472,7 @@ def plans_html(lang):
         button = f'<a class="sc-btn" href="{url(lang, "contact")}">{l["contact"]}</a>'
     out = [f'''<section class="pick" aria-labelledby="pick-title">
   <h2 id="pick-title">{title}</h2>
+  <p class="pick-sub">{l['pricing']} {l['per_hall_event']}{C.NET[lang].rstrip('.')}.</p>
   <div class="pick-rows">{picks}</div>
   <p class="hall-note"><b>{hall_q}</b> {hall_a}</p>{note}
 </section>
@@ -652,6 +657,15 @@ def info_layout(key, body):
     return f'<header class="p-hero">\n{head.strip()}\n</header>\n{rows}'
 
 
+# The words of each audience's link on the home page, also its page title.
+AUDIENCE_LINK = {'for-organisers': 'For congress organisers →', 'for-production': 'For AV and production teams →',
+                 'for-venues': 'For venues →', 'for-organisations': 'For companies and institutions →'}
+
+
+def home_text(lang, t):
+    return t if lang == 'en' else T.BODY[t][lang]
+
+
 def md_page(lang, key):
     v = dict(C.VALUES[lang])
     v['date'] = DATE_OF.get(key, DATE)[lang]
@@ -685,7 +699,7 @@ def md_page(lang, key):
     if key in STORY_PAGES:
         main = f'product story {key}'
     if key in AUDIENCES:
-        title = LABELS[lang][key][0]
+        title = home_text(lang, AUDIENCE_LINK[key]).rstrip(' →')
     if key in PRODUCTS or key in STORY_PAGES:
         body = product_layout(lang, key, body)
     if key in INFO:

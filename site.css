@@ -89,6 +89,12 @@ html:not(.js) .menu:focus-within > .menu-panel { display: grid; }
 }
 @media (max-width: 350px) { .site-head .cta { display: none; } }
 
+/* For the keyboard: straight to the page's own content. */
+.skip { position: absolute; left: 16px; top: -64px; z-index: 100; padding: 10px 16px; border-radius: 999px; background: var(--sc-ink); color: var(--sc-bg); font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
+html { scroll-padding-top: 96px; }
+@media (max-width: 360px) { .vc-tab em { font-size: 11px; } }
+
 /* Reading column */
 .doc { max-width: 720px; padding: 32px 0 24px; }
 .sc .doc h1 { font-size: clamp(34px, 5vw, 52px); letter-spacing: -0.04em; line-height: 1.05; margin: 0 0 10px; }
@@ -175,6 +181,8 @@ mark.todo {
 .hall-note { margin: 20px 0 0; color: var(--sc-muted); max-width: 70ch; }
 .hall-note b { color: var(--sc-ink); }
 .plan { scroll-margin-top: 96px; }
+.plan:target { outline: 2px solid var(--sc-ink); outline-offset: 3px; }
+.pick-sub { margin: -8px 0 18px; color: var(--sc-muted); }
 .plan ul { margin-bottom: 24px; }
 .plan-act { margin: auto 0 0; padding-top: 4px; }
 .plan-act .sc-btn { display: flex; justify-content: center; height: 48px; padding: 0 20px; text-decoration: none; border-radius: 999px; background: var(--sc-ink); color: var(--sc-bg); border-color: var(--sc-ink); }
@@ -182,7 +190,7 @@ mark.todo {
 .pricing .plan { border-radius: 24px; padding: 28px 26px; }
 .pricing > p:not(.hall-note), .pricing > ul:not(.plan ul) li { color: var(--sc-ink); }
 .pricing > h1 + p { color: var(--sc-muted); font-size: 19px; }
-@media (max-width: 620px) { .pick-rows a { grid-template-columns: minmax(0, 1fr) auto; } .pick-rows span { grid-column: 1 / -1; } .pick-rows em { text-align: right; } .pick-rows span { font-size: 16px; } }
+@media (max-width: 620px) { .pick-rows a { grid-template-columns: minmax(0, 1fr) auto; } .pick-rows span { grid-column: 1 / -1; } .pick-rows em { text-align: right; } .pick-rows b { white-space: normal; } .pick-rows span { font-size: 16px; } }
 .plans { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 .plan {
   background: var(--sc-surface); border: 1px solid var(--sc-line); border-radius: var(--sc-r-lg);
@@ -403,7 +411,9 @@ mark.todo {
    simply shown one under the other, and on a narrow window too. */
 .rs > input { position: absolute; opacity: 0; pointer-events: none; }
 .rs-list { display: none; }
-.rs-panel { display: grid; gap: 28px; padding: 36px 0; border-top: 1px solid var(--sc-line); min-width: 0; }
+.rs-panel { display: grid; gap: 28px; padding: 28px 20px; border-radius: 24px; background: var(--sc-bg); color: var(--sc-ink); min-width: 0; margin-bottom: 16px; }
+.rs-panel .viz-stage { box-shadow: none; padding: 0; background: none; }
+.rs-panel .rs-shot img { box-shadow: none; }
 .rs-mod { display: flex; align-items: center; gap: 12px; margin: 0 0 14px; font-size: 14px; font-weight: 600; color: var(--sc-muted); }
 .rs-mod i, .rs-list i { font: 600 12px/1 var(--sc-font-mono); font-style: normal; letter-spacing: 0.04em; }
 .sc .rs-panel h3 { font-size: clamp(26px, 2.8vw, 36px); font-weight: 700; line-height: 1.08; letter-spacing: -0.03em; margin: 0 0 16px; text-wrap: balance; }
@@ -427,7 +437,7 @@ mark.todo {
     .rs:has(#rs-4:checked) label[for="rs-4"], .rs:has(#rs-5:checked) label[for="rs-5"] { background: var(--sc-ink); border-color: var(--sc-ink); color: var(--sc-bg); }
     .rs:has(#rs-1:focus-visible) label[for="rs-1"], .rs:has(#rs-2:focus-visible) label[for="rs-2"], .rs:has(#rs-3:focus-visible) label[for="rs-3"],
     .rs:has(#rs-4:focus-visible) label[for="rs-4"], .rs:has(#rs-5:focus-visible) label[for="rs-5"] { box-shadow: var(--sc-focus); }
-    .rs-panel { padding: 24px 0 0; }
+    .rs-panel { margin-bottom: 0; }
   }
   @media (min-width: 961px) {
     .rs { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 1fr); gap: 48px; align-items: start; }
@@ -441,10 +451,12 @@ mark.todo {
     .rs-list b { font: 700 21px/1.2 var(--sc-font-display); letter-spacing: -0.02em; }
     .rs-list span { grid-column: 2; font-size: 14px; margin-top: 2px; }
     .rs-list label:hover { color: var(--sc-ink); }
-    .rs-panel { padding: 44px; border-radius: 28px; background: var(--sc-bg); color: var(--sc-ink); }
+    /* All five lie in one cell: the tallest sets the height, and nothing below moves when another is picked. */
+    .rs-panels { display: grid; }
+    .rs-panel { grid-area: 1 / 1; display: grid; align-content: start; visibility: hidden; padding: 44px; border-radius: 28px; margin: 0; }
+    .rs:has(#rs-1:checked) #rs-p1, .rs:has(#rs-2:checked) #rs-p2, .rs:has(#rs-3:checked) #rs-p3,
+    .rs:has(#rs-4:checked) #rs-p4, .rs:has(#rs-5:checked) #rs-p5 { visibility: visible; }
     .rs-list b { font-size: 24px; }
-    .rs-panel .viz-stage { box-shadow: none; padding: 0; background: none; }
-    .rs-panel .rs-shot img { box-shadow: none; }
     .rs:has(#rs-1:checked) label[for="rs-1"], .rs:has(#rs-2:checked) label[for="rs-2"], .rs:has(#rs-3:checked) label[for="rs-3"],
     .rs:has(#rs-4:checked) label[for="rs-4"], .rs:has(#rs-5:checked) label[for="rs-5"] { color: var(--sc-ink); padding-left: 16px; }
     .rs-list label::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 4px; border-radius: 2px; background: var(--sc-ink); opacity: 0; transition: opacity 0.2s; }
@@ -535,7 +547,8 @@ mark.todo {
 /* Who it's for: numbered doors. */
 .whom-grid { counter-reset: whom; }
 .whom-card::before { counter-increment: whom; content: "0" counter(whom); font: 600 13px/1 var(--sc-font-mono); letter-spacing: 0.04em; color: var(--sc-muted); margin-bottom: 44px; transition: color 0.2s; }
-.sc .whom-card h3 { font-size: clamp(24px, 2.2vw, 30px); overflow-wrap: break-word; hyphens: auto; }
+.sc .whom-card h3 { font-size: clamp(24px, 2.2vw, 30px); overflow-wrap: break-word; }
+.sc:lang(de) .whom-card h3 { hyphens: auto; }
 .whom-card:hover::before { color: color-mix(in srgb, var(--sc-bg) 72%, var(--sc-ink)); }
 .pl:hover { background: var(--sc-ink); border-color: var(--sc-ink); color: color-mix(in srgb, var(--sc-bg) 72%, var(--sc-ink)); }
 .pl:hover b, .pl:hover .pl-what, .pl:hover .pl-price em, .pl:hover .pl-year { color: var(--sc-bg); }
@@ -572,7 +585,7 @@ mark.todo {
   .vc-tabs { gap: 4px; }
   .vc-tab { padding-top: 10px; }
   .vc-tab b, .vc-tab i { display: none; }
-  .vc-tab em { display: block; }
+  .vc-tab em { display: block; overflow-wrap: anywhere; }
   .vc-p { font-size: 15px; }
   .venue .viz-pp { position: static; margin: 14px 0 0; }
   .whom-grid { grid-template-columns: minmax(0, 1fr); }
@@ -589,7 +602,7 @@ mark.todo {
 /* Product pages */
 .product { padding: 32px 0 24px; }
 .sc .product h1 { font-size: clamp(38px, 5.6vw, 64px); letter-spacing: -0.035em; line-height: 1.04; margin: 0 0 18px; }
-.sc .story h1 { font-size: clamp(42px, 6vw, 80px); font-weight: 800; letter-spacing: -0.045em; line-height: 1; margin: 14px 0 24px; max-width: 18ch; text-wrap: balance; }
+.sc .story h1 { overflow-wrap: break-word; hyphens: auto; font-size: clamp(36px, 6vw, 80px); font-weight: 800; letter-spacing: -0.045em; line-height: 1; margin: 14px 0 24px; max-width: 18ch; text-wrap: balance; }
 .sc .story .p-row h2 { font-size: clamp(26px, 2.6vw, 34px); font-weight: 700; letter-spacing: -0.03em; line-height: 1.08; }
 .story .p-text { font-size: 18px; }
 .product .lede { font-size: clamp(18px, 2.2vw, 21px); color: var(--sc-muted); max-width: 52ch; margin: 0 0 28px; }

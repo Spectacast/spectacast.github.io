@@ -8,7 +8,7 @@
 
 ## Hybrid als Leistung des Hauses
 
-Ein Kunde bucht einen Saal und bringt Vortragende mit, die nicht anreisen können. Mit Spectacast Meet auf dem Saal-PC erscheinen sie alle über ein gewöhnliches Zoom-Meeting auf der Leinwand des Saals, und der Saal geht zu ihnen zurück. Nichts muss für jede Veranstaltung neu aufgebaut werden.
+Ein Kunde bucht einen Saal und bringt Vortragende mit, die nicht anreisen können. Mit Spectacast Meet auf dem Saal-PC erscheinen sie alle über ein gewöhnliches Zoom-Meeting auf der Leinwand des Saals, und der Saal geht zu ihnen zurück. Der Aufbau des Saals bleibt von einer Veranstaltung zur nächsten bestehen.
 
 {{story:feeds}}
 
@@ -20,11 +20,11 @@ Spectacast Director verfolgt alle Säle von einem Platz aus, über das eigene Ne
 
 ## Ein neuer Saal ist eine weitere Kopie
 
-Das Dashboard entsteht aus Blöcken. Statten Sie einen weiteren Saal aus, ist er also eine weitere Kopie eines Panels, kein neues Design. Die Flotten-Seite zeigt PC, Meeting und Ausgang jedes Saals auf einen Blick.
+Das Dashboard entsteht aus Blöcken. Statten Sie einen weiteren Saal aus, ist er also eine weitere Kopie, kein neues Design. Die Flotten-Seite zeigt PC, Meeting und Ausgang jedes Saals auf einen Blick.
 
 ## Es arbeitet mit dem, was installiert ist
 
-OBS Studio, NDI, die Funkmikrofone Sennheiser EW-DX, Dante-Audio und MIDI-Bedienpulte sind heute angebunden. Ein eigenes Gerät, das HTTP, OSC oder einfache Sockets spricht, bekommt einen Treiber, ganz ohne Code.
+OBS Studio, NDI, die Funkmikrofone Sennheiser EW-DX, MIDI-Bedienpulte und Dante-Audio, über Dante Virtual Soundcard auf einem PC, sind heute angebunden. Ein eigenes Gerät, das HTTP, OSC oder einfache Sockets spricht, bekommt einen Konnektor, ganz ohne Code.
 
 ## Mikrofone, die Ihre Kunden schon dabeihaben
 

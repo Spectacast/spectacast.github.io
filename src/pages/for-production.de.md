@@ -41,7 +41,7 @@ Spectacast Mic macht aus jedem Telefon einen Audioeingang auf dem Saal-PC, für 
 
 ## Im eigenen Netzwerk der Location
 
-Director spricht mit den Saal-PCs über das lokale Netzwerk, so läuft eine Veranstaltung weiter, wenn das Internet ausfällt. Die Flotten-Seite zeigt PC, Meeting und Ausgang jedes Saals auf einen Blick, und ein neuer Saal ist eine weitere Kopie eines Panels, kein neues Design.
+Director spricht mit den Saal-PCs über das lokale Netzwerk, so läuft eine Veranstaltung weiter, wenn das Internet ausfällt. Die Flotten-Seite zeigt PC, Meeting und Ausgang jedes Saals auf einen Blick, und ein neuer Saal ist eine weitere Kopie, kein neues Design.
 
 ## Für einen Auftrag oder für das ganze Jahr
 

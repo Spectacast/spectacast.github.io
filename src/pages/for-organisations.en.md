@@ -18,7 +18,7 @@ Nobody has to pass a microphone around. With the free Spectacast Mic app, a pers
 
 ## Two languages in one meeting
 
-Spectacast Translator listens to the speaker and says it in another language: in the room, on an interpretation channel of the meeting, or in headsets. Every sentence is shown as heard and as said, so you can check it.
+Spectacast Translator listens to the speaker, and an AI voice says it in another language: in the room, on an interpretation channel of the meeting, or in headsets. Every sentence is shown as heard and as said, so you can check it.
 
 {{story:translate}}
 

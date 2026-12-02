@@ -1,6 +1,6 @@
 # Ein Kongress vor Ort und online, ohne große Crew.
 
-<p class="lede">Spectacast bringt Ihre zugeschaltete Faculty auf die Leinwand jedes Saals, übersetzt die Vorträge live, prüft Badges an den Eingängen und zählt die Anwesenheit für die Bescheinigungen. Eine Person verfolgt alle Säle.</p>
+<p class="lede">Spectacast bringt Ihre zugeschaltete Faculty auf die Leinwand jedes Saals, übersetzt die Vorträge live, prüft Badges an den Eingängen und zählt die Anwesenheit für die Bescheinigungen. Eine Person kann alle Säle verfolgen.</p>
 
 {{cta}}
 
@@ -14,7 +14,7 @@ Ein Chirurg im OP, eine Rednerin zu Hause, die Folien, die jemand teilt: Alle er
 
 ## Jeder Vortrag in der Sprache Ihres Publikums
 
-Spectacast Translator hört der Rednerin zu und spricht, was sie sagt, in einer anderen Sprache: im Saal, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, so kann eine Kollegin, die beide Sprachen beherrscht, ihn prüfen.
+Spectacast Translator hört der Rednerin zu, und eine KI-Stimme spricht, was sie sagt, in einer anderen Sprache: im Saal, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, so kann eine Kollegin, die beide Sprachen beherrscht, ihn prüfen. Spectacast Complete enthält {{INCLUDED_MINUTES}} Übersetzungsminuten pro Saal; weitere Minuten werden nach Verbrauch berechnet.
 
 {{story:translate}}
 
@@ -26,7 +26,7 @@ Jedes Badge trägt einen QR-Code, und an jedem Eingang liest ihn ein Telefon. Na
 
 ## Fragen aus dem Publikum, ohne Mikrofonläufer
 
-Jemand aus dem Publikum öffnet die kostenlose App Spectacast Mic und stellt die Frage über das eigene Telefon. Der Saal hört sie, und die Zugeschalteten hören sie auch.
+Jemand aus dem Publikum öffnet die kostenlose App Spectacast Mic, scannt den Code des Saals und stellt die Frage über das eigene Telefon. Der Saal hört sie, und die Zugeschalteten hören sie auch.
 
 ## Eine Person in der Regie, nicht eine pro Saal
 
@@ -49,6 +49,6 @@ Spectacast wird von Ihrem AV-Team oder von den Technikern der Location bedient. 
 - **Hybride Säle mit zugeschalteten Vortragenden und Telefonen als Mikrofone:** Spectacast Show.
 - **Alles zusammen, mit Live-Übersetzung:** Spectacast Complete.
 
-Für einen einzelnen Kongress nehmen Sie den Event-Pass: Er gilt für eine Veranstaltung von bis zu 7 Tagen, pro Saal. Ein Beispiel: Ein Kongress mit drei Sälen und Spectacast Complete kostet 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} ohne Mehrwertsteuer.
+Für einen einzelnen Kongress nehmen Sie den Event-Pass: Er gilt für eine Veranstaltung von bis zu 7 Tagen, pro Saal. Ein Beispiel: Ein Kongress mit drei Sälen und Spectacast Complete kostet 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} ohne Mehrwertsteuer. Das deckt drei Saal-PCs, drei Eingänge für Pass und {{INCLUDED_MINUTES}} Übersetzungsminuten pro Saal ab.
 
 {{fit:Pass,Show,Complete}}

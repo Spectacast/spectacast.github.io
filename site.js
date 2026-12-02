@@ -102,20 +102,45 @@
   }
   menus.forEach(function (menu) {
     var btn = menu.querySelector('.menu-btn');
-    btn.addEventListener('click', function (e) {
+    function toggle(e) {
       e.preventDefault();
       var open = !menu.classList.contains('open');
       closeAll(menu);
       menu.classList.toggle('open', open);
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    // With this script the link is a button: Space works on it as well as Enter.
+    btn.setAttribute('role', 'button');
+    btn.addEventListener('click', toggle);
+    btn.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Spacebar') toggle(e); });
+    // Leaving the menu with the keyboard closes it.
+    menu.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !menu.contains(e.relatedTarget)) { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
     });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.site-head .menu')) closeAll(); });
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
+    var was = document.querySelector('.site-head .menu.open .menu-btn');
     closeAll();
+    if (was) was.focus();
     var sheet = document.querySelector('.site-head .burger[open]');
     if (sheet) { sheet.open = false; sheet.querySelector('summary').focus(); }
   });
+  var burger = document.querySelector('.site-head .burger');
+  if (burger) burger.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && !burger.contains(e.relatedTarget)) burger.open = false;
+  });
   if (menus.length) document.documentElement.classList.add('js');
+
+  // Rows that scroll sideways on a phone: the chip that was picked, or the card that has the focus, comes into view.
+  document.querySelectorAll('.rs > input').forEach(function (input) {
+    input.addEventListener('change', function () {
+      var label = document.querySelector('.rs-list label[for="' + input.id + '"]');
+      if (label && label.scrollIntoView) label.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
+  });
+  document.querySelectorAll('.pl-row .pl').forEach(function (card) {
+    card.addEventListener('focus', function () { if (card.scrollIntoView) card.scrollIntoView({ block: 'nearest', inline: 'center' }); });
+  });
 })();

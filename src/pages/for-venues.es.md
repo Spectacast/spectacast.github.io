@@ -8,7 +8,7 @@
 
 ## Lo híbrido, como un servicio de la casa
 
-Un cliente reserva una sala y trae ponentes que no pueden viajar. Con Spectacast Meet en el PC de sala, cada uno aparece en la pantalla de la sala a través de una reunión de Zoom normal y corriente, y ellos ven y oyen la sala. No hay que montar nada de nuevo para cada evento.
+Un cliente reserva una sala y trae ponentes que no pueden viajar. Con Spectacast Meet en el PC de sala, cada uno aparece en la pantalla de la sala a través de una reunión de Zoom normal y corriente, y ellos ven y oyen la sala. El montaje de la sala se queda como está de un evento al siguiente.
 
 {{story:feeds}}
 
@@ -24,7 +24,7 @@ El panel se monta con bloques, así que cuando equipas otra sala es una copia m�
 
 ## Funciona con lo que ya está instalado
 
-OBS Studio, NDI, los micrófonos inalámbricos Sennheiser EW-DX, el audio Dante y las superficies de control MIDI ya se conectan hoy. Un equipo tuyo que hable HTTP, OSC o sockets recibe un driver sin escribir código.
+OBS Studio, NDI, los micrófonos inalámbricos Sennheiser EW-DX, las superficies de control MIDI y el audio Dante, mediante Dante Virtual Soundcard en un PC, ya se conectan hoy. Un equipo tuyo que hable HTTP, OSC o sockets recibe un conector sin escribir código.
 
 ## Micrófonos que tus clientes ya llevan encima
 

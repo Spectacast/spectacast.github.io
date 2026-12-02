@@ -8,7 +8,7 @@
 
 ## Hybrid as a service of the house
 
-A client books a hall and brings speakers who cannot travel. With Spectacast Meet on the hall PC, each of them appears on the hall's screen through an ordinary Zoom meeting, and the hall goes back to them. Nothing has to be rebuilt for each event.
+A client books a hall and brings speakers who cannot travel. With Spectacast Meet on the hall PC, each of them appears on the hall's screen through an ordinary Zoom meeting, and the hall goes back to them. The hall's setup stays in place from one event to the next.
 
 {{story:feeds}}
 
@@ -20,11 +20,11 @@ Spectacast Director follows every hall from one desk, over the venue's own netwo
 
 ## A new hall is one more copy
 
-The dashboard is put together from blocks, so when you equip another hall it is one more copy of a panel, not a new design. The fleet page lists every hall's PC, meeting and output at a glance.
+The dashboard is put together from blocks, so when you equip another hall it is one more copy, not a new design. The fleet page lists every hall's PC, meeting and output at a glance.
 
 ## It works with what is installed
 
-OBS Studio, NDI, Sennheiser EW-DX wireless microphones, Dante audio and MIDI control surfaces are connected today. A device of your own that speaks HTTP, OSC or plain sockets gets a driver without writing code.
+OBS Studio, NDI, Sennheiser EW-DX wireless microphones, MIDI control surfaces and Dante audio, through Dante Virtual Soundcard on a PC, are connected today. A device of your own that speaks HTTP, OSC or plain sockets gets a connector without writing code.
 
 ## Microphones your clients already carry
 

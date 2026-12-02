@@ -1,6 +1,6 @@
 # Un congresso in presenza e online, senza una grande squadra tecnica.
 
-<p class="lede">Spectacast porta la tua faculty remota sullo schermo di ogni sala, traduce gli interventi in simultanea, controlla i badge agli ingressi e conta le presenze per gli attestati. Un solo operatore segue tutte le sale.</p>
+<p class="lede">Spectacast porta la tua faculty remota sullo schermo di ogni sala, traduce gli interventi in simultanea, controlla i badge agli ingressi e conta le presenze per gli attestati. Un solo operatore può seguire tutte le sale.</p>
 
 {{cta}}
 
@@ -14,7 +14,7 @@ Un chirurgo in sala operatoria, una relatrice da casa, le slide che qualcuno con
 
 ## Ogni intervento nella lingua del tuo pubblico
 
-Spectacast Translator ascolta il relatore e ripete quello che dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così un collega che conosce entrambe le lingue può controllarla.
+Spectacast Translator ascolta il relatore, e una voce IA ripete quello che dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così un collega che conosce entrambe le lingue può controllarla. Spectacast Complete include {{INCLUDED_MINUTES}} minuti di traduzione per sala; i minuti in più si pagano a consumo.
 
 {{story:translate}}
 
@@ -26,7 +26,7 @@ Ogni badge ha un codice QR, e un telefono a ogni ingresso lo legge. Dopo il cong
 
 ## Domande dal pubblico, senza nessuno che corre con il microfono
 
-Chi è tra il pubblico apre l'app gratuita Spectacast Mic e fa la sua domanda dal proprio telefono. La sente la sala, e la sente anche chi è online.
+Chi è tra il pubblico apre l'app gratuita Spectacast Mic, inquadra il codice della sala e fa la sua domanda dal proprio telefono. La sente la sala, e la sente anche chi è online.
 
 ## Un operatore, non uno per sala
 
@@ -49,6 +49,6 @@ Spectacast viene gestito dal tuo service audio-video o dai tecnici della sede. S
 - **Sale ibride con relatori remoti e telefoni come microfoni:** Spectacast Show.
 - **Tutto, con la traduzione simultanea:** Spectacast Complete.
 
-Per un singolo congresso scegli il pass evento: copre un evento fino a 7 giorni, per sala. Un esempio: un congresso con tre sale e Spectacast Complete costa 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} IVA esclusa.
+Per un singolo congresso scegli il pass evento: copre un evento fino a 7 giorni, per sala. Un esempio: un congresso con tre sale e Spectacast Complete costa 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} IVA esclusa. Copre tre PC di sala, tre ingressi per Pass e {{INCLUDED_MINUTES}} minuti di traduzione per sala.
 
 {{fit:Pass,Show,Complete}}

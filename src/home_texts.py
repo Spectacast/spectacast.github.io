@@ -52,10 +52,10 @@ BODY = {
         'es': 'Spectacast es un software para eventos que se celebran de forma presencial y en línea al mismo tiempo. Lleva a los ponentes remotos de Zoom a la pantalla de cada sala, convierte los teléfonos en micrófonos, traduce a los ponentes en directo y comprueba las acreditaciones en las puertas.',
         'it': 'Spectacast è un software per eventi che si svolgono in presenza e online allo stesso tempo. Porta i relatori remoti da Zoom sullo schermo di ogni sala, trasforma i telefoni in microfoni, traduce i relatori in simultanea e controlla i badge agli ingressi.',
     },
-    'Runs on your own PCs, with OBS Studio and Zoom': {
-        'de': 'Läuft auf Ihren eigenen PCs, mit OBS Studio und Zoom',
-        'es': 'Funciona en tus propios PC, con OBS Studio y Zoom',
-        'it': 'Funziona sui tuoi PC, con OBS Studio e Zoom',
+    'The halls run on your own PCs, with OBS Studio and Zoom': {
+        'de': 'Die Säle laufen auf Ihren eigenen PCs, mit OBS Studio und Zoom',
+        'es': 'Las salas funcionan en tus propios PC, con OBS Studio y Zoom',
+        'it': 'Le sale funzionano sui tuoi PC, con OBS Studio e Zoom',
     },
     'What you get': {
         'de': 'Was Sie bekommen',
@@ -107,10 +107,10 @@ BODY = {
         'es': 'Todas las salas en una sola pantalla, y una sola persona para dirigirlas.',
         'it': 'Tutte le sale su un solo schermo, e una sola persona a gestirle.',
     },
-    'Director shows the halls side by side: who is speaking, who is waiting, what the audience sees. One touch puts a speaker on air, and automatic steps do what an operator would otherwise do by hand, many times a day.': {
-        'de': 'Director zeigt die Säle nebeneinander: wer spricht, wer wartet, was das Publikum sieht. Ein Fingertipp bringt eine Person auf Sendung, und automatische Schritte erledigen, was sonst jemand von Hand tun müsste, viele Male am Tag.',
-        'es': 'Director muestra las salas una al lado de otra: quién habla, quién espera, qué ve el público. Un toque pone a un ponente al aire, y los pasos automáticos hacen lo que un operador haría a mano muchas veces al día.',
-        'it': 'Director mostra le sale affiancate: chi parla, chi aspetta, cosa vede il pubblico. Un tocco manda in onda un relatore, e i passaggi automatici fanno quello che un operatore farebbe a mano, molte volte al giorno.',
+    'Director shows the halls side by side: who is speaking, who is waiting, what the audience sees. One touch puts a speaker on air, and rules you set once do what an operator would otherwise do by hand, many times a day.': {
+        'de': 'Director zeigt die Säle nebeneinander: wer spricht, wer wartet, was das Publikum sieht. Ein Fingertipp bringt eine Person auf Sendung, und einmal eingerichtete Regeln erledigen, was sonst jemand von Hand tun müsste, viele Male am Tag.',
+        'es': 'Director muestra las salas una al lado de otra: quién habla, quién espera, qué ve el público. Un toque pone a un ponente al aire, y las reglas que configuras una vez hacen lo que un operador haría a mano muchas veces al día.',
+        'it': 'Director mostra le sale affiancate: chi parla, chi aspetta, cosa vede il pubblico. Un tocco manda in onda un relatore, e le regole che imposti una volta fanno quello che un operatore farebbe a mano, molte volte al giorno.',
     },
     'Any phone becomes a microphone for the hall.': {
         'de': 'Jedes Telefon wird zum Mikrofon für den Saal.',
@@ -212,11 +212,6 @@ BODY = {
         'es': 'Para empresas e instituciones →',
         'it': 'Per aziende e istituzioni →',
     },
-    'No hall at all? The same tools produce webinars and online shows from one desk.': {
-        'de': 'Ganz ohne Saal? Mit denselben Werkzeugen produzieren Sie Webinare und Online-Shows von einem Platz aus.',
-        'es': '¿Sin sala? Con las mismas herramientas se producen webinars y programas en línea desde un solo puesto.',
-        'it': 'Nessuna sala? Con gli stessi strumenti si producono webinar e programmi online da una sola postazione.',
-    },
     'How it works': {
         'de': 'So funktioniert es',
         'es': 'Cómo funciona',
@@ -252,10 +247,10 @@ BODY = {
         'es': 'Dirige la jornada',
         'it': 'Gestisci la giornata',
     },
-    'Follow every hall on one screen. Automatic steps admit speakers, hand over between them and route the sound.': {
-        'de': 'Verfolgen Sie alle Säle auf einem Bildschirm. Automatische Schritte lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.',
-        'es': 'Sigue todas las salas en una sola pantalla. Los pasos automáticos admiten a los ponentes, dan paso de un ponente a otro y encaminan el sonido.',
-        'it': "Segui tutte le sale su un solo schermo. I passaggi automatici ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.",
+    'Follow every hall on one screen. Rules admit speakers, hand over between them and route the sound.': {
+        'de': 'Verfolgen Sie alle Säle auf einem Bildschirm. Regeln lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.',
+        'es': 'Sigue todas las salas en una sola pantalla. Las reglas admiten a los ponentes, dan paso de un ponente a otro y encaminan el sonido.',
+        'it': "Segui tutte le sale su un solo schermo. Le regole ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.",
     },
     'What you need': {
         'de': 'Was Sie brauchen',
@@ -297,10 +292,10 @@ BODY = {
         'es': 'Un congreso médico, dieciocho salas, una sola sala de control.',
         'it': "Un congresso medico, diciotto sale, un'unica regia.",
     },
-    "Each hall has a PC with OBS and a camera, and its own meeting that connects the auditorium with the operating room, the faculty's hospitals and the remote speakers. Everyone in the meeting appears in the hall as a separate picture, and the hall's program goes back to them. One operator watches all eighteen, and automatic steps handle admitting people, hand-overs between speakers and the audio routing that would otherwise be done by hand, many times a day.": {
-        'de': 'Jeder Saal hat einen PC mit OBS und einer Kamera und ein eigenes Meeting, das das Auditorium mit dem Operationssaal, den Kliniken der Faculty und den zugeschalteten Vortragenden verbindet. Jede Person im Meeting erscheint im Saal als eigenes Bild, und das Programm des Saals geht zu ihnen zurück. Eine Person überblickt alle achtzehn, und automatische Schritte übernehmen das Einlassen ins Meeting, die Übergaben zwischen Vortragenden und das Audio-Routing, das sonst viele Male am Tag von Hand erledigt würde.',
-        'es': 'Cada sala tiene un PC con OBS y una cámara, y su propia reunión que conecta el auditorio con el quirófano, los hospitales del profesorado y los ponentes remotos. Cada persona de la reunión aparece en la sala como una imagen separada, y el programa de la sala vuelve a ellas. Un solo operador vigila las dieciocho, y los pasos automáticos se encargan de admitir a las personas, de los relevos entre ponentes y del encaminamiento de audio que de otro modo se haría a mano muchas veces al día.',
-        'it': "Ogni sala ha un PC con OBS e una telecamera, e una propria riunione che collega l'auditorium con la sala operatoria, gli ospedali della faculty e i relatori remoti. Tutti i presenti nella riunione compaiono in sala come immagini separate, e il programma della sala torna a loro. Un solo operatore le segue tutte e diciotto, e i passaggi automatici gestiscono le ammissioni, i passaggi tra relatori e l'instradamento audio che altrimenti si farebbe a mano, molte volte al giorno.",
+    "Each hall has a PC with OBS and a camera, and its own meeting that connects the auditorium with the operating room, the faculty's hospitals and the remote speakers. Everyone in the meeting appears in the hall as a separate picture, and the hall's program goes back to them. One operator watches all eighteen, and rules handle admitting people, hand-overs between speakers and the audio routing that would otherwise be done by hand, many times a day.": {
+        'de': 'Jeder Saal hat einen PC mit OBS und einer Kamera und ein eigenes Meeting, das das Auditorium mit dem Operationssaal, den Kliniken der Faculty und den zugeschalteten Vortragenden verbindet. Jede Person im Meeting erscheint im Saal als eigenes Bild, und das Programm des Saals geht zu ihnen zurück. Eine Person überblickt alle achtzehn, und Regeln übernehmen das Einlassen ins Meeting, die Übergaben zwischen Vortragenden und das Audio-Routing, das sonst viele Male am Tag von Hand erledigt würde.',
+        'es': 'Cada sala tiene un PC con OBS y una cámara, y su propia reunión que conecta el auditorio con el quirófano, los hospitales del profesorado y los ponentes remotos. Cada persona de la reunión aparece en la sala como una imagen separada, y el programa de la sala vuelve a ellas. Un solo operador vigila las dieciocho, y las reglas se encargan de admitir a las personas, de los relevos entre ponentes y del encaminamiento de audio que de otro modo se haría a mano muchas veces al día.',
+        'it': "Ogni sala ha un PC con OBS e una telecamera, e una propria riunione che collega l'auditorium con la sala operatoria, gli ospedali della faculty e i relatori remoti. Tutti i presenti nella riunione compaiono in sala come immagini separate, e il programma della sala torna a loro. Un solo operatore le segue tutte e diciotto, e le regole gestiscono le ammissioni, i passaggi tra relatori e l'instradamento audio che altrimenti si farebbe a mano, molte volte al giorno.",
     },
     'Plans': {
         'de': 'Pläne',
@@ -332,7 +327,7 @@ BODY = {
         'es': 'Tus propios equipos',
         'it': 'I tuoi apparecchi',
     },
-    'Director coordinates, and connectors do the talking. A device of your own is described without code, over HTTP, OSC or raw sockets.': {
+    'Director coordinates, and connectors do the talking. A device of your own is described without code, over HTTP, OSC or plain sockets.': {
         'de': 'Director koordiniert, und die Konnektoren sprechen mit den Geräten. Ein eigenes Gerät beschreiben Sie ohne Code, über HTTP, OSC oder direkte Sockets.',
         'es': 'Director coordina, y los conectores hablan con los equipos. Un equipo tuyo se describe sin código, por HTTP, OSC o sockets directos.',
         'it': 'Director coordina, e i connettori parlano con gli apparecchi. Un tuo apparecchio si descrive senza codice, via HTTP, OSC o socket diretti.',

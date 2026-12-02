@@ -18,7 +18,7 @@ Nessuno deve far girare un microfono. Con l'app gratuita Spectacast Mic, chi è 
 
 ## Due lingue in una sola riunione
 
-Spectacast Translator ascolta il relatore e ripete quello che dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così puoi controllarla.
+Spectacast Translator ascolta il relatore, e una voce IA ripete quello che dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così puoi controllarla.
 
 {{story:translate}}
 

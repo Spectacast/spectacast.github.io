@@ -18,7 +18,7 @@ Niemand muss ein Mikrofon herumreichen. Mit der kostenlosen App Spectacast Mic s
 
 ## Zwei Sprachen in einem Meeting
 
-Spectacast Translator hört der Rednerin zu und spricht, was sie sagt, in einer anderen Sprache: im Raum, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, damit Sie ihn prüfen können.
+Spectacast Translator hört der Rednerin zu, und eine KI-Stimme spricht, was sie sagt, in einer anderen Sprache: im Raum, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, damit Sie ihn prüfen können.
 
 {{story:translate}}
 

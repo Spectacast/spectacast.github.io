@@ -8,7 +8,7 @@
 
 ## L'ibrido come servizio della casa
 
-Un cliente prenota una sala e porta relatori che non possono spostarsi. Con Spectacast Meet sul PC di sala, ognuno di loro compare sullo schermo della sala attraverso una normale riunione Zoom, e loro vedono e sentono la sala. Non c'è niente da rifare a ogni evento.
+Un cliente prenota una sala e porta relatori che non possono spostarsi. Con Spectacast Meet sul PC di sala, ognuno di loro compare sullo schermo della sala attraverso una normale riunione Zoom, e loro vedono e sentono la sala. L'allestimento della sala resta com'è da un evento all'altro.
 
 {{story:feeds}}
 
@@ -20,11 +20,11 @@ Spectacast Director segue tutte le sale da una sola postazione, attraverso la re
 
 ## Una sala nuova è una copia in più
 
-La dashboard si compone a blocchi, quindi quando attrezzi un'altra sala è una copia in più di un pannello, non un nuovo progetto. La pagina della flotta mostra a colpo d'occhio PC, riunione e uscita di ogni sala.
+La dashboard si compone a blocchi, quindi quando attrezzi un'altra sala è una copia in più, non un nuovo progetto. La pagina della flotta mostra a colpo d'occhio PC, riunione e uscita di ogni sala.
 
 ## Funziona con quello che è già installato
 
-OBS Studio, NDI, i radiomicrofoni Sennheiser EW-DX, l'audio Dante e le superfici di controllo MIDI si collegano già oggi. Un tuo apparecchio che parli HTTP, OSC o socket riceve un driver senza scrivere codice.
+OBS Studio, NDI, i radiomicrofoni Sennheiser EW-DX, le superfici di controllo MIDI e l'audio Dante, tramite Dante Virtual Soundcard su un PC, si collegano già oggi. Un tuo apparecchio che parli HTTP, OSC o socket riceve un connettore senza scrivere codice.
 
 ## I microfoni che i tuoi clienti hanno già in tasca
 

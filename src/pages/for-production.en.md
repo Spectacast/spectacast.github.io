@@ -41,7 +41,7 @@ Spectacast Mic turns each phone into an audio input on the hall PC, for OBS, the
 
 ## On the venue's own network
 
-Director talks to the hall PCs over the local network, so a show keeps going when the internet does not. The fleet page lists every hall's PC, meeting and output at a glance, and a new hall is one more copy of a panel, not a new design.
+Director talks to the hall PCs over the local network, so a show keeps going when the internet does not. The fleet page lists every hall's PC, meeting and output at a glance, and a new hall is one more copy, not a new design.
 
 ## For one job or for the whole year
 
