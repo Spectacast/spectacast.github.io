@@ -1,0 +1,54 @@
+# Ein Kongress vor Ort und online, ohne große Crew.
+
+<p class="lede">Spectacast bringt Ihre zugeschalteten Referenten auf die Leinwand jedes Saals, übersetzt die Vorträge live, prüft Badges an den Eingängen und zählt die Anwesenheit für die Bescheinigungen. Eine Person verfolgt alle Säle.</p>
+
+{{cta}}
+
+{{venue}}
+
+## Zugeschaltete Vortragende, auf der Leinwand wie alle auf der Bühne
+
+Ein Chirurg im OP, eine Rednerin zu Hause, die Folien, die jemand teilt: Alle erscheinen als eigenes Bild auf der Leinwand des Saals, und sie sehen und hören den Saal. Sie treten einem gewöhnlichen Zoom-Meeting bei und müssen nichts Neues installieren.
+
+{{story:feeds}}
+
+## Jeder Vortrag in der Sprache Ihres Publikums
+
+Spectacast Translator hört der Rednerin zu und spricht, was sie sagt, in einer anderen Sprache: im Saal, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, so kann eine Kollegin, die beide Sprachen beherrscht, ihn prüfen.
+
+{{story:translate}}
+
+## Anwesenheit und Bescheinigungen ohne Papierlisten
+
+Jeder Badge trägt einen QR-Code, und an jedem Eingang liest ihn ein Telefon. Nach dem Kongress liefert Spectacast Pass die Minuten und den Anteil, den jede Person in jeder Session verbracht hat, bereit für Excel. Teilnehmende laden ihre Teilnahmebescheinigung herunter, wenn sie die Anforderungen erfüllen, die Sie festlegen.
+
+{{story:cert}}
+
+## Fragen aus dem Publikum, ohne Mikrofonläufer
+
+Jemand aus dem Publikum öffnet die kostenlose App Spectacast Mic und stellt die Frage über das eigene Telefon. Der Saal hört sie, und die Menschen online hören sie auch.
+
+## Eine Person in der Regie, nicht eine pro Saal
+
+Spectacast Director zeigt alle Säle nebeneinander, und Regeln lassen die Faculty ein, übergeben von einer Person zur nächsten und leiten den Ton. Beim Medizinkongress mit 18 Sälen, für den Director gebaut wurde, verfolgte eine Person alle Säle.
+
+{{shot:director-channels|Spectacast Director mit vier Sälen nebeneinander: wer in jedem Meeting ist, der Warteraum, Preview und Program}}
+
+## Was Sie bei Ihrer Location oder Ihrem AV-Team anfragen
+
+- Ein PC mit Windows 10 oder 11 in jedem Saal und einer in der Regie
+- OBS Studio auf jedem Saal-PC und ein Zoom-Konto, das die Meetings veranstalten kann
+- Ein Netzwerk für alle PCs und WLAN in den Sälen für die Telefone
+- Badges und Anwesenheit brauchen nichts davon: Pass läuft im Browser
+
+Installation, Personal vor Ort und Durchführung der Show sind nicht Teil der Pläne; fragen Sie uns nach einem Angebot.
+
+## Welcher Plan passt
+
+- **Nur Badges, Einlass und Anwesenheit:** Spectacast Pass.
+- **Hybride Säle mit zugeschalteten Vortragenden und Telefonen als Mikrofone:** Spectacast Show.
+- **Alles zusammen, mit Live-Übersetzung:** Spectacast Complete.
+
+Für einen einzelnen Kongress nehmen Sie den Event-Pass: Er gilt für eine Veranstaltung von bis zu 7 Tagen, pro Saal.
+
+{{fit:Pass,Show,Complete}}

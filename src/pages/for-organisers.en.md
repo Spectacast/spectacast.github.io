@@ -1,0 +1,54 @@
+# A congress in the venue and online, without a large crew.
+
+<p class="lede">Spectacast brings your remote faculty onto the screen of each hall, translates the talks live, checks badges at the doors and counts attendance for the certificates. One operator follows every hall.</p>
+
+{{cta}}
+
+{{venue}}
+
+## Remote speakers, on screen like anyone on stage
+
+A surgeon in the operating room, a speaker at home, the slides someone shares: each one appears on the hall's screen as a picture of its own, and they see and hear the room. They join an ordinary Zoom meeting, with nothing new to install.
+
+{{story:feeds}}
+
+## Every talk in the language of your audience
+
+Spectacast Translator listens to the speaker and says it in another language: in the hall, on an interpretation channel of the meeting, or in headsets. Every sentence is shown as heard and as said, so a colleague who knows both languages can check it.
+
+{{story:translate}}
+
+## Attendance and certificates without paper lists
+
+Every badge carries a QR code, and a phone at each door reads it. After the congress, Spectacast Pass gives you the minutes and the percentage each person spent in every session, ready for Excel. Participants download their certificate of attendance when they meet the requirements you set.
+
+{{story:cert}}
+
+## Questions from the floor, without runners
+
+Someone in the audience opens the free Spectacast Mic app and asks through their own phone. The hall hears them, and so do the people online.
+
+## One operator, not one per hall
+
+Spectacast Director shows every hall side by side, and rules admit the faculty, hand over between speakers and route the sound. At the 18-hall medical congress Director was built for, one operator followed all the halls.
+
+{{shot:director-channels|Spectacast Director with four halls side by side: who is in each meeting, the waiting room, Preview and Program}}
+
+## What to ask your venue or AV team
+
+- A PC with Windows 10 or 11 in each hall, and one in the control room
+- OBS Studio on each hall PC, and a Zoom account that can host the meetings
+- One network for all the PCs, and Wi-Fi in the halls for the phones
+- Badges and attendance need none of this: Pass runs in the browser
+
+Installation, on-site crew and show operation are not part of the plans; ask us for a quote.
+
+## Which plan
+
+- **Only badges, doors and attendance:** Spectacast Pass.
+- **Hybrid halls with remote speakers and phone microphones:** Spectacast Show.
+- **All of it, with live translation:** Spectacast Complete.
+
+For a single congress, take the event pass: it covers one event of up to 7 days, per hall.
+
+{{fit:Pass,Show,Complete}}

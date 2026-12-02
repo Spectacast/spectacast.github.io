@@ -756,4 +756,144 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/desarrolladores/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/sviluppatori/"/>
   </url>
+  <url>
+    <loc>https://spectacast.com/how-it-works/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/so-funktioniert-es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/come-funziona/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/so-funktioniert-es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/so-funktioniert-es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/come-funziona/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/como-funciona/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/so-funktioniert-es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/come-funziona/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/come-funziona/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/how-it-works/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/so-funktioniert-es/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/como-funciona/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/come-funziona/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/for/congress-organisers/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/congress-organisers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/kongressveranstalter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/organizadores-de-congresos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/organizzatori-di-congressi/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/fuer/kongressveranstalter/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/congress-organisers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/kongressveranstalter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/organizadores-de-congresos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/organizzatori-di-congressi/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/para/organizadores-de-congresos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/congress-organisers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/kongressveranstalter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/organizadores-de-congresos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/organizzatori-di-congressi/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/per/organizzatori-di-congressi/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/congress-organisers/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/kongressveranstalter/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/organizadores-de-congresos/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/organizzatori-di-congressi/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/for/av-and-production/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/av-and-production/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungstechnik/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/produccion-audiovisual/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/service-audio-video/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/fuer/veranstaltungstechnik/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/av-and-production/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungstechnik/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/produccion-audiovisual/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/service-audio-video/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/para/produccion-audiovisual/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/av-and-production/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungstechnik/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/produccion-audiovisual/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/service-audio-video/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/per/service-audio-video/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/av-and-production/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungstechnik/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/produccion-audiovisual/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/service-audio-video/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/for/venues/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/venues/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungsorte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/sedes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/sedi-congressuali/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/fuer/veranstaltungsorte/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/venues/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungsorte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/sedes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/sedi-congressuali/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/para/sedes/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/venues/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungsorte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/sedes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/sedi-congressuali/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/per/sedi-congressuali/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/venues/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/veranstaltungsorte/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/sedes/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/sedi-congressuali/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/for/companies-and-institutions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/companies-and-institutions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/unternehmen-und-institutionen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/empresas-e-instituciones/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/aziende-e-istituzioni/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/fuer/unternehmen-und-institutionen/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/companies-and-institutions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/unternehmen-und-institutionen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/empresas-e-instituciones/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/aziende-e-istituzioni/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/para/empresas-e-instituciones/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/companies-and-institutions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/unternehmen-und-institutionen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/empresas-e-instituciones/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/aziende-e-istituzioni/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/per/aziende-e-istituzioni/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/for/companies-and-institutions/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/fuer/unternehmen-und-institutionen/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/para/empresas-e-instituciones/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/per/aziende-e-istituzioni/"/>
+  </url>
 </urlset>
