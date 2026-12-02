@@ -16,6 +16,8 @@ import json
 import pathlib
 import re
 
+import venue as venue_drawing
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LANGS = ('en', 'de', 'es', 'it')
 
@@ -277,6 +279,65 @@ def story(lang, name, alt=None):
             f'<div class="viz-stage" data-surface="console" role="img" aria-label="{html.escape(alt)}">'
             f'<div aria-hidden="true">{STORIES[name](t)}</div></div>'
             f'<figcaption><span><b>{t("cap_b")}</b> {t("cap")}</span>{_button(lang)}</figcaption></figure>\n')
+
+
+# ---------- the venue: the whole of Spectacast in one picture ----------
+
+VENUE_NAMES = {
+    'online': {'en': 'ONLINE · ZOOM', 'de': 'ONLINE · ZOOM', 'es': 'EN LÍNEA · ZOOM', 'it': 'ONLINE · ZOOM'},
+    'hall_a': {'en': 'HALL A', 'de': 'SAAL A', 'es': 'SALA A', 'it': 'SALA A'},
+    'hall_b': {'en': 'HALL B', 'de': 'SAAL B', 'es': 'SALA B', 'it': 'SALA B'},
+    'doors': {'en': 'DOORS', 'de': 'EINLASS', 'es': 'ACCESOS', 'it': 'INGRESSI'},
+    'control': {'en': 'CONTROL ROOM', 'de': 'REGIE', 'es': 'SALA DE CONTROL', 'it': 'REGIA'},
+}
+# One step per module: the short name on its tab, the module, and what happens in the picture.
+VENUE_STEPS = (
+    ('Meet', {'en': 'Remote speakers', 'de': 'Zugeschaltete', 'es': 'Ponentes remotos', 'it': 'Relatori remoti'},
+     {'en': "A speaker joins on Zoom from anywhere and appears on the hall's screen, like one more camera.",
+      'de': 'Eine Rednerin schaltet sich per Zoom von irgendwo zu und erscheint auf der Leinwand im Saal, wie eine weitere Kamera.',
+      'es': 'Una ponente se conecta por Zoom desde cualquier lugar y aparece en la pantalla de la sala, como una cámara más.',
+      'it': 'Una relatrice si collega su Zoom da qualunque posto e compare sullo schermo della sala, come una telecamera in più.'}),
+    ('Director', {'en': 'Every hall', 'de': 'Alle Säle', 'es': 'Todas las salas', 'it': 'Tutte le sale'},
+     {'en': 'One operator follows every hall from the control room and steps in where it is needed.',
+      'de': 'Eine Person in der Regie behält alle Säle im Blick und greift ein, wo es nötig ist.',
+      'es': 'Una sola persona sigue todas las salas desde la sala de control e interviene donde hace falta.',
+      'it': 'Una sola persona segue tutte le sale dalla regia e interviene dove serve.'}),
+    ('Mic', {'en': 'Phone mics', 'de': 'Telefon-Mikros', 'es': 'Micrófonos', 'it': 'Microfoni'},
+     {'en': 'A question from the floor goes through the phone that person already has in their hand.',
+      'de': 'Eine Frage aus dem Publikum kommt über das Telefon, das die Person ohnehin in der Hand hat.',
+      'es': 'Una pregunta del público llega a través del teléfono que esa persona ya tiene en la mano.',
+      'it': 'Una domanda dalla platea passa dal telefono che quella persona ha già in mano.'}),
+    ('Translator', {'en': 'Translation', 'de': 'Übersetzung', 'es': 'Traducción', 'it': 'Traduzione'},
+     {'en': 'The speaker talks in Italian. The hall, or the people online, hear it in English.',
+      'de': 'Die Rednerin spricht Italienisch. Der Saal oder die Zugeschalteten hören es auf Englisch.',
+      'es': 'La ponente habla en italiano. La sala, o quienes están en línea, la oyen en inglés.',
+      'it': 'La relatrice parla in italiano. La sala, o chi è online, la sente in inglese.'}),
+    ('Pass', {'en': 'Badges', 'de': 'Badges', 'es': 'Acreditaciones', 'it': 'Badge'},
+     {'en': 'A scan at the door answers in green and counts who attended which session, and for how long.',
+      'de': 'Ein Scan am Eingang antwortet in Grün und zählt, wer welche Sitzung besucht hat und wie lange.',
+      'es': 'Una lectura en la puerta responde en verde y cuenta quién asistió a qué sesión y durante cuánto tiempo.',
+      'it': "Una lettura all'ingresso risponde in verde e conta chi ha seguito quale sessione, e per quanto tempo."}),
+)
+VENUE_ALT = {
+    'en': 'Animation: a congress venue seen from above, with two halls, a control room, the doors and the people online. In turn: a remote speaker from the Zoom meeting appears on the screen of Hall A; the control room follows both halls; someone in the audience of Hall B asks a question through a phone; the speaker in Hall B is translated from Italian into English; a badge is read at the doors and the answer is green.',
+    'de': 'Animation: eine Kongress-Location von oben, mit zwei Sälen, der Regie, dem Einlass und den Zugeschalteten. Nacheinander: Eine zugeschaltete Rednerin aus dem Zoom-Meeting erscheint auf der Leinwand von Saal A; die Regie behält beide Säle im Blick; jemand im Publikum von Saal B stellt über ein Telefon eine Frage; die Rednerin in Saal B wird vom Italienischen ins Englische übersetzt; am Einlass wird ein Badge gescannt, und die Antwort ist grün.',
+    'es': 'Animación: la sede de un congreso vista desde arriba, con dos salas, la sala de control, los accesos y las personas en línea. Por turnos: una ponente remota de la reunión de Zoom aparece en la pantalla de la Sala A; la sala de control sigue las dos salas; alguien del público de la Sala B hace una pregunta con un teléfono; a la ponente de la Sala B se la traduce del italiano al inglés; en los accesos se lee una acreditación y la respuesta es verde.',
+    'it': "Animazione: la sede di un congresso vista dall'alto, con due sale, la regia, gli ingressi e le persone online. A turno: una relatrice remota dalla riunione Zoom compare sullo schermo della Sala A; la regia segue entrambe le sale; qualcuno in platea nella Sala B fa una domanda con il telefono; la relatrice della Sala B viene tradotta dall'italiano all'inglese; agli ingressi viene letto un badge e la risposta è verde.",
+}
+
+
+def venue(lang, beat=3600):
+    """The venue picture with its five steps: tabs to pick a step, one line that says what happens in it."""
+    names = {k: html.escape(v[lang], quote=False) for k, v in VENUE_NAMES.items()}
+    tabs, lines = [], []
+    for i, (module, tab, text) in enumerate(VENUE_STEPS, 1):
+        tabs.append(f'<button type="button" class="vc-tab" data-go="{i}"><i>{i:02d}</i><em>{module}</em><b>{html.escape(tab[lang], quote=False)}</b></button>')
+        lines.append(f'<p class="vc-p" data-n="{i}"><b>Spectacast {module}</b> {html.escape(text[lang], quote=False)}</p>')
+    return (f'<figure class="viz venue" data-surface="console" data-viz data-cycle data-steps="{len(VENUE_STEPS)}" data-beat="{beat}" style="--beat:{beat}ms">'
+            f'<div class="venue-stage" role="img" aria-label="{html.escape(VENUE_ALT[lang])}">'
+            f'<div aria-hidden="true">{venue_drawing.svg(names)}</div></div>'
+            f'<div class="vc"><div class="vc-tabs">{"".join(tabs)}</div>'
+            f'<div class="vc-panels">{"".join(lines)}</div>{_button(lang)}</div></figure>')
 
 
 # ---------- recorded loops ----------

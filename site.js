@@ -3,7 +3,6 @@
 (function () {
   var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var figures = document.querySelectorAll('[data-viz]');
-  if (!figures.length) return;
 
   function setUp(figure) {
     // A loop recorded for light and for dark pages has two videos; the style sheet shows one of them.
@@ -15,8 +14,17 @@
     var button = figure.querySelector('.viz-pp');
     var stopped = still;      // the visitor's own choice
     var visible = false;
-    var steps = !still && +figure.dataset.steps || 0, beat = 0, timer = 0;
-    if (steps) figure.dataset.step = 0;
+    // A story in steps builds up once and starts again. A picture that cycles (the venue) shows one step at a
+    // time, each complete in itself: it can be stepped by hand, also by visitors who switched motion off.
+    var cycle = figure.hasAttribute('data-cycle');
+    var steps = (cycle || !still) && +figure.dataset.steps || 0, beat = cycle ? 1 : 0, timer = 0;
+    var every = +figure.dataset.beat || 1300;
+    var tabs = figure.querySelectorAll('[data-go]');
+    function show(n) {
+      figure.dataset.step = n;
+      for (var i = 0; i < tabs.length; i++) tabs[i].setAttribute('aria-pressed', +tabs[i].dataset.go === n ? 'true' : 'false');
+    }
+    if (steps) show(beat);
 
     function apply() {
       var run = visible && !stopped;
@@ -34,7 +42,7 @@
         figure.classList.toggle('paused', !run);
         if (steps) {
           // Only start or stop the beat when that changes: the browser reports on scrolling many times over.
-          if (run) { if (!timer) timer = setInterval(next, 1300); }
+          if (run) { if (!timer) timer = setInterval(next, every); }
           else { clearInterval(timer); timer = 0; }
         }
       }
@@ -42,6 +50,7 @@
     }
     // A story told in steps: one more every beat, three beats on the last, then from the start.
     function next() {
+      if (cycle) { beat = beat >= steps ? 1 : beat + 1; show(beat); return; }
       beat = beat >= steps + 3 ? 0 : beat + 1;
       figure.dataset.step = Math.min(beat, steps);
     }
@@ -51,14 +60,20 @@
 
     // An animated explanation moves only once this script is here to pause it; until then it is its still.
     if (!videos.length && !still) figure.classList.add('on');
-    if (button && (videos.length || !still)) {
+    for (var t = 0; t < tabs.length; t++) tabs[t].addEventListener('click', function () {
+      // Picking a step is looking at it: it stays until Play is pressed.
+      beat = +this.dataset.go; show(beat);
+      clearInterval(timer); timer = 0;
+      stopped = true; apply();
+    });
+    if (button && (videos.length || !still || cycle)) {
       button.hidden = false;
       button.addEventListener('click', function () {
         stopped = !stopped;
         // Whoever presses Play is looking at it, however little of it the window shows.
         if (!stopped) visible = true;
         // A story in steps is paused on its whole picture, not on a half-built one, and plays again from the start.
-        if (steps) { beat = 0; if (stopped) delete figure.dataset.step; else figure.dataset.step = 0; }
+        if (steps && !cycle) { beat = 0; if (stopped) delete figure.dataset.step; else figure.dataset.step = 0; }
         apply();
       });
     }
@@ -75,4 +90,57 @@
     }
   }
   figures.forEach(setUp);
+
+  // The menus of the header: they open on hover and on keyboard focus without this script; here a click or a
+  // tap opens and closes them, Escape closes them, and so does a click anywhere else.
+  var menus = document.querySelectorAll('.site-head .menu');
+  function closeAll(except) {
+    for (var i = 0; i < menus.length; i++) if (menus[i] !== except) {
+      menus[i].classList.remove('open');
+      menus[i].querySelector('.menu-btn').setAttribute('aria-expanded', 'false');
+    }
+  }
+  menus.forEach(function (menu) {
+    var btn = menu.querySelector('.menu-btn');
+    function toggle(e) {
+      e.preventDefault();
+      var open = !menu.classList.contains('open');
+      closeAll(menu);
+      menu.classList.toggle('open', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    // With this script the link is a button: Space works on it as well as Enter.
+    btn.setAttribute('role', 'button');
+    btn.addEventListener('click', toggle);
+    btn.addEventListener('keydown', function (e) { if (e.key === ' ' || e.key === 'Spacebar') toggle(e); });
+    // Leaving the menu with the keyboard closes it.
+    menu.addEventListener('focusout', function (e) {
+      if (e.relatedTarget && !menu.contains(e.relatedTarget)) { menu.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    });
+  });
+  document.addEventListener('click', function (e) { if (!e.target.closest || !e.target.closest('.site-head .menu')) closeAll(); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key !== 'Escape') return;
+    var was = document.querySelector('.site-head .menu.open .menu-btn');
+    closeAll();
+    if (was) was.focus();
+    var sheet = document.querySelector('.site-head .burger[open]');
+    if (sheet) { sheet.open = false; sheet.querySelector('summary').focus(); }
+  });
+  var burger = document.querySelector('.site-head .burger');
+  if (burger) burger.addEventListener('focusout', function (e) {
+    if (e.relatedTarget && !burger.contains(e.relatedTarget)) burger.open = false;
+  });
+  if (menus.length) document.documentElement.classList.add('js');
+
+  // Rows that scroll sideways on a phone: the chip that was picked, or the card that has the focus, comes into view.
+  document.querySelectorAll('.rs > input').forEach(function (input) {
+    input.addEventListener('change', function () {
+      var label = document.querySelector('.rs-list label[for="' + input.id + '"]');
+      if (label && label.scrollIntoView) label.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    });
+  });
+  document.querySelectorAll('.pl-row .pl').forEach(function (card) {
+    card.addEventListener('focus', function () { if (card.scrollIntoView) card.scrollIntoView({ block: 'nearest', inline: 'center' }); });
+  });
 })();

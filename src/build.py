@@ -73,37 +73,130 @@ PAGES['downloads'] = {'en': 'downloads/', 'de': 'de/downloads/', 'es': 'es/desca
 PAGES['contact'] = {'en': 'contact/', 'de': 'de/kontakt/', 'es': 'es/contacto/', 'it': 'it/contatti/'}
 PAGES['security'] = {'en': 'security/', 'de': 'de/sicherheit/', 'es': 'es/seguridad/', 'it': 'it/sicurezza/'}
 PAGES['developers'] = {'en': 'developers/', 'de': 'de/entwickler/', 'es': 'es/desarrolladores/', 'it': 'it/sviluppatori/'}
+# The whole setup on one page, and one page for each kind of visitor (the menu's "Who it's for").
+PAGES['how'] = {'en': 'how-it-works/', 'de': 'de/so-funktioniert-es/', 'es': 'es/como-funciona/', 'it': 'it/come-funziona/'}
+AUDIENCES = ('for-organisers', 'for-production', 'for-venues', 'for-organisations')
+PAGES['for-organisers'] = {'en': 'for/congress-organisers/', 'de': 'de/fuer/kongressveranstalter/',
+                           'es': 'es/para/organizadores-de-congresos/', 'it': 'it/per/organizzatori-di-congressi/'}
+PAGES['for-production'] = {'en': 'for/av-and-production/', 'de': 'de/fuer/veranstaltungstechnik/',
+                           'es': 'es/para/produccion-audiovisual/', 'it': 'it/per/service-audio-video/'}
+PAGES['for-venues'] = {'en': 'for/venues/', 'de': 'de/fuer/veranstaltungsorte/', 'es': 'es/para/sedes/', 'it': 'it/per/sedi-congressuali/'}
+PAGES['for-organisations'] = {'en': 'for/companies-and-institutions/', 'de': 'de/fuer/unternehmen-und-institutionen/',
+                              'es': 'es/para/empresas-e-instituciones/', 'it': 'it/per/aziende-e-istituzioni/'}
 # Pages about us and about how we work: a title block, then one row or one card per section.
 INFO = ('contact', 'security', 'developers')
+# Pages laid out like a product page (title block, then one row per section) that are not a module.
+STORY_PAGES = ('how',) + AUDIENCES
 # Paths served by other programs behind the same domain: links to them are not checked here.
 OTHER_APPS = ('/account', '/pass', '/program', '/meet')
 
 LABELS = {
-    'en': {'cta_title': 'Planning a congress or a hybrid show?', 'cta_text': 'Tell us how many halls you have and what they need to do. We will show you Spectacast on a setup like yours.', 'foot_tag': 'Live hybrid events, from one control room.', 'f_resources': 'Resources', 'f_legal': 'Legal', 'f_contact': 'Contact', 'guide': 'Read the guide', 'others': 'The other modules', 
+    'en': {'demo': 'Ask for a demo', 'cta_title': 'Planning a hybrid event?', 'prelaunch': 'Version 1.0 is not on sale yet. Until launch day we set Spectacast up with you.', 'cta_text': 'Tell us how many halls you have and what they need to do. We will show you Spectacast on a setup like yours.', 'foot_tag': 'Live hybrid events, from one control room.', 'f_resources': 'Resources', 'f_legal': 'Legal', 'f_contact': 'Contact', 'guide': 'Read the guide', 'others': 'The other modules', 
            'overview': 'Overview', 'docs': 'Docs', 'downloads': 'Downloads', 'guides': 'Guides', 'soon': 'Downloads open on launch day of version 1.0. Until then, write to us and we set up Spectacast with you.',
            'developers': 'Developers', 'security': 'Security and data', 'terms': 'Terms', 'refunds': 'Refund Policy', 'privacy': 'Privacy', 'pricing': 'Pricing',
            'product': 'Product', 'contact': 'Contact us', 'signin': 'Sign in', 'trial': 'Start free trial',
            'menu': 'Main menu', 'plans': 'Included in', 'see_pricing': 'See pricing', 'more': 'More about', 'products': 'Products', 'langs': 'Language',
            'draft': 'Draft: the highlighted parts are still to be filled in.'},
-    'de': {'cta_title': 'Planen Sie einen Kongress oder eine hybride Veranstaltung?', 'cta_text': 'Sagen Sie uns, wie viele Säle Sie haben und was sie leisten sollen. Wir zeigen Ihnen Spectacast an einem Aufbau wie Ihrem.', 'foot_tag': 'Hybride Live-Veranstaltungen, aus einer Regie.', 'f_resources': 'Ressourcen', 'f_legal': 'Rechtliches', 'f_contact': 'Kontakt', 'guide': 'Zur Anleitung', 'others': 'Die anderen Module', 
-           'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'soon': 'Die Downloads öffnen am Tag der Veröffentlichung von Version 1.0. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
+    'de': {'demo': 'Demo anfragen', 'cta_title': 'Sie planen eine hybride Veranstaltung?', 'prelaunch': 'Version 1.0 ist noch nicht im Verkauf. Bis zum Erscheinungstag richten wir Spectacast gemeinsam mit Ihnen ein.', 'cta_text': 'Sagen Sie uns, wie viele Säle Sie haben und was sie leisten sollen. Wir zeigen Ihnen Spectacast an einem Aufbau wie Ihrem.', 'foot_tag': 'Hybride Live-Veranstaltungen, aus einer Regie.', 'f_resources': 'Ressourcen', 'f_legal': 'Rechtliches', 'f_contact': 'Kontakt', 'guide': 'Zur Anleitung', 'others': 'Die anderen Module', 
+           'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'soon': 'Die Downloads stehen ab dem Erscheinungstag von Version 1.0 bereit. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
            'developers': 'Entwickler', 'security': 'Sicherheit und Daten', 'terms': 'AGB', 'refunds': 'Erstattungen', 'privacy': 'Datenschutz', 'pricing': 'Preise',
            'product': 'Produkt', 'contact': 'Kontakt', 'signin': 'Anmelden', 'trial': 'Kostenlos testen',
            'menu': 'Hauptmenü', 'plans': 'Enthalten in', 'see_pricing': 'Preise ansehen', 'more': 'Mehr über', 'products': 'Produkte', 'langs': 'Sprache',
            'draft': 'Entwurf: Die markierten Stellen sind noch zu ergänzen.'},
-    'es': {'cta_title': '¿Preparas un congreso o un evento híbrido?', 'cta_text': 'Cuéntanos cuántas salas tienes y qué deben hacer. Te enseñamos Spectacast en un montaje como el tuyo.', 'foot_tag': 'Eventos híbridos en directo, desde una sola sala de control.', 'f_resources': 'Recursos', 'f_legal': 'Legal', 'f_contact': 'Contacto', 'guide': 'Leer la guía', 'others': 'Los otros módulos', 
+    'es': {'demo': 'Pide una demo', 'cta_title': '¿Preparas un evento híbrido?', 'prelaunch': 'La versión 1.0 aún no está a la venta. Hasta el día del lanzamiento configuramos Spectacast contigo.', 'cta_text': 'Cuéntanos cuántas salas tienes y qué deben hacer. Te enseñamos Spectacast en un montaje como el tuyo.', 'foot_tag': 'Eventos híbridos en directo, desde una sola sala de control.', 'f_resources': 'Recursos', 'f_legal': 'Legal', 'f_contact': 'Contacto', 'guide': 'Leer la guía', 'others': 'Los otros módulos', 
            'overview': 'Resumen', 'docs': 'Ayuda', 'downloads': 'Descargas', 'guides': 'Guías', 'soon': 'Las descargas se abren el día del lanzamiento de la versión 1.0. Hasta entonces, escríbenos y configuramos Spectacast contigo.',
            'developers': 'Desarrolladores', 'security': 'Seguridad y datos', 'terms': 'Términos', 'refunds': 'Reembolsos', 'privacy': 'Privacidad', 'pricing': 'Precios',
            'product': 'Producto', 'contact': 'Contacto', 'signin': 'Iniciar sesión', 'trial': 'Prueba gratis',
            'menu': 'Menú principal', 'plans': 'Incluido en', 'see_pricing': 'Ver precios', 'more': 'Más sobre', 'products': 'Productos', 'langs': 'Idioma',
            'draft': 'Borrador: las partes resaltadas aún están por completar.'},
-    'it': {'cta_title': 'Stai preparando un congresso o un evento ibrido?', 'cta_text': 'Dicci quante sale hai e cosa devono fare. Ti mostriamo Spectacast su un allestimento come il tuo.', 'foot_tag': "Eventi ibridi dal vivo, da un'unica regia.", 'f_resources': 'Risorse', 'f_legal': 'Note legali', 'f_contact': 'Contatti', 'guide': 'Leggi la guida', 'others': 'Gli altri moduli', 
-           'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'soon': 'I download aprono il giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
+    'it': {'demo': 'Chiedi una demo', 'cta_title': 'Stai preparando un evento ibrido?', 'prelaunch': 'La versione 1.0 non è ancora in vendita. Fino al giorno del lancio configuriamo Spectacast insieme a te.', 'cta_text': 'Dicci quante sale hai e cosa devono fare. Ti mostriamo Spectacast su un allestimento come il tuo.', 'foot_tag': "Eventi ibridi dal vivo, da un'unica regia.", 'f_resources': 'Risorse', 'f_legal': 'Note legali', 'f_contact': 'Contatti', 'guide': 'Leggi la guida', 'others': 'Gli altri moduli', 
+           'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'soon': 'I download saranno disponibili dal giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
            'developers': 'Sviluppatori', 'security': 'Sicurezza e dati', 'terms': 'Termini', 'refunds': 'Rimborsi', 'privacy': 'Privacy', 'pricing': 'Prezzi',
            'product': 'Prodotto', 'contact': 'Contattaci', 'signin': 'Accedi', 'trial': 'Prova gratis',
            'menu': 'Menu principale', 'plans': 'Incluso in', 'see_pricing': 'Vedi i prezzi', 'more': 'Scopri', 'products': 'Prodotti', 'langs': 'Lingua',
            'draft': 'Bozza: le parti evidenziate sono ancora da completare.'},
 }
+# The menu, the new pages' names with their one line, and the home page's row of plans.
+MENU = {
+    'en': {
+        'docs_menu': 'Help',
+        'for': "Who it's for",
+        'how': 'How it works',
+        'how_sub': 'The whole setup in one picture',
+        'burger': 'Menu',
+        'see_how': 'See how it works',
+        'lang_now': 'Language: English',
+        'for-organisers': ('Congress organisers', 'Remote faculty, translation, attendance and certificates'),
+        'for-production': ('AV and production teams', 'Every hall from one desk, with the equipment you already use'),
+        'for-venues': ('Venues', 'Halls that are ready for hybrid events all year'),
+        'for-organisations': ('Companies and institutions', 'Town halls, lectures, assemblies and trainings'),
+        'plan_from': 'from',
+        'compare': 'Compare the plans',
+        'per_hall_event': 'per hall and event',
+        'per_hall_year': 'per hall and year',
+        'modules': 'The modules',
+        'fit': 'Plans that fit',
+    },
+    'de': {
+        'docs_menu': 'Hilfe',
+        'for': 'Für wen',
+        'how': 'So funktioniert es',
+        'how_sub': 'Der ganze Aufbau in einem Bild',
+        'burger': 'Menü',
+        'see_how': 'So funktioniert es',
+        'lang_now': 'Sprache: Deutsch',
+        'for-organisers': ('Kongressveranstalter', 'Zugeschaltete Vortragende, Übersetzung, Anwesenheit und Bescheinigungen'),
+        'for-production': ('AV- und Produktionsteams', 'Alle Säle von einem Platz aus, mit der Technik, die Sie schon haben'),
+        'for-venues': ('Locations', 'Säle, die das ganze Jahr für hybride Veranstaltungen bereit sind'),
+        'for-organisations': ('Unternehmen und Institutionen', 'Town Halls, Vorlesungen, Versammlungen und Schulungen'),
+        'plan_from': 'ab',
+        'compare': 'Pläne vergleichen',
+        'per_hall_event': 'pro Saal und Event',
+        'per_hall_year': 'pro Saal und Jahr',
+        'modules': 'Die Module',
+        'fit': 'Passende Pläne',
+    },
+    'es': {
+        'docs_menu': 'Ayuda',
+        'for': 'Para quién',
+        'how': 'Cómo funciona',
+        'how_sub': 'Todo el montaje en una sola imagen',
+        'burger': 'Menú',
+        'see_how': 'Ver cómo funciona',
+        'lang_now': 'Idioma: español',
+        'for-organisers': ('Organizadores de congresos', 'Ponentes remotos, traducción, asistencia y certificados'),
+        'for-production': ('Audiovisuales y producción', 'Todas las salas desde un solo puesto, con el equipo que ya tienes'),
+        'for-venues': ('Sedes y recintos', 'Salas listas todo el año para eventos híbridos'),
+        'for-organisations': ('Empresas e instituciones', 'Reuniones de empresa, clases, asambleas y formaciones'),
+        'plan_from': 'desde',
+        'compare': 'Comparar los planes',
+        'per_hall_event': 'por sala y evento',
+        'per_hall_year': 'por sala y año',
+        'modules': 'Los módulos',
+        'fit': 'Planes que encajan',
+    },
+    'it': {
+        'docs_menu': 'Guida',
+        'for': 'Per chi',
+        'how': 'Come funziona',
+        'how_sub': "Tutto l'allestimento in una sola immagine",
+        'burger': 'Menu',
+        'see_how': 'Guarda come funziona',
+        'lang_now': 'Lingua: italiano',
+        'for-organisers': ('Organizzatori di congressi', 'Relatori remoti, traduzione, presenze e attestati'),
+        'for-production': ('Service audio-video e produzione', 'Tutte le sale da una sola postazione, con le attrezzature che hai già'),
+        'for-venues': ('Sedi congressuali', "Sale pronte tutto l'anno per eventi ibridi"),
+        'for-organisations': ('Aziende e istituzioni', 'Convention aziendali, lezioni, assemblee e corsi'),
+        'plan_from': 'da',
+        'compare': 'Confronta i piani',
+        'per_hall_event': 'per sala ed evento',
+        'per_hall_year': 'per sala e anno',
+        'modules': 'I moduli',
+        'fit': 'Piani adatti',
+    },
+}
+for _l, _m in MENU.items():
+    LABELS[_l].update(_m)
 TRADEMARKS = ('Zoom is a trademark of Zoom Communications, Inc. NDI is a registered trademark of Vizrt NDI AB. '
               'OBS Studio is a project of the OBS Project.')
 DATE = {'en': '18 November 2026', 'de': '18. November 2026', 'es': '18 de noviembre de 2026', 'it': '18 novembre 2026'}
@@ -153,33 +246,58 @@ def alternates(key):
 
 
 def header(lang, key):
+    """The header: on a wide window a menu with two lists (the product, who it is for), on a narrow one a single
+    button that opens everything. The lists open on hover and on keyboard focus; site.js adds click and Escape."""
     l = LABELS[lang]
-    current = ' aria-current="page"' if key == 'pricing' else ''
-    in_docs = ' aria-current="page"' if key in DOCS else ''
-    nav = [f'<a class="nav-product" href="{url(lang, "home")}#modules">{l["product"]}</a>',
-           f'<a href="{url(lang, "pricing")}"{current}>{l["pricing"]}</a>',
-           f'<a href="{url(lang, "docs")}"{in_docs}>{l["docs"]}</a>']
-    langs = ''.join(f'<a href="{url(x, key)}" hreflang="{x}" lang="{x}" aria-label="{NAMES[x]}">{x.upper()}</a>'
-                    for x in LANGS if x != lang)
+
+    def cur(*keys):
+        return ' aria-current="page"' if key in keys else ''
+
+    def item(k, title, text, lead=''):
+        return (f'<a class="m-item{lead}" href="{url(lang, k)}"{cur(k)}><b>{title}</b>'
+                f'<span>{html.escape(text, quote=False)}</span></a>')
+    product = [item('how', l['how'], l['how_sub'], ' m-lead')] + [
+        item(p, f'<i>Spectacast</i> {p.capitalize()}', tagline(lang, p)) for p in PRODUCTS]
+    whom = [item(k, html.escape(l[k][0], quote=False), l[k][1]) for k in AUDIENCES]
+    in_product = ' aria-current="true"' if key in PRODUCTS + ('how',) else ''
+    in_for = ' aria-current="true"' if key in AUDIENCES else ''
+    nav = (f'<div class="menu"><a class="menu-btn" href="{url(lang, "how")}" aria-expanded="false"{in_product}>{l["product"]}</a>'
+           f'<div class="menu-panel two">{"".join(product)}</div></div>'
+           f'<div class="menu"><a class="menu-btn" href="{url(lang, "home")}#for" aria-expanded="false"{in_for}>{l["for"]}</a>'
+           f'<div class="menu-panel">{"".join(whom)}</div></div>'
+           f'<a href="{url(lang, "pricing")}"{cur("pricing")}>{l["pricing"]}</a>'
+           f'<a href="{url(lang, "docs")}"{" aria-current=" + chr(34) + "true" + chr(34) if key in DOCS else ""}>{l["docs_menu"]}</a>')
+    lang_links = ''.join(
+        f'<a class="m-lang" href="{url(x, key)}" hreflang="{x}" lang="{x}"{" aria-current=" + chr(34) + "true" + chr(34) if x == lang else ""}>{NAMES[x]}</a>'
+        for x in LANGS)
+    langs = (f'<div class="menu langs"><a class="menu-btn" href="#languages" aria-expanded="false" '
+             f'aria-label="{lang.upper()}, {l["lang_now"]}">{lang.upper()}</a><div class="menu-panel">{lang_links}</div></div>')
     if LAUNCHED:
         cta = (f'<a class="signin" href="{SIGN_IN}">{l["signin"]}</a>'
                f'<a class="sc-btn sc-btn--primary" href="{TRIAL}">{l["trial"]}</a>')
     else:
-        here = ' aria-current="page"' if key == 'contact' else ''
-        cta = f'<a class="sc-btn sc-btn--primary" href="{url(lang, "contact")}"{here}>{l["contact"]}</a>'
+        cta = f'<a class="sc-btn sc-btn--primary" href="{url(lang, "contact")}"{cur("contact")}>{l["contact"]}</a>'
+    sheet = (f'<p>{l["product"]}</p>{"".join(product)}<p>{l["for"]}</p>{"".join(whom)}'
+             f'<a class="m-plain" href="{url(lang, "pricing")}"{cur("pricing")}>{l["pricing"]}</a>'
+             f'<a class="m-plain" href="{url(lang, "docs")}">{l["docs_menu"]}</a>'
+             f'<a class="m-plain" href="{url(lang, "contact")}"{cur("contact")}>{l["contact"]}</a>'
+             f'<div class="m-langs">{lang_links}</div>')
     return f'''<header class="site-head">
     <a class="brand" href="{url(lang, 'home')}">{MARK_SVG}spectacast</a>
-    <nav aria-label="{l['menu']}">{''.join(nav)}</nav>
-    <nav class="langs" aria-label="{l['langs']}">{langs}</nav>
+    <nav class="main-nav" aria-label="{l['menu']}">{nav}</nav>
+    {langs}
     <div class="cta">{cta}</div>
+    <details class="burger"><summary aria-label="{l['burger']}"><span class="burger-icon" aria-hidden="true"></span><span class="burger-word">{l['burger']}</span></summary>
+      <nav class="sheet" aria-label="{l['burger']}">{sheet}</nav></details>
   </header>'''
 
 
-TAGLINES = {'director': 'The control room.', 'meet': 'The meeting, as separate feeds.', 'mic': 'Phones as microphones.',
-            'translator': 'Live translation, as an audio source.', 'pass': 'Badges, doors and attendance.'}
+# One plain line per module, as on the home page: what it gives you, not how it does it.
+TAGLINES = {'director': 'Every hall on one screen', 'meet': 'Remote speakers on screen', 'mic': 'Phones as microphones',
+            'translator': 'Live translation', 'pass': 'Badges and attendance'}
 SUPPORT = 'support@spectacast.com'
 # Pages that end with the invitation to get in touch: the ones a buyer reads, not the manuals or the legal texts.
-SELLING = ('home', 'pricing', 'developers') + PRODUCTS
+SELLING = ('home', 'pricing', 'developers') + PRODUCTS + STORY_PAGES
 
 
 def tagline(lang, product):
@@ -187,26 +305,30 @@ def tagline(lang, product):
     return t if lang == 'en' else T.BODY[t][lang]
 
 
-def cta_buttons(lang, pricing=True):
-    """The buttons that invite a visitor in: before the launch, to write to us; from launch day, to start the trial."""
+def cta_buttons(lang, pricing=True, how=False):
+    """The buttons that invite a visitor in: before the launch, to write to us; from launch day, to start the trial.
+    Beside it the way to the prices, or (on the home page) to the page that explains the whole setup."""
     l = LABELS[lang]
     if LAUNCHED:
         first = f'<a class="sc-btn sc-btn--primary" href="{TRIAL}">{l["trial"]}</a>'
     else:
-        first = f'<a class="sc-btn sc-btn--primary" href="{url(lang, "contact")}">{l["contact"]}</a>'
+        first = f'<a class="sc-btn sc-btn--primary" href="{url(lang, "contact")}">{l["demo"]}</a>'
+    if how:
+        return first + f'<a class="sc-btn" href="{url(lang, "how")}">{l["see_how"]}</a>'
     return first + (f'<a class="sc-btn" href="{url(lang, "pricing")}">{l["see_pricing"]}</a>' if pricing else '')
 
 
 def closing(lang, key):
     l = LABELS[lang]
-    return f'''<aside class="closing">
+    note = '' if LAUNCHED else f'\n      <p class="prelaunch">{l["prelaunch"]}</p>'
+    return f'''<aside class="closing" data-surface="console">
     <div>
       <h2>{l['cta_title']}</h2>
       <p>{l['cta_text']}</p>
     </div>
     <div class="closing-act">
       <div class="cta-row">{cta_buttons(lang, key != 'pricing')}</div>
-      <p><a href="mailto:{CONTACT}">{CONTACT}</a></p>
+      <p><a href="mailto:{CONTACT}">{CONTACT}</a></p>{note}
     </div>
   </aside>
   '''
@@ -219,9 +341,10 @@ def footer(lang, key):
         items = ''.join(f'<li><a href="{h}">{t}</a></li>' for h, t in links)
         return f'<div><p class="foot-title">{title}</p><ul>{items}</ul></div>'
     cols = [
-        col(l['products'], [(url(lang, p), p.capitalize()) for p in PRODUCTS]),
-        col(l['f_resources'], [(url(lang, k), l[k]) for k in ('pricing', 'docs', 'developers', 'downloads')]),
-        col(l['f_legal'], [(url(lang, k), l[k]) for k in ('terms', 'refunds', 'privacy', 'security')]),
+        col(l['products'], [(url(lang, 'how'), l['how'])] + [(url(lang, p), p.capitalize()) for p in PRODUCTS]),
+        col(l['for'], [(url(lang, k), l[k][0]) for k in AUDIENCES]),
+        col(l['f_resources'], [(url(lang, k), l[k]) for k in ('pricing', 'docs', 'developers', 'downloads', 'security')]),
+        col(l['f_legal'], [(url(lang, k), l[k]) for k in ('terms', 'refunds', 'privacy')]),
         col(l['f_contact'], [(url(lang, 'contact'), l['contact']), (f'mailto:{CONTACT}', CONTACT), (f'mailto:{SUPPORT}', SUPPORT)]),
     ]
     langs = ' · '.join(NAMES[x] if x == lang else f'<a href="{url(x, key)}" hreflang="{x}" lang="{x}">{NAMES[x]}</a>'
@@ -238,7 +361,7 @@ def footer(lang, key):
     </div>
     <div class="foot-base">
       <p>© 2026 {seller} · spectacast.com</p>
-      <p>{langs}</p>
+      <p id="languages">{langs}</p>
     </div>
     <p class="marks">{html.escape(marks, quote=False)}</p>
   </footer>'''
@@ -267,12 +390,15 @@ def og_image(body):
     return f'{SITE}/img/og/{name}.jpg'
 
 
+SKIP = {'en': 'Skip to content', 'de': 'Zum Inhalt springen', 'es': 'Saltar al contenido', 'it': 'Vai al contenuto'}
+
+
 def frame(lang, key, title, description, body, main_class):
     """A whole page: head tags, header, the page's own body and the footer."""
     full_title = title if key == 'home' or title.startswith('Spectacast') else f'{title} · Spectacast'
     d = html.escape(description)
-    # Only the pages with something that moves load the small script that pauses and plays it.
-    script = '\n<script src="/site.js" defer></script>' if 'data-viz' in body else ''
+    # One small script: it pauses and plays what moves, and opens the menus on a click.
+    script = '\n<script src="/site.js" defer></script>'
     return f'''<!doctype html>
 <html lang="{lang}" class="sc">
 <head>
@@ -294,9 +420,10 @@ def frame(lang, key, title, description, body, main_class):
 <link rel="stylesheet" href="/site.css">{script}
 </head>
 <body>
+<a class="skip" href="#main">{SKIP[lang]}</a>
 <div class="wrap">
   {header(lang, key)}
-  <main class="{main_class}">
+  <main id="main" class="{main_class}">
 {body}
   </main>
   {footer(lang, key)}
@@ -308,18 +435,57 @@ def frame(lang, key, title, description, body, main_class):
 
 # ---------- pages from Markdown ----------
 
+# The pricing page's helper: what you need, and the plan that holds it; then what a hall is, since every price is per hall.
+PICK = {
+    'en': ('Which plan?', (('Badges, doors and attendance only', 'Pass'),
+                           ('A control room for your halls, without the online meeting', 'Director'),
+                           ('Hybrid halls: remote speakers on screen and phones as microphones', 'Show'),
+                           ('All of it, with live translation and Pass', 'Complete')),
+           'What is a hall?', 'One room with its own hall PC. For Pass, you count doors instead. One control-room PC is included in every plan.'),
+    'de': ('Welcher Plan?', (('Nur Badges, Einlass und Anwesenheit', 'Pass'),
+                             ('Eine Regie für Ihre Säle, ohne Online-Meeting', 'Director'),
+                             ('Hybride Säle: zugeschaltete Vortragende auf der Leinwand und Telefone als Mikrofone', 'Show'),
+                             ('Alles, mit Live-Übersetzung und Pass', 'Complete')),
+           'Was ist ein Saal?', 'Ein Raum mit eigenem Saal-PC. Bei Pass zählen stattdessen die Eingänge. Ein Regie-PC ist in jedem Plan enthalten.'),
+    'es': ('¿Qué plan?', (('Solo acreditaciones, accesos y asistencia', 'Pass'),
+                          ('Una sala de control para tus salas, sin la reunión en línea', 'Director'),
+                          ('Salas híbridas: ponentes remotos en pantalla y teléfonos como micrófonos', 'Show'),
+                          ('Todo, con traducción en directo y Pass', 'Complete')),
+           '¿Qué es una sala?', 'Un espacio con su propio PC de sala. En Pass se cuentan las puertas. Un PC de control está incluido en todos los planes.'),
+    'it': ('Quale piano?', (('Solo badge, ingressi e presenze', 'Pass'),
+                            ('Una regia per le tue sale, senza la riunione online', 'Director'),
+                            ('Sale ibride: relatori remoti sullo schermo e telefoni come microfoni', 'Show'),
+                            ('Tutto, con traduzione simultanea e Pass', 'Complete')),
+           "Che cos'è una sala?", 'Un ambiente con il proprio PC di sala. Per Pass si contano invece gli ingressi. Un PC di regia è incluso in ogni piano.'),
+}
+
+
 def plans_html(lang):
-    p = C.PLANS[lang]
-    out = [f'''<div class="billing" role="radiogroup" aria-label="{p['from']}">
-  <input type="radio" name="billing" id="b-year" checked><label for="b-year">{p['year']}</label>
-  <input type="radio" name="billing" id="b-event"><label for="b-event">{p['event']}</label>
+    p, l = C.PLANS[lang], LABELS[lang]
+    title, rows, hall_q, hall_a = PICK[lang]
+    picks = ''.join(f'<a href="#plan-{name.lower()}"><span>{html.escape(need, quote=False)}</span>'
+                    f'<b><i>Spectacast</i> {name}</b><em>{l["plan_from"]} {money(lang, name)[1][0]} →</em></a>' for need, name in rows)
+    note = '' if LAUNCHED else f'\n  <p class="hall-note">{l["prelaunch"]}</p>'
+    if LAUNCHED:
+        button = f'<a class="sc-btn" href="{TRIAL}">{l["trial"]}</a>'
+    else:
+        button = f'<a class="sc-btn" href="{url(lang, "contact")}">{l["contact"]}</a>'
+    out = [f'''<section class="pick" aria-labelledby="pick-title">
+  <h2 id="pick-title">{title}</h2>
+  <p class="pick-sub">{l['pricing']} {l['per_hall_event']}{C.NET[lang].rstrip('.')}.</p>
+  <div class="pick-rows">{picks}</div>
+  <p class="hall-note"><b>{hall_q}</b> {hall_a}</p>{note}
+</section>
+<div class="billing" role="radiogroup" aria-label="{p['from']}">
+  <input type="radio" name="billing" id="b-event" checked><label for="b-event">{p['event']}</label>
+  <input type="radio" name="billing" id="b-year"><label for="b-year">{p['year']}</label>
 </div>
 <div class="plans">''']
     for name, what, mods, feats in p['plans']:
         (year, year_vat), (event, event_vat) = money(lang, name)
         vat = C.VAT_LINE[lang]
         lis = ''.join(f'<li>{mark(html.escape(f))}</li>' for f in feats)
-        out.append(f'''  <article class="plan">
+        out.append(f'''  <article class="plan" id="plan-{name.lower()}">
     <h3><span>Spectacast</span> {name}</h3>
     <p class="what">{what}</p>
     <p class="mods">{mods}</p>
@@ -328,9 +494,30 @@ def plans_html(lang):
       <p class="p-event"><b>{mark(event)}</b> {mark(p['per_event'])}{C.NET[lang]}<span class="vat">{vat.format(event_vat)}</span></p>
     </div>
     <ul>{lis}</ul>
+    <p class="plan-act">{button}</p>
   </article>''')
     out.append('</div>')
     return '\n'.join(out)
+
+
+def plans_row(lang):
+    """The four plans in one row, each with its event price and its yearly price, leading to the pricing page."""
+    l, p = LABELS[lang], C.PLANS[lang]
+    net = C.NET[lang].lstrip(', ')
+    net = net[0].upper() + net[1:] + ('' if net.endswith('.') else '.')
+    cards = []
+    for name, what, mods, _ in p['plans']:
+        (year, year_vat), (event, event_vat) = money(lang, name)
+        cards.append(f'''<a class="pl" href="{url(lang, 'pricing')}">
+        <b><span>Spectacast</span> {name}</b>
+        <span class="pl-what">{html.escape(what, quote=False)}</span>
+        <span class="pl-mods">{html.escape(mods, quote=False)}</span>
+        <span class="pl-price"><small>{l['plan_from']}</small><em>{event}</em><small>{l['per_hall_event']}</small></span>
+        <span class="pl-year">{year} {l['per_hall_year']}</span>
+        <span class="pl-vat">{net} {text_of(C.VAT_LINE[lang].format(event_vat + ' / ' + year_vat))}</span>
+      </a>''')
+    return (f'<div class="pl-row">{"".join(cards)}</div>\n'
+            f'    <p class="more"><a href="{url(lang, "pricing")}">{l["compare"]} →</a></p>')
 
 
 def text_of(fragment):
@@ -365,6 +552,7 @@ def product_blocks(lang, md):
     md = top.replace(' loading="lazy"', '', 1) + sep + rest
     md = re.sub(r'\{\{phone:([\w-]+)\|([^}]+)\}\}', lambda m: shot(lang, m.group(1), m.group(2), 'phone'), md)
     md = re.sub(r'\{\{story:([\w-]+)(?:\|([^}]+))?\}\}', lambda m: visuals.story(lang, m.group(1), m.group(2)), md)
+    md = md.replace('{{venue}}', '\n' + visuals.venue(lang) + '\n')
     def loop(m):
         parts = m.group(1).split('|')
         if len(parts) != 3:
@@ -383,6 +571,8 @@ def product_blocks(lang, md):
         return (f'\n<div class="in-plans"><b>{l["plans"]}</b>{chips}'
                 f'<a href="{url(lang, "pricing")}">{l["see_pricing"]} →</a></div>\n')
     md = re.sub(r'\{\{plans:([^}]+)\}\}', plans, md)
+    # On an audience page the same row names the plans that fit, not the plans a module is part of.
+    md = re.sub(r'\{\{fit:([^}]+)\}\}', lambda m: plans(m).replace(f'<b>{l["plans"]}</b>', f'<b>{l["fit"]}</b>'), md)
     cta = cta_buttons(lang)
     return md.replace('{{cta}}', f'\n<div class="cta-row">{cta}</div>\n')
 
@@ -430,13 +620,24 @@ def product_layout(lang, key, body):
         for f in wide:
             rest = rest.replace(f, '')
         rows.append(f'<section class="p-row">\n{h2}\n<div class="p-text">{rest.strip()}</div>\n{"".join(wide)}\n</section>')
-    guide = (f'<a class="guide-link" href="{url(lang, "docs-" + key)}">{l["guide"]} →</a>')
+    # The How it works page and the audience pages share this layout: under them stand the modules, or the
+    # other audiences.
+    guide = (f'<a class="guide-link" href="{url(lang, "docs-" + key)}">{l["guide"]} →</a>') if key in PRODUCTS else ''
     plans_html_ = plans.group(0).replace('</div>', guide + '</div>') if plans else ''
-    others = ''.join(
-        f'<a href="{url(lang, p)}"><b><span>Spectacast</span> {p.capitalize()}</b>{html.escape(tagline(lang, p), quote=False)}</a>'
-        for p in PRODUCTS if p != key)
+    if key in AUDIENCES:
+        head = f'<p class="eyebrow">{l["for"]} · {html.escape(l[key][0], quote=False)}</p>\n' + head
+        title = l['for']
+        others = ''.join(f'<a href="{url(lang, k)}"><b>{html.escape(l[k][0], quote=False)}</b>{html.escape(l[k][1], quote=False)}</a>'
+                         for k in AUDIENCES if k != key)
+    else:
+        if key == 'how':
+            head = f'<p class="eyebrow">{l["product"]}</p>\n' + head
+        title = l['others'] if key in PRODUCTS else l['modules']
+        others = ''.join(
+            f'<a href="{url(lang, p)}"><b><span>Spectacast</span> {p.capitalize()}</b>{html.escape(tagline(lang, p), quote=False)}</a>'
+            for p in PRODUCTS if p != key)
     return (f'<header class="p-hero">\n{head.strip()}\n</header>\n' + '\n'.join(rows) + '\n' + plans_html_
-            + f'\n<nav class="others" aria-label="{l["others"]}"><h2>{l["others"]}</h2><div>{others}</div></nav>')
+            + f'\n<nav class="others" aria-label="{title}"><h2>{title}</h2><div>{others}</div></nav>')
 
 
 def info_layout(key, body):
@@ -456,6 +657,15 @@ def info_layout(key, body):
     return f'<header class="p-hero">\n{head.strip()}\n</header>\n{rows}'
 
 
+# The words of each audience's link on the home page, also its page title.
+AUDIENCE_LINK = {'for-organisers': 'For congress organisers →', 'for-production': 'For AV and production teams →',
+                 'for-venues': 'For venues →', 'for-organisations': 'For companies and institutions →'}
+
+
+def home_text(lang, t):
+    return t if lang == 'en' else T.BODY[t][lang]
+
+
 def md_page(lang, key):
     v = dict(C.VALUES[lang])
     v['date'] = DATE_OF.get(key, DATE)[lang]
@@ -463,10 +673,13 @@ def md_page(lang, key):
                     ('security', 'SECURITY_URL'), ('contact', 'CONTACT_URL')):
         v[name] = url(lang, k)
     v['VAT_WHERE'] = C.VAT_WHERE[lang]
+    # A worked example for the audience pages: three halls with everything, for one event.
+    v['EVENT_COMPLETE'] = euro(lang, C.PRICES['Complete'][1], 0)
+    v['EVENT_COMPLETE_X3'] = euro(lang, 3 * C.PRICES['Complete'][1], 0)
     v['MINUTE_GROSS'] = euro(lang, gross(lang, C.MINUTE, 3), 3)
     assert v['MINUTE_PRICE'] == euro(lang, C.MINUTE, 2), v['MINUTE_PRICE']
     md = (HERE / 'pages' / f'{key}.{lang}.md').read_text()
-    if key in PRODUCTS or key in DOCS or key in INFO:
+    if key in PRODUCTS or key in DOCS or key in INFO or key in STORY_PAGES:
         md = product_blocks(lang, md)
     md = md.replace('{{downloads}}', downloads_block(lang))
     md = re.sub(r'\{\{(\w+)\}\}', lambda m: v[m.group(1)], md)
@@ -483,7 +696,11 @@ def md_page(lang, key):
     if 'class="todo"' in body:
         body = f'<p class="draft-note">{LABELS[lang]["draft"]}</p>\n' + body
     main = 'pricing' if key == 'pricing' else 'product' if key in PRODUCTS else 'doc'
-    if key in PRODUCTS:
+    if key in STORY_PAGES:
+        main = f'product story {key}'
+    if key in AUDIENCES:
+        title = home_text(lang, AUDIENCE_LINK[key]).rstrip(' →')
+    if key in PRODUCTS or key in STORY_PAGES:
         body = product_layout(lang, key, body)
     if key in INFO:
         main = f'product info {key}'
@@ -503,7 +720,6 @@ def norm(t):
 def home_page(lang):
     """The home page: home.html is the English body, the other languages are made from it with home_texts.py."""
     body = (HERE / 'home.html').read_text()
-    title_en = 'Spectacast'
     desc_en = next(iter(T.HEAD))
     if lang != 'en':
         def sub(m):
@@ -530,11 +746,14 @@ def home_page(lang):
                       body)
     for key in PAGES:  # links written for English point to the same page in this language
         body = body.replace(f'href="{url("en", key)}"', f'href="{url(lang, key)}"') if key != 'home' else body
-    body = body.replace('{{cta}}', f'<div class="cta-row">{cta_buttons(lang)}</div>')
-    # Animated explanations, put in after the page's own text is translated: they bring their own.
+    body = body.replace('{{cta}}', f'<div class="cta-row">{cta_buttons(lang, how=True)}</div>')
+    body = body.replace(' →<', '\u00a0→<')  # an arrow never starts a line of its own
+    # Pictures and the plans, put in after the page's own text is translated: they bring their own.
     body = re.sub(r'<!--story:(\w+)-->', lambda m: visuals.story(lang, m.group(1)).strip(), body)
+    body = body.replace('<!--venue-->', visuals.venue(lang))
+    body = body.replace('<!--plans-->', plans_row(lang))
     description = desc_en if lang == 'en' else T.HEAD[desc_en][lang]
-    return frame(lang, 'home', title_en, description, body.rstrip('\n'), 'home')
+    return frame(lang, 'home', T.TITLE[lang], description, body.rstrip('\n'), 'home')
 
 
 # ---------- checks ----------
@@ -579,7 +798,7 @@ def check(written):
                 elif frag not in ids[target]:
                     problems.append(f'{path}: no anchor #{frag} on {target}')
     for path, text in written.items():
-        for token in re.findall(r'\{\{(?:story|loop|closeup|shot|phone|plans|cta)\b[^<]{0,60}', text):
+        for token in re.findall(r'\{\{(?:story|loop|closeup|shot|phone|plans|fit|cta|venue)\b[^<]{0,60}', text):
             problems.append(f'{path}: a picture or button written in the page was not understood: {token}')
     if 'class="todo"' in ''.join(written.values()) and LAUNCHED:
         problems.append('placeholders [..] are still on the pages at launch')

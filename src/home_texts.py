@@ -11,257 +11,356 @@ KEEP = {
     'spectacast', 'Spectacast', 'Director', 'Meet', 'Mic', 'Translator', 'Pass',
     'Multiview', 'Windows · macOS', 'Android', 'iOS', 'Offline',
     'OBS Studio', 'NDI', 'Spectacast Meet', 'Spectacast Mic', 'Spectacast Translator',
-    'Sennheiser EW-DX', 'Dante', 'MIDI', '18', '7', '1', '·',
+    'Sennheiser EW-DX', 'Dante', 'MIDI', '18', '7', '1', '·', 'Zoom',
+    'Spectacast Director', 'Spectacast Pass', '01', '02', '03', '04', '05',
     'EN · DE · ES · IT', '© 2026 Spectacast · spectacast.com', '{{cta}}',
     'Buongiorno a tutti e grazie per essere qui.', 'Good morning everyone, and thank you for being here.',
     'Dr. Elena Ortega', '4',
 }
 
-# Attributes in <head>: description and social card.
+# The page's title in the browser tab and in search results.
+TITLE = {
+    'en': 'Spectacast · Software for hybrid congresses and events',
+    'de': 'Spectacast · Software für hybride Kongresse und Events',
+    'es': 'Spectacast · Software para congresos y eventos híbridos',
+    'it': 'Spectacast · Software per congressi ed eventi ibridi',
+}
+
+# Attributes in <head>: the description, also on the social card. The first entry is the one in use.
 HEAD = {
-    'Spectacast runs live hybrid events: the halls, the online meeting, the microphones and live translation from one control room, through connectors for the tools you already use, and attendance at the doors with Pass.': {
-        'de': 'Spectacast steuert hybride Live-Veranstaltungen: die Säle, das Online-Meeting, die Mikrofone und die Live-Übersetzung aus einer Regie, über Konnektoren für die Werkzeuge, die Sie schon nutzen, und die Anwesenheit an den Eingängen mit Pass.',
-        'es': 'Spectacast dirige eventos híbridos en directo: las salas, la reunión en línea, los micrófonos y la traducción en directo desde una sola sala de control, mediante conectores para las herramientas que ya usas, y la asistencia en las puertas con Pass.',
-        'it': 'Spectacast gestisce eventi ibridi dal vivo: le sale, la riunione online, i microfoni e la traduzione simultanea da un\'unica regia, tramite connettori per gli strumenti che usi già, e le presenze agli ingressi con Pass.',
-    },
-    'One control room for the hall, the meeting and the mics.': {
-        'de': 'Eine Regie für den Saal, das Meeting und die Mikrofone.',
-        'es': 'Una sola sala de control para tus salas, la reunión y los micrófonos.',
-        'it': 'Un\'unica regia per la sala, la riunione e i microfoni.',
+    "Spectacast is software for congresses, events and meetings that happen in a venue and online at the same time: remote speakers on each hall's screen, phones as microphones, live translation and badges at the doors, from one control room.": {
+        'de': 'Spectacast ist Software für Kongresse, Events und Tagungen, die gleichzeitig vor Ort und online stattfinden: zugeschaltete Vortragende auf der Leinwand jedes Saals, Telefone als Mikrofone, Live-Übersetzung und Badges an den Eingängen, aus einer einzigen Regie.',
+        'es': 'Spectacast es un software para congresos, eventos y reuniones que se celebran de forma presencial y en línea al mismo tiempo: ponentes remotos en la pantalla de cada sala, teléfonos como micrófonos, traducción en directo y acreditaciones en las puertas, desde una sola sala de control.',
+        'it': "Spectacast è un software per congressi, eventi e riunioni che si svolgono in presenza e online allo stesso tempo: relatori remoti sullo schermo di ogni sala, telefoni come microfoni, traduzione simultanea e badge agli ingressi, da un'unica regia.",
     },
 }
 
+# The page's own texts, then the taglines and the trademark line that build.py takes from here.
 BODY = {
-    # Home page as redesigned on 19 Nov 2026
-    'Spectacast runs congresses and shows that happen in a room and online at once. Every hall, every remote speaker and every microphone on one dashboard, with rules that take care of the routine.': {
-        'de': 'Spectacast steuert Kongresse und Shows, die im Saal und online zugleich stattfinden. Jeder Saal, jede zugeschaltete Person und jedes Mikrofon auf einem Dashboard, mit Regeln, die die Routine übernehmen.',
-        'es': 'Spectacast dirige congresos y eventos que ocurren en una sala y en línea a la vez. Cada sala, cada ponente remoto y cada micrófono en un solo panel, con reglas que se ocupan de la rutina.',
-        'it': "Spectacast gestisce congressi ed eventi che si svolgono in sala e online allo stesso tempo. Ogni sala, ogni relatore remoto e ogni microfono in un'unica dashboard, con regole che si occupano della routine.",
+    'Software for hybrid congresses, events and meetings': {
+        'de': 'Software für hybride Kongresse, Events und Tagungen',
+        'es': 'Software para congresos, eventos y reuniones híbridos',
+        'it': 'Software per congressi, eventi e riunioni ibridi',
     },
-    'Keeps running when the internet drops': {
-        'de': 'Läuft weiter, wenn das Internet ausfällt',
-        'es': 'Sigue funcionando si se cae internet',
-        'it': 'Continua a funzionare se cade internet',
+    'Run a hybrid congress from one control room.': {
+        'de': 'Hybride Kongresse aus einer Regie steuern.',
+        'es': 'Dirige tu congreso híbrido desde una sola sala de control.',
+        'it': "Dirigi il tuo congresso ibrido da un'unica regia.",
     },
-    'Works with OBS, NDI and Zoom': {
-        'de': 'Funktioniert mit OBS, NDI und Zoom',
-        'es': 'Funciona con OBS, NDI y Zoom',
-        'it': 'Funziona con OBS, NDI e Zoom',
+    "Spectacast is software for events that happen in a venue and online at the same time. It brings remote speakers from Zoom onto each hall's screen, turns phones into microphones, translates speakers live and checks badges at the doors.": {
+        'de': 'Spectacast ist Software für Veranstaltungen, die gleichzeitig vor Ort und online stattfinden. Sie bringt zugeschaltete Vortragende aus Zoom auf die Leinwand jedes Saals, macht Telefone zu Mikrofonen, übersetzt Vorträge live und prüft Badges an den Eingängen.',
+        'es': 'Spectacast es un software para eventos que se celebran de forma presencial y en línea al mismo tiempo. Lleva a los ponentes remotos de Zoom a la pantalla de cada sala, convierte los teléfonos en micrófonos, traduce a los ponentes en directo y comprueba las acreditaciones en las puertas.',
+        'it': 'Spectacast è un software per eventi che si svolgono in presenza e online allo stesso tempo. Porta i relatori remoti da Zoom sullo schermo di ogni sala, trasforma i telefoni in microfoni, traduce i relatori in simultanea e controlla i badge agli ingressi.',
     },
-    'In English, German, Spanish and Italian': {
-        'de': 'Auf Deutsch, Englisch, Spanisch und Italienisch',
-        'es': 'En español, inglés, alemán e italiano',
-        'it': 'In italiano, inglese, tedesco e spagnolo',
+    'The halls run on your own PCs, with OBS Studio and Zoom': {
+        'de': 'Die Säle laufen auf Ihren eigenen PCs, mit OBS Studio und Zoom',
+        'es': 'Las salas funcionan en tus propios PC, con OBS Studio y Zoom',
+        'it': 'Le sale funzionano sui tuoi PC, con OBS Studio e Zoom',
     },
-    'Hall A': {
-        'de': 'Saal A',
-        'es': 'Sala A',
-        'it': 'Sala A',
+    'What you get': {
+        'de': 'Was Sie bekommen',
+        'es': 'Qué incluye',
+        'it': 'Cosa ti dà',
     },
-    'On air': {
-        'de': 'Auf Sendung',
-        'es': 'Al aire',
-        'it': 'In onda',
+    'Five things a hybrid event needs. One system.': {
+        'de': 'Fünf Dinge, die ein hybrides Event braucht. Ein System.',
+        'es': 'Cinco cosas que necesita un evento híbrido. Un solo sistema.',
+        'it': 'Cinque cose che servono a un evento ibrido. Un solo sistema.',
     },
-    'Program · meeting and mics': {
-        'de': 'Program · Meeting und Mikrofone',
-        'es': 'Program · reunión y micrófonos',
-        'it': 'Program · riunione e microfoni',
+    'Remote speakers on screen': {
+        'de': 'Zugeschaltete Vortragende auf der Leinwand',
+        'es': 'Ponentes remotos en pantalla',
+        'it': 'Relatori remoti sullo schermo',
     },
-    'Meeting': {
-        'de': 'Meeting',
-        'es': 'Reunión',
-        'it': 'Riunione',
+    'Every hall on one screen': {
+        'de': 'Alle Säle auf einem Bildschirm',
+        'es': 'Todas las salas en una sola pantalla',
+        'it': 'Tutte le sale su un solo schermo',
     },
-    "4 in the hall's meeting": {
-        'de': '4 im Meeting des Saals',
-        'es': '4 en la reunión de la sala',
-        'it': '4 nella riunione della sala',
+    'Phones as microphones': {
+        'de': 'Telefone als Mikrofone',
+        'es': 'Teléfonos como micrófonos',
+        'it': 'Telefoni come microfoni',
     },
-    '1 in the waiting room': {
-        'de': '1 im Warteraum',
-        'es': '1 en la sala de espera',
-        'it': "1 in sala d'attesa",
+    'Live translation': {
+        'de': 'Live-Übersetzung',
+        'es': 'Traducción en directo',
+        'it': 'Traduzione simultanea',
     },
-    'Admit': {
-        'de': 'Zulassen',
-        'es': 'Admitir',
-        'it': 'Ammetti',
+    'Badges and attendance': {
+        'de': 'Badges und Anwesenheit',
+        'es': 'Acreditaciones y asistencia',
+        'it': 'Badge e presenze',
     },
-    "Sofia's phone": {
-        'de': 'Sofias Telefon',
-        'es': 'El teléfono de Sofía',
-        'it': 'Il telefono di Sofia',
+    "Remote speakers on the hall's screen, like one more camera.": {
+        'de': 'Zugeschaltete Vortragende auf der Leinwand des Saals, wie eine weitere Kamera.',
+        'es': 'Los ponentes remotos en la pantalla de la sala, como una cámara más.',
+        'it': 'I relatori remoti sullo schermo della sala, come una telecamera in più.',
     },
-    'Question from the floor': {
-        'de': 'Frage aus dem Publikum',
-        'es': 'Pregunta del público',
-        'it': 'Domanda dal pubblico',
+    "Meet joins the Zoom meeting from the hall's PC and gives every remote speaker, and every shared screen, a picture and sound of their own. The hall mixes them like cameras, and sends itself back to the meeting.": {
+        'de': 'Meet tritt dem Zoom-Meeting vom Saal-PC aus bei und gibt jeder zugeschalteten Person und jeder Bildschirmfreigabe ein eigenes Bild und einen eigenen Ton. Der Saal mischt sie wie Kameras und schickt sein eigenes Bild zurück ins Meeting.',
+        'es': 'Meet entra en la reunión de Zoom desde el PC de sala y da a cada ponente remoto, y a cada pantalla compartida, su propia imagen y su propio sonido. La sala los mezcla como si fueran cámaras y devuelve su programa a la reunión.',
+        'it': "Meet entra nella riunione Zoom dal PC di sala e dà a ogni relatore remoto, e a ogni schermo condiviso, un'immagine e un audio propri. La sala li mixa come telecamere e rimanda il proprio programma alla riunione.",
     },
-    'Door · Hall A': {
-        'de': 'Eingang · Saal A',
-        'es': 'Acceso · Sala A',
-        'it': 'Ingresso · Sala A',
+    'Every hall on one screen, and one person to run them.': {
+        'de': 'Alle Säle auf einem Bildschirm, und eine Person, die sie steuert.',
+        'es': 'Todas las salas en una sola pantalla, y una sola persona para dirigirlas.',
+        'it': 'Tutte le sale su un solo schermo, e una sola persona a gestirle.',
     },
-    'Welcome, Sofia': {
-        'de': 'Willkommen, Sofia',
-        'es': 'Bienvenida, Sofía',
-        'it': 'Benvenuta, Sofia',
+    'Director shows the halls side by side: who is speaking, who is waiting, what the audience sees. One touch puts a speaker on air, and rules you set once do what an operator would otherwise do by hand, many times a day.': {
+        'de': 'Director zeigt die Säle nebeneinander: wer spricht, wer wartet, was das Publikum sieht. Ein Fingertipp bringt eine Person auf Sendung, und einmal eingerichtete Regeln erledigen, was sonst jemand von Hand tun müsste, viele Male am Tag.',
+        'es': 'Director muestra las salas una al lado de otra: quién habla, quién espera, qué ve el público. Un toque pone a un ponente al aire, y las reglas que configuras una vez hacen lo que un operador haría a mano muchas veces al día.',
+        'it': 'Director mostra le sale affiancate: chi parla, chi aspetta, cosa vede il pubblico. Un tocco manda in onda un relatore, e le regole che imposti una volta fanno quello che un operatore farebbe a mano, molte volte al giorno.',
     },
-    'Faculty · 62 of 400 inside': {
-        'de': 'Faculty · 62 von 400 im Saal',
-        'es': 'Ponentes · 62 de 400 dentro',
-        'it': 'Faculty · 62 di 400 in sala',
+    'Any phone becomes a microphone for the hall.': {
+        'de': 'Jedes Telefon wird zum Mikrofon für den Saal.',
+        'es': 'Cualquier teléfono se convierte en un micrófono para la sala.',
+        'it': 'Qualsiasi telefono diventa un microfono per la sala.',
     },
-    'Spectacast Director during a congress: four halls side by side, each with its meeting, its waiting room, Preview and Program.': {
-        'de': 'Spectacast Director während eines Kongresses: vier Säle nebeneinander, jeder mit seinem Meeting, seinem Warteraum, Preview und Program.',
-        'es': 'Spectacast Director durante un congreso: cuatro salas una al lado de otra, cada una con su reunión, su sala de espera, Preview y Program.',
-        'it': "Spectacast Director durante un congresso: quattro sale affiancate, ognuna con la sua riunione, la sua sala d'attesa, Preview e Program.",
+    "Speakers, moderators and people in the audience talk into the phone they already have. The hall's PC receives each phone as one more microphone, over the venue's Wi-Fi, next to the hall's own.": {
+        'de': 'Vortragende, Moderation und Publikum sprechen in das Telefon, das sie schon haben. Der Saal-PC empfängt jedes Telefon als ein weiteres Mikrofon, über das WLAN der Location, neben den Mikrofonen des Saals.',
+        'es': 'Ponentes, moderadores y público hablan por el teléfono que ya tienen. El PC de sala recibe cada teléfono como un micrófono más, por el wifi del recinto, junto a los de la sala.',
+        'it': 'Relatori, moderatori e pubblico parlano nel telefono che hanno già. Il PC di sala riceve ogni telefono come un microfono in più, sul Wi-Fi della sede, accanto a quelli della sala.',
     },
-    'How it fits together': {
-        'de': 'So greift es ineinander',
-        'es': 'Cómo encaja todo',
+    'The speaker talks in one language. The room hears another.': {
+        'de': 'Gesprochen wird in einer Sprache. Der Saal hört eine andere.',
+        'es': 'El ponente habla en un idioma. La sala lo oye en otro.',
+        'it': "Il relatore parla in una lingua. La sala ne sente un'altra.",
+    },
+    'Translator listens to a speaker, and an AI voice says it in another language: in the hall, on an interpretation channel of the meeting or in headsets. Every sentence is shown as heard and as said, so you can check it.': {
+        'de': 'Translator hört einer sprechenden Person zu, und eine KI-Stimme gibt das Gesagte in einer anderen Sprache wieder: im Saal, auf einem Dolmetschkanal des Meetings oder im Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, damit Sie ihn prüfen können.',
+        'es': 'Translator escucha a quien habla, y una voz de IA lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que puedas comprobarla.',
+        'it': "Translator ascolta chi parla, e una voce IA lo dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così puoi controllarla.",
+    },
+    'Know who attended what, and hand out the certificates.': {
+        'de': 'Wissen, wer woran teilgenommen hat, und die Bescheinigungen ausstellen.',
+        'es': 'Saber quién asistió a qué, y entregar los certificados.',
+        'it': 'Sapere chi ha seguito cosa, e rilasciare gli attestati.',
+    },
+    'Every badge carries a QR code. A phone at each door answers in green, amber or red, even when the network is down. Pass counts the minutes in each session and prepares attendance reports and certificates.': {
+        'de': 'Jedes Badge trägt einen QR-Code. Ein Telefon an jedem Eingang antwortet in Grün, Gelb oder Rot, auch wenn das Netzwerk ausfällt. Pass zählt die Minuten in jeder Sitzung und bereitet Anwesenheitsberichte und Bescheinigungen vor.',
+        'es': 'Cada acreditación lleva un código QR. Un teléfono en cada puerta responde en verde, ámbar o rojo, incluso sin red. Pass cuenta los minutos en cada sesión y prepara los informes de asistencia y los certificados.',
+        'it': 'Ogni badge ha un codice QR. Un telefono a ogni ingresso risponde in verde, giallo o rosso, anche senza rete. Pass conta i minuti in ogni sessione e prepara i report delle presenze e gli attestati.',
+    },
+    "Who it's for": {
+        'de': 'Für wen',
+        'es': 'Para quién',
+        'it': 'Per chi',
+    },
+    'Built for the people who run the day.': {
+        'de': 'Gemacht für die Menschen, die den Tag am Laufen halten.',
+        'es': 'Hecho para quienes sacan adelante la jornada.',
+        'it': 'Fatto per chi manda avanti la giornata.',
+    },
+    'Congress organisers': {
+        'de': 'Kongressveranstalter',
+        'es': 'Organizadores de congresos',
+        'it': 'Organizzatori di congressi',
+    },
+    'Remote faculty on screen, live translation, attendance and certificates, without a large crew.': {
+        'de': 'Zugeschaltete Vortragende auf der Leinwand, Live-Übersetzung, Anwesenheit und Bescheinigungen, ohne große Crew.',
+        'es': 'Ponentes remotos en pantalla, traducción en directo, asistencia y certificados, sin un gran equipo técnico.',
+        'it': 'Relatori remoti sullo schermo, traduzione simultanea, presenze e attestati, senza una grande squadra tecnica.',
+    },
+    'For congress organisers →': {
+        'de': 'Für Kongressveranstalter →',
+        'es': 'Para organizadores de congresos →',
+        'it': 'Per organizzatori di congressi →',
+    },
+    'AV and production teams': {
+        'de': 'AV- und Produktionsteams',
+        'es': 'Audiovisuales y producción',
+        'it': 'Service audio-video e produzione',
+    },
+    'Follow every hall from one desk, with the OBS, NDI and audio equipment you already use.': {
+        'de': 'Alle Säle von einem Platz aus verfolgen, mit OBS, NDI und der Audiotechnik, die Sie schon nutzen.',
+        'es': 'Sigue todas las salas desde un solo puesto, con OBS, NDI y el equipo de audio que ya usas.',
+        'it': "Segui tutte le sale da una sola postazione, con OBS, NDI e l'impianto audio che usi già.",
+    },
+    'For AV and production teams →': {
+        'de': 'Für AV- und Produktionsteams →',
+        'es': 'Para audiovisuales y producción →',
+        'it': 'Per service audio-video e produzione →',
+    },
+    'Venues': {
+        'de': 'Locations',
+        'es': 'Sedes y recintos',
+        'it': 'Sedi congressuali',
+    },
+    'Halls that are ready for hybrid events all year, for every client who books them.': {
+        'de': 'Säle, die das ganze Jahr für hybride Veranstaltungen bereit sind, für jeden Kunden, der sie bucht.',
+        'es': 'Salas listas todo el año para eventos híbridos, para cada cliente que las reserva.',
+        'it': "Sale pronte tutto l'anno per eventi ibridi, per ogni cliente che le prenota.",
+    },
+    'For venues →': {
+        'de': 'Für Locations →',
+        'es': 'Para sedes y recintos →',
+        'it': 'Per sedi congressuali →',
+    },
+    'Companies and institutions': {
+        'de': 'Unternehmen und Institutionen',
+        'es': 'Empresas e instituciones',
+        'it': 'Aziende e istituzioni',
+    },
+    'Town halls, lectures, assemblies and trainings with people in the room and online.': {
+        'de': 'Town Halls, Vorlesungen, Versammlungen und Schulungen mit Menschen im Raum und online.',
+        'es': 'Reuniones de empresa, clases, asambleas y formaciones con personas en la sala y en línea.',
+        'it': 'Convention aziendali, lezioni, assemblee e corsi con persone in sala e online.',
+    },
+    'For companies and institutions →': {
+        'de': 'Für Unternehmen und Institutionen →',
+        'es': 'Para empresas e instituciones →',
+        'it': 'Per aziende e istituzioni →',
+    },
+    'How it works': {
+        'de': 'So funktioniert es',
+        'es': 'Cómo funciona',
         'it': 'Come funziona',
     },
-    'A PC in every hall. One screen for all of them.': {
-        'de': 'Ein PC in jedem Saal. Ein Bildschirm für alle.',
-        'es': 'Un PC en cada sala. Una sola pantalla para todas.',
-        'it': 'Un PC in ogni sala. Un solo schermo per tutte.',
+    'From install to on air in three steps.': {
+        'de': 'In drei Schritten von der Installation auf Sendung.',
+        'es': 'De la instalación al directo en tres pasos.',
+        'it': "Dall'installazione alla messa in onda in tre passi.",
     },
-    'In each hall': {
-        'de': 'In jedem Saal',
-        'es': 'En cada sala',
-        'it': 'In ogni sala',
+    'Install': {
+        'de': 'Installieren',
+        'es': 'Instala',
+        'it': 'Installa',
     },
-    "A PC with OBS Studio and Spectacast Meet puts the remote speakers on the hall's screen and sends the hall back to them.": {
-        'de': 'Ein PC mit OBS Studio und Spectacast Meet bringt die zugeschalteten Vortragenden auf die Leinwand des Saals und schickt ihnen den Saal zurück.',
-        'es': 'Un PC con OBS Studio y Spectacast Meet pone a los ponentes remotos en la pantalla de la sala y les devuelve la sala.',
-        'it': 'Un PC con OBS Studio e Spectacast Meet porta i relatori remoti sullo schermo della sala e rimanda loro la sala.',
+    'Run Spectacast Setup on a Windows PC in each hall and on one in the control room. It installs what each PC needs.': {
+        'de': 'Führen Sie Spectacast Setup auf einem Windows-PC in jedem Saal und auf einem in der Regie aus. Es installiert, was jeder PC braucht.',
+        'es': 'Ejecuta Spectacast Setup en un PC con Windows en cada sala y en uno en la sala de control. Instala lo que necesita cada PC.',
+        'it': 'Avvia Spectacast Setup su un PC Windows in ogni sala e su uno in regia. Installa quello che serve a ogni PC.',
     },
-    'In the control room': {
-        'de': 'In der Regie',
-        'es': 'En la sala de control',
-        'it': 'In regia',
+    'Connect': {
+        'de': 'Verbinden',
+        'es': 'Conecta',
+        'it': 'Collega',
     },
-    "Director sees every hall PC over the venue's own network. One operator follows the halls side by side and steps in where needed.": {
-        'de': 'Director sieht jeden Saal-PC über das Netzwerk der Location. Eine Person verfolgt die Säle nebeneinander und greift ein, wo es nötig ist.',
-        'es': 'Director ve cada PC de sala por la red del recinto. Un solo operador sigue las salas una al lado de otra e interviene donde hace falta.',
-        'it': 'Director vede ogni PC di sala sulla rete della sede. Un solo operatore segue le sale affiancate e interviene dove serve.',
+    'Each PC shows a code. Type it into your account to activate the PC, then connect your halls in Director, starting from the example show.': {
+        'de': 'Jeder PC zeigt einen Code. Geben Sie ihn in Ihrem Konto ein, um den PC zu aktivieren, und verbinden Sie dann Ihre Säle in Director, ausgehend von der Beispiel-Show.',
+        'es': 'Cada PC muestra un código. Escríbelo en tu cuenta para activar el PC y luego conecta tus salas en Director, a partir del show de ejemplo.',
+        'it': 'Ogni PC mostra un codice. Scrivilo nel tuo account per attivare il PC, poi collega le tue sale in Director, partendo dallo show di esempio.',
     },
-    'Online': {
-        'de': 'Online',
-        'es': 'En línea',
-        'it': 'Online',
+    'Run the day': {
+        'de': 'Die Show fahren',
+        'es': 'Dirige la jornada',
+        'it': 'Gestisci la giornata',
     },
-    'Speakers and audience join an ordinary Zoom meeting, with nothing new to install on their side.': {
-        'de': 'Vortragende und Publikum treten einem gewöhnlichen Zoom-Meeting bei und müssen nichts Neues installieren.',
-        'es': 'Ponentes y público se unen a una reunión de Zoom normal, sin instalar nada nuevo.',
-        'it': 'Relatori e pubblico entrano in una normale riunione Zoom, senza installare nulla di nuovo.',
+    'Follow every hall on one screen. Rules admit speakers, hand over between them and route the sound.': {
+        'de': 'Verfolgen Sie alle Säle auf einem Bildschirm. Regeln lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.',
+        'es': 'Sigue todas las salas en una sola pantalla. Las reglas admiten a los ponentes, dan paso de un ponente a otro y encaminan el sonido.',
+        'it': "Segui tutte le sale su un solo schermo. Le regole ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.",
     },
-    'At the doors': {
-        'de': 'An den Eingängen',
-        'es': 'En las puertas',
-        'it': 'Agli ingressi',
+    'What you need': {
+        'de': 'Was Sie brauchen',
+        'es': 'Qué necesitas',
+        'it': 'Cosa ti serve',
     },
-    'Phones and scanners read the badges with Pass and count who is in which session, and for how long.': {
-        'de': 'Telefone und Scanner lesen mit Pass die Badges und zählen, wer in welcher Sitzung ist und wie lange.',
-        'es': 'Teléfonos y lectores escanean las acreditaciones con Pass y cuentan quién está en cada sesión y durante cuánto tiempo.',
-        'it': 'Telefoni e lettori scansionano i badge con Pass e contano chi è in quale sessione, e per quanto tempo.',
+    'A Windows 10 or 11 PC in each hall, and one in the control room': {
+        'de': 'Ein PC mit Windows 10 oder 11 in jedem Saal und einer in der Regie',
+        'es': 'Un PC con Windows 10 u 11 en cada sala, y uno en la sala de control',
+        'it': 'Un PC con Windows 10 o 11 in ogni sala, e uno in regia',
     },
-    'Five modules. Take the ones you need.': {
-        'de': 'Fünf Module. Nehmen Sie, was Sie brauchen.',
-        'es': 'Cinco módulos. Elige los que necesitas.',
-        'it': 'Cinque moduli. Prendi quelli che ti servono.',
+    'OBS Studio on each hall PC. It is free.': {
+        'de': 'OBS Studio auf jedem Saal-PC. Es ist kostenlos.',
+        'es': 'OBS Studio en cada PC de sala. Es gratuito.',
+        'it': 'OBS Studio su ogni PC di sala. È gratuito.',
     },
-    'One dashboard sees every hall PC, the meeting and the mics at once. Put a speaker on air with one touch, and let rules do what an operator would otherwise do by hand.': {
-        'de': 'Ein Dashboard sieht jeden Saal-PC, das Meeting und die Mikrofone zugleich. Schalten Sie Vortragende mit einem Tastendruck auf Sendung, und lassen Sie Regeln erledigen, was sonst von Hand zu tun wäre.',
-        'es': 'Un solo panel ve cada PC de sala, la reunión y los micrófonos a la vez. Pon a un ponente al aire con un toque y deja que las reglas hagan lo que un operador haría a mano.',
-        'it': "Un'unica dashboard vede ogni PC di sala, la riunione e i microfoni insieme. Manda in onda un relatore con un tocco e lascia alle regole ciò che un operatore farebbe a mano.",
+    'A Zoom account that can host the meetings': {
+        'de': 'Ein Zoom-Konto, das die Meetings veranstalten kann',
+        'es': 'Una cuenta de Zoom que pueda organizar las reuniones',
+        'it': 'Un account Zoom che possa ospitare le riunioni',
     },
-    'Every hall side by side': {
-        'de': 'Alle Säle nebeneinander',
-        'es': 'Todas las salas una al lado de otra',
-        'it': 'Tutte le sale affiancate',
+    'One network for all the PCs': {
+        'de': 'Ein Netzwerk für alle PCs',
+        'es': 'Una sola red para todos los PC',
+        'it': 'Una sola rete per tutti i PC',
     },
-    'Rules for admitting people, hand-overs and audio': {
-        'de': 'Regeln für Einlass ins Meeting, Übergaben und Audio',
-        'es': 'Reglas para admitir personas, relevos y audio',
-        'it': 'Regole per ammissioni, passaggi e audio',
+    'Pass needs none of this. It runs in the browser, and the doors are phones, tablets or scanners.': {
+        'de': 'Pass braucht nichts davon. Es läuft im Browser, und die Eingänge sind Telefone, Tablets oder Scanner.',
+        'es': 'Pass no necesita nada de esto. Funciona en el navegador, y las puertas son teléfonos, tabletas o lectores.',
+        'it': 'A Pass non serve niente di tutto questo. Funziona nel browser, e gli ingressi sono telefoni, tablet o lettori.',
     },
-    'Connectors for the tools you already use': {
-        'de': 'Konnektoren für die Werkzeuge, die Sie schon nutzen',
-        'es': 'Conectores para las herramientas que ya usas',
-        'it': 'Connettori per gli strumenti che usi già',
+    'How it works, in detail →': {
+        'de': 'So funktioniert es, im Detail →',
+        'es': 'Cómo funciona, en detalle →',
+        'it': 'Come funziona, in dettaglio →',
+    },
+    'A medical congress, eighteen halls, one control room.': {
+        'de': 'Ein Medizinkongress, achtzehn Säle, eine Regie.',
+        'es': 'Un congreso médico, dieciocho salas, una sola sala de control.',
+        'it': "Un congresso medico, diciotto sale, un'unica regia.",
+    },
+    "Each hall has a PC with OBS and a camera, and its own meeting that connects the auditorium with the operating room, the faculty's hospitals and the remote speakers. Everyone in the meeting appears in the hall as a separate picture, and the hall's program goes back to them. One operator watches all eighteen, and rules handle admitting people, hand-overs between speakers and the audio routing that would otherwise be done by hand, many times a day.": {
+        'de': 'Jeder Saal hat einen PC mit OBS und einer Kamera und ein eigenes Meeting, das das Auditorium mit dem Operationssaal, den Kliniken der Faculty und den zugeschalteten Vortragenden verbindet. Jede Person im Meeting erscheint im Saal als eigenes Bild, und das Programm des Saals geht zu ihnen zurück. Eine Person überblickt alle achtzehn, und Regeln übernehmen das Einlassen ins Meeting, die Übergaben zwischen Vortragenden und das Audio-Routing, das sonst viele Male am Tag von Hand erledigt würde.',
+        'es': 'Cada sala tiene un PC con OBS y una cámara, y su propia reunión que conecta el auditorio con el quirófano, los hospitales del profesorado y los ponentes remotos. Cada persona de la reunión aparece en la sala como una imagen separada, y el programa de la sala vuelve a ellas. Un solo operador vigila las dieciocho, y las reglas se encargan de admitir a las personas, de los relevos entre ponentes y del encaminamiento de audio que de otro modo se haría a mano muchas veces al día.',
+        'it': "Ogni sala ha un PC con OBS e una telecamera, e una propria riunione che collega l'auditorium con la sala operatoria, gli ospedali della faculty e i relatori remoti. Tutti i presenti nella riunione compaiono in sala come immagini separate, e il programma della sala torna a loro. Un solo operatore le segue tutte e diciotto, e le regole gestiscono le ammissioni, i passaggi tra relatori e l'instradamento audio che altrimenti si farebbe a mano, molte volte al giorno.",
+    },
+    'Plans': {
+        'de': 'Pläne',
+        'es': 'Planes',
+        'it': 'Piani',
+    },
+    'Pay per hall, for the modules you need.': {
+        'de': 'Sie zahlen pro Saal, für die Module, die Sie brauchen.',
+        'es': 'Pagas por sala, por los módulos que necesitas.',
+        'it': 'Paghi per sala, per i moduli che ti servono.',
+    },
+    'A yearly subscription if you run events all year, or an event pass for a single congress. Businesses and private persons buy the same plans.': {
+        'de': 'Ein Jahresabonnement, wenn Sie das ganze Jahr Veranstaltungen haben, oder ein Event-Pass für einen einzelnen Kongress. Unternehmen und Privatpersonen kaufen dieselben Pläne.',
+        'es': 'Una suscripción anual si haces eventos todo el año, o un pase de evento para un solo congreso. Empresas y particulares compran los mismos planes.',
+        'it': "Un abbonamento annuale se fai eventi tutto l'anno, o un pass evento per un solo congresso. Aziende e privati comprano gli stessi piani.",
+    },
+    'Works with': {
+        'de': 'Funktioniert mit',
+        'es': 'Funciona con',
+        'it': 'Funziona con',
+    },
+    'The tools you already use.': {
+        'de': 'Die Werkzeuge, die Sie schon nutzen.',
+        'es': 'Las herramientas que ya usas.',
+        'it': 'Gli strumenti che usi già.',
+    },
+    'Your own devices': {
+        'de': 'Ihre eigenen Geräte',
+        'es': 'Tus propios equipos',
+        'it': 'I tuoi apparecchi',
+    },
+    'Director coordinates, and connectors do the talking. A device of your own is described without code, over HTTP, OSC or plain sockets.': {
+        'de': 'Director koordiniert, und die Konnektoren sprechen mit den Geräten. Ein eigenes Gerät beschreiben Sie ohne Code, über HTTP, OSC oder direkte Sockets.',
+        'es': 'Director coordina, y los conectores hablan con los equipos. Un equipo tuyo se describe sin código, por HTTP, OSC o sockets directos.',
+        'it': 'Director coordina, e i connettori parlano con gli apparecchi. Un tuo apparecchio si descrive senza codice, via HTTP, OSC o socket diretti.',
+    },
+    'The show in the room keeps running if the internet drops': {
+        'de': 'Die Show im Saal läuft weiter, wenn das Internet ausfällt',
+        'es': 'El evento en la sala sigue si se cae internet',
+        'it': "L'evento in sala continua se cade internet",
+    },
+    'Software in English, German, Spanish and Italian': {
+        'de': 'Software auf Deutsch, Englisch, Spanisch und Italienisch',
+        'es': 'Software en español, inglés, alemán e italiano',
+        'it': 'Software in italiano, inglese, tedesco e spagnolo',
     },
     'More about Director →': {
         'de': 'Mehr über Director →',
         'es': 'Más sobre Director →',
         'it': 'Scopri Director →',
     },
-    'Joins the online meeting from the hall PC and gives each participant, the gallery and every screen share its own video feed with sound, for the hall to use like a camera.': {
-        'de': 'Tritt dem Online-Meeting vom Saal-PC aus bei und gibt jeder teilnehmenden Person, der Galerie und jeder Bildschirmfreigabe ein eigenes Videosignal mit Ton, das der Saal wie eine Kamera nutzt.',
-        'es': 'Se une a la reunión en línea desde el PC de sala y da a cada participante, a la galería y a cada pantalla compartida su propia señal de vídeo con sonido, que la sala usa como una cámara.',
-        'it': 'Entra nella riunione online dal PC di sala e dà a ogni partecipante, alla galleria e a ogni schermo condiviso un proprio flusso video con audio, che la sala usa come una telecamera.',
-    },
     'More about Meet →': {
         'de': 'Mehr über Meet →',
         'es': 'Más sobre Meet →',
         'it': 'Scopri Meet →',
-    },
-    "Speakers and crew talk into the phone they already have. The hall PC receives each one as an audio device, next to the hall's own microphones.": {
-        'de': 'Vortragende und Team sprechen in das Telefon, das sie schon haben. Der Saal-PC empfängt jedes als Audiogerät, neben den Mikrofonen des Saals.',
-        'es': 'Ponentes y equipo hablan por el teléfono que ya tienen. El PC de sala recibe cada uno como un dispositivo de audio, junto a los micrófonos de la sala.',
-        'it': 'Relatori e staff parlano nel telefono che hanno già. Il PC di sala riceve ciascuno come un dispositivo audio, accanto ai microfoni della sala.',
     },
     'More about Mic →': {
         'de': 'Mehr über Mic →',
         'es': 'Más sobre Mic →',
         'it': 'Scopri Mic →',
     },
-    "Listens to a speaker and says it in another language on any audio output: the hall, the meeting's interpretation channel or a headset.": {
-        'de': 'Hört einer sprechenden Person zu und gibt das Gesagte in einer anderen Sprache wieder, auf jedem Audioausgang: im Saal, auf dem Dolmetschkanal des Meetings oder im Kopfhörer.',
-        'es': 'Escucha a quien habla y lo dice en otro idioma por cualquier salida de audio: la sala, el canal de interpretación de la reunión o unos auriculares.',
-        'it': "Ascolta chi parla e lo dice in un'altra lingua su qualsiasi uscita audio: la sala, il canale di interpretariato della riunione o una cuffia.",
-    },
-    'Every sentence shown as heard and as said': {
-        'de': 'Jeder Satz, wie gehört und wie gesagt',
-        'es': 'Cada frase, tal como se oyó y como se dijo',
-        'it': 'Ogni frase, come sentita e come detta',
-    },
-    'A warning when the meaning flips': {
-        'de': 'Eine Warnung, wenn sich der Sinn umkehrt',
-        'es': 'Un aviso cuando el sentido se invierte',
-        'it': 'Un avviso quando il senso si capovolge',
-    },
-    'Google Gemini or OpenAI, or your own key': {
-        'de': 'Google Gemini oder OpenAI, oder Ihr eigener Schlüssel',
-        'es': 'Google Gemini u OpenAI, o tu propia clave',
-        'it': 'Google Gemini o OpenAI, o una tua chiave',
-    },
     'More about Translator →': {
         'de': 'Mehr über Translator →',
         'es': 'Más sobre Translator →',
         'it': 'Scopri Translator →',
-    },
-    'Every badge carries a QR code. A phone, a tablet or a scanner at each door answers at once in green, amber or red, even when the network is down.': {
-        'de': 'Jedes Badge trägt einen QR-Code. Ein Telefon, ein Tablet oder ein Scanner an jedem Eingang antwortet sofort in Grün, Gelb oder Rot, auch wenn das Netzwerk ausfällt.',
-        'es': 'Cada acreditación lleva un código QR. Un teléfono, una tableta o un lector en cada puerta responde al instante en verde, ámbar o rojo, incluso sin red.',
-        'it': 'Ogni badge ha un codice QR. Un telefono, un tablet o un lettore a ogni ingresso risponde subito in verde, giallo o rosso, anche senza rete.',
-    },
-    'Your rooms, sessions and rules': {
-        'de': 'Ihre Räume, Sitzungen und Regeln',
-        'es': 'Tus salas, sesiones y reglas',
-        'it': 'Le tue sale, sessioni e regole',
-    },
-    'Live occupancy for every room': {
-        'de': 'Live-Belegung für jeden Raum',
-        'es': 'Ocupación en directo de cada sala',
-        'it': 'Occupazione in tempo reale di ogni sala',
-    },
-    'Attendance reports and certificates': {
-        'de': 'Anwesenheitsberichte und Bescheinigungen',
-        'es': 'Informes de asistencia y certificados',
-        'it': 'Report delle presenze e attestati',
     },
     'More about Pass →': {
         'de': 'Mehr über Pass →',
@@ -273,137 +372,106 @@ BODY = {
         'es': 'Conecta un equipo tuyo →',
         'it': 'Collega un tuo apparecchio →',
     },
-    'Works with the tools you already use.': {
-        'de': 'Funktioniert mit den Werkzeugen, die Sie schon nutzen.',
-        'es': 'Funciona con las herramientas que ya usas.',
-        'it': 'Funziona con gli strumenti che usi già.',
-    },
-    "Director's fleet page: each hall's meeting, people, waiting room and output": {
-        'de': 'Die Flotte in Director: Meeting, Personen, Warteraum und Ausgang jedes Saals',
-        'es': 'La flota en Director: la reunión, las personas, la sala de espera y la salida de cada sala',
-        'it': "La flotta in Director: riunione, persone, sala d'attesa e uscita di ogni sala",
-    },
-    'The Translator control page: what was heard in Italian and what was said in English, line by line': {
-        'de': 'Die Bedienseite von Translator: was auf Italienisch gehört und was auf Englisch gesagt wurde, Zeile für Zeile',
-        'es': 'La página de control de Translator: lo que se oyó en italiano y lo que se dijo en inglés, línea a línea',
-        'it': 'La pagina di controllo di Translator: quello che è stato sentito in italiano e quello che è stato detto in inglese, riga per riga',
-    },
-    'Pass during the congress: how many people are in each room, and the latest scans at the doors': {
-        'de': 'Pass während des Kongresses: wie viele Personen in jedem Raum sind, und die letzten Scans an den Eingängen',
-        'es': 'Pass durante el congreso: cuántas personas hay en cada sala y las últimas lecturas en las puertas',
-        'it': 'Pass durante il congresso: quante persone ci sono in ogni sala e le ultime letture agli ingressi',
-    },
-    'The door app on a phone: a green screen with "Welcome Sofia"': {
-        'de': 'Die Einlass-App auf einem Telefon: ein grüner Bildschirm mit „Welcome Sofia“',
-        'es': 'La app de puerta en un teléfono: una pantalla verde con «Welcome Sofia»',
-        'it': "L'app dell'ingresso su un telefono: uno schermo verde con «Welcome Sofia»",
-    },
-    'Read more →': {'de': 'Mehr erfahren →', 'es': 'Saber más →', 'it': 'Scopri di più →'},
     'Spectacast Director with four halls side by side: who is in each meeting, the waiting room, Preview and Program': {
         'de': 'Spectacast Director mit vier Sälen nebeneinander: wer in jedem Meeting ist, der Warteraum, Preview und Program',
         'es': 'Spectacast Director con cuatro salas una al lado de otra: quién está en cada reunión, la sala de espera, Preview y Program',
         'it': "Spectacast Director con quattro sale affiancate: chi è in ogni riunione, la sala d'attesa, Preview e Program",
     },
-    # Navigation and section titles
-    'Modules': {'de': 'Module', 'es': 'Módulos', 'it': 'Moduli'},
-    'Connectors': {'de': 'Konnektoren', 'es': 'Conectores', 'it': 'Connettori'},
-    'In production': {'de': 'Im Einsatz', 'es': 'En producción', 'it': 'In produzione'},
-    'Pricing': {'de': 'Preise', 'es': 'Precios', 'it': 'Prezzi'},
-    'Terms': {'de': 'AGB', 'es': 'Términos', 'it': 'Termini'},
-    'Refund Policy': {'de': 'Erstattungen', 'es': 'Reembolsos', 'it': 'Rimborsi'},
-    'Privacy': {'de': 'Datenschutz', 'es': 'Privacidad', 'it': 'Privacy'},
-
-    # Hero
-    'Live hybrid events': {'de': 'Hybride Live-Veranstaltungen', 'es': 'Eventos híbridos en directo', 'it': 'Eventi ibridi dal vivo'},
-    'One control room for the hall, the meeting and the mics.': HEAD['One control room for the hall, the meeting and the mics.'],
-    'Spectacast runs congresses and shows that happen in a room and online at once. The halls, the meeting with its remote speakers, the video feeds and the microphones are driven from one dashboard, through connectors for the tools you already use, with rules that take care of the routine.': {
-        'de': 'Spectacast steuert Kongresse und Shows, die gleichzeitig im Saal und online stattfinden. Die Säle, das Meeting mit seinen zugeschalteten Sprechern, die Videosignale und die Mikrofone werden von einem Dashboard aus geführt, über Konnektoren für die Werkzeuge, die Sie schon nutzen, mit Regeln, die die Routine übernehmen.',
-        'es': 'Spectacast dirige congresos y shows que ocurren a la vez en una sala y en línea. Las salas, la reunión con sus ponentes remotos, las señales de vídeo y los micrófonos se manejan desde un solo panel, mediante conectores para las herramientas que ya usas, con reglas que se ocupan de la rutina.',
-        'it': 'Spectacast gestisce congressi e show che si svolgono insieme in sala e online. Le sale, la riunione con i relatori da remoto, i flussi video e i microfoni si guidano da un\'unica dashboard, tramite connettori per gli strumenti che usi già, con regole che si occupano della routine.',
+    'In production': {
+        'de': 'Im Einsatz',
+        'es': 'Caso real',
+        'it': 'Sul campo',
     },
-
-    # Director
-    'The control room.': {'de': 'Die Regie.', 'es': 'La sala de control.', 'it': 'La regia.'},
-    'An engine and a web dashboard that see every hall PC, the meeting and the mics at once. Cut scenes, admit and place remote speakers, route audio, and let rules do what an operator would do anyway. It talks to each tool through a connector, so the mixer, the video transport and the meeting platform are a choice, not a given.': {
-        'de': 'Eine Engine und ein Web-Dashboard, die jeden Saal-PC, das Meeting und die Mikrofone gleichzeitig im Blick haben. Szenen umschalten, zugeschaltete Sprecher einlassen und platzieren, Ton routen und Regeln das tun lassen, was ein Operator ohnehin tun würde. Mit jedem Werkzeug spricht Director über einen Konnektor, sodass der Mischer, der Videotransport und die Meeting-Plattform eine Wahl sind und keine Vorgabe.',
-        'es': 'Un motor y un panel web que ven a la vez cada PC de sala, la reunión y los micrófonos. Cambia de escena, admite y coloca a los ponentes remotos, encamina el audio y deja que las reglas hagan lo que un operador haría de todos modos. Habla con cada herramienta a través de un conector, de modo que el mezclador, el transporte de vídeo y la plataforma de reuniones son una elección, no una imposición.',
-        'it': 'Un motore e una dashboard web che vedono insieme ogni PC di sala, la riunione e i microfoni. Cambia scena, ammetti e posiziona i relatori da remoto, instrada l\'audio e lascia che le regole facciano ciò che un operatore farebbe comunque. Parla con ogni strumento tramite un connettore, così il mixer, il trasporto video e la piattaforma di riunione sono una scelta, non un vincolo.',
+    'Pricing': {
+        'de': 'Preise',
+        'es': 'Precios',
+        'it': 'Prezzi',
     },
-    'Rules': {'de': 'Regeln', 'es': 'Reglas', 'it': 'Regole'},
-
-    # Meet
-    'The meeting, as separate feeds.': {'de': 'Das Meeting, als einzelne Signale.', 'es': 'La reunión, en señales separadas.', 'it': 'La riunione, in flussi separati.'},
-    'Joins the online meeting and gives each participant, the gallery and screen shares their own video feed, with the audio, for the hall to use like any other source. Director controls who goes where. Zoom today; the meeting platform is a connector.': {
-        'de': 'Nimmt am Online-Meeting teil und gibt jedem Teilnehmer, der Galerie und den Bildschirmfreigaben ein eigenes Videosignal mit Ton, das der Saal wie jede andere Quelle nutzt. Director steuert, wer wohin geht. Heute Zoom; die Meeting-Plattform ist ein Konnektor.',
-        'es': 'Se une a la reunión en línea y da a cada participante, a la galería y a las pantallas compartidas su propia señal de vídeo, con el audio, para que la sala la use como cualquier otra fuente. Director controla quién va a dónde. Hoy Zoom; la plataforma de reuniones es un conector.',
-        'it': 'Entra nella riunione online e dà a ogni partecipante, alla galleria e alle condivisioni schermo un proprio flusso video, con l\'audio, che la sala usa come qualsiasi altra sorgente. Director controlla chi va dove. Oggi Zoom; la piattaforma di riunione è un connettore.',
+    'Terms': {
+        'de': 'AGB',
+        'es': 'Términos',
+        'it': 'Termini',
     },
-    'Isolated feeds': {'de': 'Einzelne Signale', 'es': 'Señales aisladas', 'it': 'Flussi separati'},
-    'Remote control': {'de': 'Fernsteuerung', 'es': 'Control remoto', 'it': 'Controllo remoto'},
-
-    # Mic
-    'Phones as microphones.': {'de': 'Telefone als Mikrofone.', 'es': 'Teléfonos como micrófonos.', 'it': 'Telefoni come microfoni.'},
-    "Speakers and the control room use their phones as wireless mics and talkback. The PC side receives them as audio devices, next to the hall's own mics.": {
-        'de': 'Sprecher und Regie nutzen ihre Telefone als Funkmikrofone und Intercom. Der PC empfängt sie als Audiogeräte, neben den eigenen Mikrofonen des Saals.',
-        'es': 'Los ponentes y la sala de control usan sus teléfonos como micrófonos inalámbricos e intercomunicador. El PC los recibe como dispositivos de audio, junto a los micrófonos propios de la sala.',
-        'it': 'I relatori e la regia usano i telefoni come radiomicrofoni e intercom. Il PC li riceve come dispositivi audio, accanto ai microfoni della sala.',
+    'Refund Policy': {
+        'de': 'Erstattungen',
+        'es': 'Reembolsos',
+        'it': 'Rimborsi',
     },
-
-    # Translator
-    'Live translation, as an audio source.': {'de': 'Live-Übersetzung, als Audioquelle.', 'es': 'Traducción en directo, como fuente de audio.', 'it': 'Traduzione simultanea, come sorgente audio.'},
-    'Takes a microphone, a hall mic or a phone through Mic, and gives back the speech translated into another language on any audio output, for the hall, the meeting or a headset. Director starts and stops it like any other device. Google Gemini or OpenAI today; the translation service is a connector.': {
-        'de': 'Nimmt ein Mikrofon, ein Saalmikrofon oder ein Telefon über Mic und gibt die Sprache in eine andere Sprache übersetzt auf einem beliebigen Audioausgang zurück, für den Saal, das Meeting oder einen Kopfhörer. Director startet und stoppt es wie jedes andere Gerät. Heute Google Gemini oder OpenAI; der Übersetzungsdienst ist ein Konnektor.',
-        'es': 'Toma un micrófono, un micrófono de sala o un teléfono a través de Mic y devuelve la voz traducida a otro idioma en cualquier salida de audio, para la sala, la reunión o unos auriculares. Director lo inicia y lo detiene como cualquier otro dispositivo. Hoy Google Gemini u OpenAI; el servicio de traducción es un conector.',
-        'it': 'Prende un microfono, un microfono di sala o un telefono tramite Mic e restituisce il parlato tradotto in un\'altra lingua su qualsiasi uscita audio, per la sala, la riunione o una cuffia. Director lo avvia e lo ferma come qualsiasi altro dispositivo. Oggi Google Gemini o OpenAI; il servizio di traduzione è un connettore.',
+    'Privacy': {
+        'de': 'Datenschutz',
+        'es': 'Privacidad',
+        'it': 'Privacy',
     },
-    'Live speech': {'de': 'Sprache in Echtzeit', 'es': 'Voz en directo', 'it': 'Parlato dal vivo'},
-    'Web control': {'de': 'Steuerung im Browser', 'es': 'Control web', 'it': 'Controllo web'},
-
-    # Pass
-    'Badges, doors and attendance.': {'de': 'Badges, Einlass und Anwesenheit.', 'es': 'Acreditaciones, accesos y asistencia.', 'it': 'Badge, ingressi e presenze.'},
-    'Every badge carries a QR code. At each door a phone, a tablet or any keyboard scanner reads it, and the door answers at once in green, amber or red with a sound, even when the network drops: scans wait offline and are sent when it is back. Afterwards Pass tells who was in which session, when and for how long, ready to export. The organiser sets the categories and the rules for each event, tries them in a tester, imports attendees from a spreadsheet or a registration site and prints the badges.': {
-        'de': 'Jedes Badge trägt einen QR-Code. An jedem Eingang liest ihn ein Telefon, ein Tablet oder ein beliebiger Tastatur-Scanner, und der Eingang antwortet sofort in Grün, Gelb oder Rot mit einem Ton, auch wenn das Netz ausfällt: Scans warten offline und werden gesendet, sobald es wieder da ist. Danach zeigt Pass, wer in welcher Sitzung war, wann und wie lange, fertig zum Export. Der Veranstalter legt Kategorien und Regeln für jede Veranstaltung fest, probiert sie in einem Tester aus, importiert Teilnehmer aus einer Tabelle oder einer Anmeldeseite und druckt die Badges.',
-        'es': 'Cada acreditación lleva un código QR. En cada puerta lo lee un teléfono, una tableta o cualquier lector de teclado, y la puerta responde al instante en verde, ámbar o rojo con un sonido, incluso cuando cae la red: las lecturas esperan sin conexión y se envían cuando vuelve. Después, Pass indica quién estuvo en qué sesión, cuándo y durante cuánto tiempo, listo para exportar. El organizador define las categorías y las reglas de cada evento, las prueba en un simulador, importa asistentes desde una hoja de cálculo o un sitio de inscripción e imprime las acreditaciones.',
-        'it': 'Ogni badge porta un codice QR. A ogni ingresso lo legge un telefono, un tablet o qualsiasi lettore a tastiera, e l\'ingresso risponde subito in verde, giallo o rosso con un suono, anche quando cade la rete: le letture aspettano offline e partono quando torna. Poi Pass dice chi era in quale sessione, quando e per quanto tempo, pronto da esportare. L\'organizzatore definisce le categorie e le regole di ogni evento, le prova in un tester, importa i partecipanti da un foglio di calcolo o da un sito di iscrizione e stampa i badge.',
+    'The control room.': {
+        'de': 'Die Regie.',
+        'es': 'La sala de control.',
+        'it': 'La regia.',
     },
-    'Web scan app': {'de': 'Scan-App im Browser', 'es': 'App web de lectura', 'it': 'App web di lettura'},
-    'Any scanner': {'de': 'Jeder Scanner', 'es': 'Cualquier lector', 'it': 'Qualsiasi lettore'},
-    'Badge print': {'de': 'Badge-Druck', 'es': 'Impresión de acreditaciones', 'it': 'Stampa badge'},
-    'Live occupancy': {'de': 'Belegung in Echtzeit', 'es': 'Ocupación en tiempo real', 'it': 'Occupazione in tempo reale'},
-    'Reports': {'de': 'Berichte', 'es': 'Informes', 'it': 'Report'},
-
-    # Connectors
-    'Director coordinates, the connectors do the talking. These are in use today; new ones are written against one small interface, so more can follow.': {
-        'de': 'Director koordiniert, die Konnektoren sprechen mit den Geräten. Diese sind heute im Einsatz; neue werden gegen eine kleine Schnittstelle geschrieben, sodass weitere folgen können.',
-        'es': 'Director coordina, los conectores hablan con los equipos. Estos ya se usan hoy; los nuevos se escriben contra una interfaz pequeña, así que pueden llegar más.',
-        'it': "Director coordina, i connettori parlano con gli apparati. Questi sono in uso già oggi; i nuovi si scrivono su un'interfaccia piccola, quindi altri possono seguire.",
+    'The meeting, as separate feeds.': {
+        'de': 'Das Meeting, als einzelne Signale.',
+        'es': 'La reunión, en señales separadas.',
+        'it': 'La riunione, in flussi separati.',
     },
-    'scenes, sources, outputs and audio on every hall PC': {'de': 'Szenen, Quellen, Ausgänge und Ton auf jedem Saal-PC', 'es': 'escenas, fuentes, salidas y audio en cada PC de sala', 'it': 'scene, sorgenti, uscite e audio su ogni PC di sala'},
-    'video and audio between PCs, with a multiview to watch it all': {'de': 'Video und Ton zwischen PCs, mit einem Multiview für den Überblick', 'es': 'vídeo y audio entre PC, con un multiview para verlo todo', 'it': 'video e audio tra i PC, con un multiview per vedere tutto'},
-    'the online meeting as isolated feeds, and who is in it': {'de': 'das Online-Meeting als einzelne Signale, und wer darin ist', 'es': 'la reunión en línea en señales aisladas, y quién está en ella', 'it': 'la riunione online in flussi separati, e chi c\'è dentro'},
-    'phones as mics and talkback': {'de': 'Telefone als Mikrofone und Intercom', 'es': 'teléfonos como micrófonos e intercomunicador', 'it': 'telefoni come microfoni e intercom'},
-    'live translation of a speaker into another language': {'de': 'Live-Übersetzung eines Sprechers in eine andere Sprache', 'es': 'traducción en directo de un ponente a otro idioma', 'it': 'traduzione simultanea di un relatore in un\'altra lingua'},
-    "the hall's wireless mics: levels, battery, who is on": {'de': 'die Funkmikrofone des Saals: Pegel, Akku, wer aktiv ist', 'es': 'los micrófonos inalámbricos de la sala: niveles, batería, quién está activo', 'it': 'i radiomicrofoni della sala: livelli, batteria, chi è attivo'},
-    "the hall's networked audio, through Dante Virtual Soundcard on a PC": {'de': 'das Audionetzwerk des Saals, über Dante Virtual Soundcard auf einem PC', 'es': 'el audio en red de la sala, mediante Dante Virtual Soundcard en un PC', 'it': "l'audio in rete della sala, tramite Dante Virtual Soundcard su un PC"},
-    'control surfaces and faders': {'de': 'Bedienpulte und Fader', 'es': 'superficies de control y faders', 'it': 'superfici di controllo e fader'},
-    'Folders': {'de': 'Ordner', 'es': 'Carpetas', 'it': 'Cartelle'},
-    'clips and files that appear during the show': {'de': 'Clips und Dateien, die während der Show auftauchen', 'es': 'clips y archivos que aparecen durante el show', 'it': 'clip e file che compaiono durante lo show'},
-    'Your own': {'de': 'Ihr eigener', 'es': 'El tuyo', 'it': 'Il tuo'},
-    'any protocol you describe, HTTP, OSC or raw sockets': {'de': 'jedes Protokoll, das Sie beschreiben: HTTP, OSC oder direkte Sockets', 'es': 'cualquier protocolo que describas: HTTP, OSC o sockets directos', 'it': 'qualsiasi protocollo tu descriva: HTTP, OSC o socket diretti'},
-
-    # In production
-    'A medical congress, eighteen halls, one control room': {'de': 'Ein Medizinkongress, achtzehn Säle, eine Regie', 'es': 'Un congreso médico, dieciocho salas, una sola sala de control', 'it': 'Un congresso medico, diciotto sale, un\'unica regia'},
-    "Each hall has a PC with OBS and a camera, and its own meeting that connects the auditorium with the operating room, the faculty's hospitals and the remote speakers. Everyone in the meeting appears in the hall as a separate feed, and the hall's program goes back to them. Hall mics and phone mics reach whichever PC needs them. One operator watches all eighteen, and the rules handle admitting people, hand-overs between speakers and the audio routing that would otherwise be done by hand, many times a day.": {
-        'de': 'Jeder Saal hat einen PC mit OBS und einer Kamera und ein eigenes Meeting, das das Auditorium mit dem Operationssaal, den Kliniken der Referenten und den zugeschalteten Sprechern verbindet. Jeder im Meeting erscheint im Saal als eigenes Signal, und das Programm des Saals geht zu ihnen zurück. Saalmikrofone und Telefon-Mikrofone erreichen den PC, der sie braucht. Ein Operator überblickt alle achtzehn, und die Regeln übernehmen das Einlassen, die Übergaben zwischen Sprechern und das Audio-Routing, das sonst viele Male am Tag von Hand erledigt würde.',
-        'es': 'Cada sala tiene un PC con OBS y una cámara, y su propia reunión que conecta el auditorio con el quirófano, los hospitales de los ponentes y los ponentes remotos. Cada persona de la reunión aparece en la sala como una señal separada, y el programa de la sala vuelve a ellas. Los micrófonos de sala y los de teléfono llegan al PC que los necesita. Un solo operador vigila las dieciocho, y las reglas se encargan de admitir a las personas, de los relevos entre ponentes y del encaminamiento de audio que de otro modo se haría a mano muchas veces al día.',
-        'it': 'Ogni sala ha un PC con OBS e una telecamera, e una propria riunione che collega l\'auditorium con la sala operatoria, gli ospedali della faculty e i relatori da remoto. Chiunque sia nella riunione compare in sala come flusso separato, e il programma della sala torna a loro. I microfoni di sala e quelli dei telefoni arrivano al PC che ne ha bisogno. Un solo operatore le segue tutte e diciotto, e le regole gestiscono le ammissioni, i passaggi tra relatori e l\'instradamento audio che altrimenti si farebbe a mano, molte volte al giorno.',
+    'Phones as microphones.': {
+        'de': 'Telefone als Mikrofone.',
+        'es': 'Teléfonos como micrófonos.',
+        'it': 'Telefoni come microfoni.',
     },
-    'halls, each a station': {'de': 'Säle, jeder eine Station', 'es': 'salas, cada una un puesto', 'it': 'sale, ognuna una postazione'},
-    'meetings, one per hall': {'de': 'Meetings, eines pro Saal', 'es': 'reuniones, una por sala', 'it': 'riunioni, una per sala'},
-    'connectors in use': {'de': 'Konnektoren im Einsatz', 'es': 'conectores en uso', 'it': 'connettori in uso'},
-    'operator': {'de': 'Operator', 'es': 'operador', 'it': 'operatore'},
-
-    # Footer
+    'Live translation, as an audio source.': {
+        'de': 'Live-Übersetzung, als Audioquelle.',
+        'es': 'Traducción en directo, como fuente de audio.',
+        'it': 'Traduzione simultanea, come sorgente audio.',
+    },
+    'Badges, doors and attendance.': {
+        'de': 'Badges, Einlass und Anwesenheit.',
+        'es': 'Acreditaciones, accesos y asistencia.',
+        'it': 'Badge, ingressi e presenze.',
+    },
+    'halls at the same time': {
+        'de': 'Säle gleichzeitig',
+        'es': 'salas a la vez',
+        'it': 'sale in contemporanea',
+    },
+    'Zoom meetings, one per hall': {
+        'de': 'Zoom-Meetings, eines pro Saal',
+        'es': 'reuniones de Zoom, una por sala',
+        'it': 'riunioni Zoom, una per sala',
+    },
+    'systems connected': {
+        'de': 'angebundene Systeme',
+        'es': 'sistemas conectados',
+        'it': 'sistemi collegati',
+    },
+    'Speakers': {
+        'de': 'Zugeschaltete',
+        'es': 'Ponentes',
+        'it': 'Relatori',
+    },
+    'Halls': {
+        'de': 'Säle',
+        'es': 'Salas',
+        'it': 'Sale',
+    },
+    'Mics': {
+        'de': 'Mikros',
+        'es': 'Micrófonos',
+        'it': 'Microfoni',
+    },
+    'Translation': {
+        'de': 'Übersetzung',
+        'es': 'Traducción',
+        'it': 'Traduzione',
+    },
+    'Badges': {
+        'de': 'Badges',
+        'es': 'Acreditaciones',
+        'it': 'Badge',
+    },
+    'operator': {
+        'de': 'Operator',
+        'es': 'operador',
+        'it': 'operatore',
+    },
     'Zoom is a trademark of Zoom Communications, Inc. NDI is a registered trademark of Vizrt NDI AB. OBS Studio is a project of the OBS Project.': {
         'de': 'Zoom ist eine Marke von Zoom Communications, Inc. NDI ist eine eingetragene Marke der Vizrt NDI AB. OBS Studio ist ein Projekt des OBS Project.',
         'es': 'Zoom es una marca de Zoom Communications, Inc. NDI es una marca registrada de Vizrt NDI AB. OBS Studio es un proyecto de OBS Project.',
