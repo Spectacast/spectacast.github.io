@@ -2,7 +2,7 @@
 
 Last updated {{date}}
 
-This policy explains what personal data Spectacast handles, why, and what your rights are. It covers the website spectacast.com, the Spectacast customer account, Spectacast Pass, Spectacast Translator, and the licence check in Spectacast Director, Meet and Mic. The phone app Spectacast Mic has its own short policy, linked at the end.
+This policy explains what personal data Spectacast handles, why, and what your rights are. It covers the website spectacast.com, the Spectacast customer account, Spectacast Pass, Spectacast Translator, and the licence check in Spectacast Director, Meet and Mic. What the phone app Spectacast Mic does with your voice is in section 11.
 
 ## Who we are
 
@@ -98,4 +98,49 @@ Spectacast is a tool for running events. It is not directed at children, and onl
 
 If this policy changes we publish the new version here with a new date, and tell customers by email when the change matters.
 
-The privacy policy of the Spectacast Mic phone app: {{MIC_PRIVACY_URL}}.
+## 11. The phone app Spectacast Mic
+
+Spectacast Mic turns a phone into a microphone for a computer running Spectacast Mic on the same network.
+
+**In short: your voice goes straight from your phone to the computer you choose, over your local network, and to no server.** There is no account, no advertising and no tracking. We never receive your voice or any data about you.
+
+### What the app sends to the computer
+
+Only while you are on a channel, and only to that channel's computer:
+
+- **Your voice**, live, while your microphone is on. The app does not record it. The computer plays it into a microphone that its programs (Zoom, Teams, OBS and others) can use; what they do with it is under their own terms and the computer operator's control.
+- **The name you choose** in the settings (until you choose one, your phone's model name). The computer shows it to its operator and to the other phones on the channel.
+- **A random number** made when the app is installed, so that the computer recognises your phone after pairing.
+- **How the connection is doing**, so the operator can see why a voice breaks up: the Wi-Fi signal strength, band, channel and speed, how often the phone moves to another access point, packet loss and delay, and whether the screen is off or battery saver is on.
+
+The computer also sees your phone's address on the network, as any device you connect to does.
+
+### What the app does not collect
+
+Your location, contacts, files, photos, the name of your Wi-Fi network, or how you use the app. The app contains no analytics, crash reporting or advertising code.
+
+### Encryption
+
+The first time you join a computer, you pair with a code it shows. From then on everything between your phone and that computer is encrypted (X25519 key exchange, XChaCha20-Poly1305), with keys only your phone and the computer hold. A computer's operator can switch pairing off for a channel; your voice to that computer then travels unencrypted on the local network.
+
+### Scanning the pairing code
+
+On an iPhone or iPad, the app reads the QR code with the camera itself, after asking you for it, and the picture never leaves the phone.
+
+On Android, if you scan the QR code instead of typing the code, the scanning is done by Google Play services, without the app getting access to your camera. Google may collect diagnostic data about the scan, as described in Google's [ML Kit data disclosure](https://developers.google.com/ml-kit/android-data-disclosure) and [privacy policy](https://policies.google.com/privacy). Typing the code avoids it.
+
+### What stays on your phone
+
+Your settings, your name, the last address you typed and the pairing keys.
+
+On Android, they are sealed with a key in Android's secure storage and not backed up to the cloud. Uninstalling the app deletes them.
+
+On an iPhone or iPad, the pairing keys are in the keychain for this device only: they are in no backup and on no other device. The settings, the name and the address are part of the phone's backup, as any app's settings are. Deleting the app deletes the settings; iOS may keep the keys, which are of no use without the computer that holds the other half.
+
+### On the computer
+
+The computer is run by whoever set up the channel, for example your organisation or the event, not by us. It keeps your phone's name, its number and the pairing key so you need not pair again, and a log of connection quality that starts over each time Spectacast Mic starts. It does not save your voice. The computer's operator can remove your phone from its paired phones.
+
+### Your rights
+
+Since we hold no data about you from the app, there is nothing for us to give you or delete; your data on a computer is with its operator. For questions, write to {{PRIVACY_EMAIL}}.

@@ -133,6 +133,72 @@
   });
   if (menus.length) document.documentElement.classList.add('js');
 
+  // The overview film plays in a box over the page; where a browser has no <dialog>, the link opens the file.
+  var box = document.querySelector('dialog.film-box');
+  if (box && box.showModal) {
+    var film = box.querySelector('video');
+    document.querySelectorAll('a[data-film]').forEach(function (link) {
+      link.setAttribute('role', 'button');
+      link.addEventListener('click', function (e) {
+        e.preventDefault();
+        box.showModal();
+        var p = film.play();
+        if (p && p.catch) p.catch(function () {});
+      });
+    });
+    box.addEventListener('close', function () { film.pause(); });
+    // A click beside the film closes the box.
+    box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+  }
+
+  // The contact form goes to Spectacast Account, which sends it on by email. When that cannot be done
+  // (no connection, too many messages, the server is away), the page says so and hands the message to the
+  // visitor's own email program, so that nothing typed is lost.
+  var form = document.querySelector('form[data-contact]');
+  if (form && window.fetch) {
+    var topic = form.elements.topic, status = form.querySelector('.c-status'), send = form.querySelector('button[type="submit"]');
+    var sendWord = send.textContent;
+    var to = function () { return topic.options[topic.selectedIndex].getAttribute('data-to'); };
+    var showTopic = function () { form.setAttribute('data-topic', topic.value); };
+    // A link such as /contact/?about=support opens the form on that subject.
+    var about = /[?&]about=(\w+)/.exec(location.search);
+    if (about) for (var k = 0; k < topic.options.length; k++) if (topic.options[k].value === about[1]) topic.selectedIndex = k;
+    topic.addEventListener('change', showTopic);
+    showTopic();
+    form.hidden = false;
+    var say = function (text, link) {
+      status.textContent = text ? text + ' ' : '';
+      if (link) { var a = document.createElement('a'); a.href = link.href; a.textContent = link.text; status.appendChild(a); }
+    };
+    var mailto = function (d) {
+      var body = d.message + '\n\n' + d.name + (d.company ? '\n' + d.company : '') + (d.halls ? '\n' + form.elements.halls.parentNode.firstChild.firstChild.textContent.trim() + ': ' + d.halls : '') +
+        (d.date ? '\n' + form.elements.date.parentNode.firstChild.firstChild.textContent.trim() + ': ' + d.date : '');
+      return 'mailto:' + to() + '?subject=' + encodeURIComponent(form.getAttribute('data-subject') + ': ' + topic.options[topic.selectedIndex].textContent) + '&body=' + encodeURIComponent(body);
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (send.disabled) return;
+      var d = { lang: form.getAttribute('lang') };
+      ['topic', 'name', 'email', 'company', 'halls', 'date', 'message', 'website'].forEach(function (n) { d[n] = form.elements[n].value.trim(); });
+      if (d.topic !== 'demo') { d.halls = ''; d.date = ''; }
+      send.disabled = true; send.textContent = form.getAttribute('data-sending'); say('');
+      var again = function () { send.disabled = false; send.textContent = sendWord; };
+      var byMail = function () { again(); say(form.getAttribute('data-fallback'), { href: mailto(d), text: form.getAttribute('data-open') }); };
+      fetch('/account/api/contact', { method: 'POST', headers: { 'content-type': 'application/json', 'x-account': '1' }, body: JSON.stringify(d) })
+        .then(function (res) {
+          if (res.status === 201) {
+            form.classList.add('sent');
+            var done = form.querySelector('.c-done'); done.hidden = false; done.focus();
+          } else if (res.status === 429) { again(); say(form.getAttribute('data-many'), { href: mailto(d), text: to() }); }
+          else if (res.status === 400) {
+            // The browser checks the same things before sending; this is for one that did not.
+            again();
+            res.json().then(function (j) { var f = form.elements[{ need_name: 'name', bad_email: 'email', need_message: 'message' }[j.error]]; if (f) f.focus(); }, function () {});
+          } else byMail();
+        }, byMail);
+    });
+  }
+
   // Rows that scroll sideways on a phone: the chip that was picked, or the card that has the focus, comes into view.
   document.querySelectorAll('.rs > input').forEach(function (input) {
     input.addEventListener('change', function () {

@@ -91,25 +91,25 @@ STORY_PAGES = ('how',) + AUDIENCES
 OTHER_APPS = ('/account', '/pass', '/program', '/meet')
 
 LABELS = {
-    'en': {'demo': 'Ask for a demo', 'cta_title': 'Planning a hybrid event?', 'prelaunch': 'Version 1.0 is not on sale yet. Until launch day we set Spectacast up with you.', 'cta_text': 'Tell us how many halls you have and what they need to do. We will show you Spectacast on a setup like yours.', 'foot_tag': 'Live hybrid events, from one control room.', 'f_resources': 'Resources', 'f_legal': 'Legal', 'f_contact': 'Contact', 'guide': 'Read the guide', 'others': 'The other modules', 
+    'en': {'film': 'Watch the film', 'film_title': 'Spectacast in 39 seconds', 'close': 'Close', 'demo': 'Ask for a demo', 'cta_title': 'Planning a hybrid event?', 'prelaunch': 'Version 1.0 is not on sale yet. Until launch day we set Spectacast up with you.', 'cta_text': 'Tell us how many halls you have and what they need to do. We will show you Spectacast on a setup like yours.', 'foot_tag': 'Live hybrid events, from one control room.', 'f_resources': 'Resources', 'f_legal': 'Legal', 'f_contact': 'Contact', 'guide': 'Read the guide', 'others': 'The other modules', 
            'overview': 'Overview', 'docs': 'Docs', 'downloads': 'Downloads', 'guides': 'Guides', 'soon': 'Downloads open on launch day of version 1.0. Until then, write to us and we set up Spectacast with you.',
            'developers': 'Developers', 'security': 'Security and data', 'terms': 'Terms', 'refunds': 'Refund Policy', 'privacy': 'Privacy', 'pricing': 'Pricing',
            'product': 'Product', 'contact': 'Contact us', 'signin': 'Sign in', 'trial': 'Start free trial',
            'menu': 'Main menu', 'plans': 'Included in', 'see_pricing': 'See pricing', 'more': 'More about', 'products': 'Products', 'langs': 'Language',
            'draft': 'Draft: the highlighted parts are still to be filled in.'},
-    'de': {'demo': 'Demo anfragen', 'cta_title': 'Sie planen eine hybride Veranstaltung?', 'prelaunch': 'Version 1.0 ist noch nicht im Verkauf. Bis zum Erscheinungstag richten wir Spectacast gemeinsam mit Ihnen ein.', 'cta_text': 'Sagen Sie uns, wie viele Säle Sie haben und was sie leisten sollen. Wir zeigen Ihnen Spectacast an einem Aufbau wie Ihrem.', 'foot_tag': 'Hybride Live-Veranstaltungen, aus einer Regie.', 'f_resources': 'Ressourcen', 'f_legal': 'Rechtliches', 'f_contact': 'Kontakt', 'guide': 'Zur Anleitung', 'others': 'Die anderen Module', 
+    'de': {'film': 'Film ansehen', 'film_title': 'Spectacast in 39 Sekunden', 'close': 'Schließen', 'demo': 'Demo anfragen', 'cta_title': 'Sie planen eine hybride Veranstaltung?', 'prelaunch': 'Version 1.0 ist noch nicht im Verkauf. Bis zum Erscheinungstag richten wir Spectacast gemeinsam mit Ihnen ein.', 'cta_text': 'Sagen Sie uns, wie viele Säle Sie haben und was sie leisten sollen. Wir zeigen Ihnen Spectacast an einem Aufbau wie Ihrem.', 'foot_tag': 'Hybride Live-Veranstaltungen, aus einer Regie.', 'f_resources': 'Ressourcen', 'f_legal': 'Rechtliches', 'f_contact': 'Kontakt', 'guide': 'Zur Anleitung', 'others': 'Die anderen Module', 
            'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'soon': 'Die Downloads stehen ab dem Erscheinungstag von Version 1.0 bereit. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
            'developers': 'Entwickler', 'security': 'Sicherheit und Daten', 'terms': 'AGB', 'refunds': 'Erstattungen', 'privacy': 'Datenschutz', 'pricing': 'Preise',
            'product': 'Produkt', 'contact': 'Kontakt', 'signin': 'Anmelden', 'trial': 'Kostenlos testen',
            'menu': 'Hauptmenü', 'plans': 'Enthalten in', 'see_pricing': 'Preise ansehen', 'more': 'Mehr über', 'products': 'Produkte', 'langs': 'Sprache',
            'draft': 'Entwurf: Die markierten Stellen sind noch zu ergänzen.'},
-    'es': {'demo': 'Pide una demo', 'cta_title': '¿Preparas un evento híbrido?', 'prelaunch': 'La versión 1.0 aún no está a la venta. Hasta el día del lanzamiento configuramos Spectacast contigo.', 'cta_text': 'Cuéntanos cuántas salas tienes y qué deben hacer. Te enseñamos Spectacast en un montaje como el tuyo.', 'foot_tag': 'Eventos híbridos en directo, desde una sola sala de control.', 'f_resources': 'Recursos', 'f_legal': 'Legal', 'f_contact': 'Contacto', 'guide': 'Leer la guía', 'others': 'Los otros módulos', 
+    'es': {'film': 'Ver el vídeo', 'film_title': 'Spectacast en 39 segundos', 'close': 'Cerrar', 'demo': 'Pide una demo', 'cta_title': '¿Preparas un evento híbrido?', 'prelaunch': 'La versión 1.0 aún no está a la venta. Hasta el día del lanzamiento configuramos Spectacast contigo.', 'cta_text': 'Cuéntanos cuántas salas tienes y qué deben hacer. Te enseñamos Spectacast en un montaje como el tuyo.', 'foot_tag': 'Eventos híbridos en directo, desde una sola sala de control.', 'f_resources': 'Recursos', 'f_legal': 'Legal', 'f_contact': 'Contacto', 'guide': 'Leer la guía', 'others': 'Los otros módulos', 
            'overview': 'Resumen', 'docs': 'Ayuda', 'downloads': 'Descargas', 'guides': 'Guías', 'soon': 'Las descargas se abren el día del lanzamiento de la versión 1.0. Hasta entonces, escríbenos y configuramos Spectacast contigo.',
            'developers': 'Desarrolladores', 'security': 'Seguridad y datos', 'terms': 'Términos', 'refunds': 'Reembolsos', 'privacy': 'Privacidad', 'pricing': 'Precios',
            'product': 'Producto', 'contact': 'Contacto', 'signin': 'Iniciar sesión', 'trial': 'Prueba gratis',
            'menu': 'Menú principal', 'plans': 'Incluido en', 'see_pricing': 'Ver precios', 'more': 'Más sobre', 'products': 'Productos', 'langs': 'Idioma',
            'draft': 'Borrador: las partes resaltadas aún están por completar.'},
-    'it': {'demo': 'Chiedi una demo', 'cta_title': 'Stai preparando un evento ibrido?', 'prelaunch': 'La versione 1.0 non è ancora in vendita. Fino al giorno del lancio configuriamo Spectacast insieme a te.', 'cta_text': 'Dicci quante sale hai e cosa devono fare. Ti mostriamo Spectacast su un allestimento come il tuo.', 'foot_tag': "Eventi ibridi dal vivo, da un'unica regia.", 'f_resources': 'Risorse', 'f_legal': 'Note legali', 'f_contact': 'Contatti', 'guide': 'Leggi la guida', 'others': 'Gli altri moduli', 
+    'it': {'film': 'Guarda il video', 'film_title': 'Spectacast in 39 secondi', 'close': 'Chiudi', 'demo': 'Chiedi una demo', 'cta_title': 'Stai preparando un evento ibrido?', 'prelaunch': 'La versione 1.0 non è ancora in vendita. Fino al giorno del lancio configuriamo Spectacast insieme a te.', 'cta_text': 'Dicci quante sale hai e cosa devono fare. Ti mostriamo Spectacast su un allestimento come il tuo.', 'foot_tag': "Eventi ibridi dal vivo, da un'unica regia.", 'f_resources': 'Risorse', 'f_legal': 'Note legali', 'f_contact': 'Contatti', 'guide': 'Leggi la guida', 'others': 'Gli altri moduli', 
            'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'soon': 'I download saranno disponibili dal giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
            'developers': 'Sviluppatori', 'security': 'Sicurezza e dati', 'terms': 'Termini', 'refunds': 'Rimborsi', 'privacy': 'Privacy', 'pricing': 'Prezzi',
            'product': 'Prodotto', 'contact': 'Contattaci', 'signin': 'Accedi', 'trial': 'Prova gratis',
@@ -201,7 +201,7 @@ TRADEMARKS = ('Zoom is a trademark of Zoom Communications, Inc. NDI is a registe
               'OBS Studio is a project of the OBS Project.')
 DATE = {'en': '18 November 2026', 'de': '18. November 2026', 'es': '18 de noviembre de 2026', 'it': '18 novembre 2026'}
 # A legal page changed after that day carries its own date.
-DATE_OF = {'privacy': {'en': '19 November 2026', 'de': '19. November 2026', 'es': '19 de noviembre de 2026', 'it': '19 novembre 2026'}}
+DATE_OF = {'privacy': {'en': '2 December 2026', 'de': '2. Dezember 2026', 'es': '2 de diciembre de 2026', 'it': '2 dicembre 2026'}}
 
 MARK_SVG = ('<svg viewBox="140 80 250 340" aria-hidden="true"><path d="M290 116 H252 A68 68 0 0 0 252 252 H260 '
             'A68 68 0 0 1 260 388 H196" fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" '
@@ -305,6 +305,26 @@ def tagline(lang, product):
     return t if lang == 'en' else T.BODY[t][lang]
 
 
+FILM_SECONDS = 39   # the overview film (tools/film): its length, said on the button
+
+
+def film_button(lang):
+    """Opens the overview film in a box over the page (site.js); without the script it is a link to the film itself."""
+    return (f'<a class="film-btn" href="/img/film/overview-{lang}.mp4" data-film><i aria-hidden="true"></i>'
+            f'{LABELS[lang]["film"]} <small>{FILM_SECONDS} s</small></a>')
+
+
+def film_box(lang):
+    l = LABELS[lang]
+    for ext in ('mp4', 'webp'):
+        if not (OUT / 'img' / 'film' / f'overview-{lang}.{ext}').is_file():
+            raise SystemExit(f'img/film/overview-{lang}.{ext} is missing: record it with tools/film')
+    return (f'\n<dialog class="film-box" aria-label="{l["film_title"]}">'
+            f'<form method="dialog"><button class="film-x" aria-label="{l["close"]}">×</button></form>'
+            f'<video controls playsinline preload="none" poster="/img/film/overview-{lang}.webp" width="1600" height="900" aria-label="{l["film_title"]}">'
+            f'<source src="/img/film/overview-{lang}.mp4" type="video/mp4"></video></dialog>')
+
+
 def cta_buttons(lang, pricing=True, how=False):
     """The buttons that invite a visitor in: before the launch, to write to us; from launch day, to start the trial.
     Beside it the way to the prices, or (on the home page) to the page that explains the whole setup."""
@@ -314,7 +334,7 @@ def cta_buttons(lang, pricing=True, how=False):
     else:
         first = f'<a class="sc-btn sc-btn--primary" href="{url(lang, "contact")}">{l["demo"]}</a>'
     if how:
-        return first + f'<a class="sc-btn" href="{url(lang, "how")}">{l["see_how"]}</a>'
+        return first + f'<a class="sc-btn" href="{url(lang, "how")}">{l["see_how"]}</a>' + film_button(lang)
     return first + (f'<a class="sc-btn" href="{url(lang, "pricing")}">{l["see_pricing"]}</a>' if pricing else '')
 
 
@@ -425,7 +445,7 @@ def frame(lang, key, title, description, body, main_class):
   {header(lang, key)}
   <main id="main" class="{main_class}">
 {body}
-  </main>
+  </main>{film_box(lang) if 'data-film' in body else ''}
   {footer(lang, key)}
 </div>
 </body>
@@ -573,7 +593,7 @@ def product_blocks(lang, md):
     md = re.sub(r'\{\{plans:([^}]+)\}\}', plans, md)
     # On an audience page the same row names the plans that fit, not the plans a module is part of.
     md = re.sub(r'\{\{fit:([^}]+)\}\}', lambda m: plans(m).replace(f'<b>{l["plans"]}</b>', f'<b>{l["fit"]}</b>'), md)
-    cta = cta_buttons(lang)
+    cta = cta_buttons(lang) + film_button(lang)
     return md.replace('{{cta}}', f'\n<div class="cta-row">{cta}</div>\n')
 
 
@@ -640,7 +660,7 @@ def product_layout(lang, key, body):
             + f'\n<nav class="others" aria-label="{title}"><h2>{title}</h2><div>{others}</div></nav>')
 
 
-def info_layout(key, body):
+def info_layout(lang, key, body):
     """Contact and Security: the title block, then the sections as cards (Contact) or as rows with the heading
     beside the text (Security)."""
     head, *parts = re.split(r'(?=<h2>)', body)
@@ -653,8 +673,85 @@ def info_layout(key, body):
             out.append(f'<section class="p-row">\n{h2}\n<div class="p-text">{rest.strip()}</div>\n</section>')
     rows = '\n'.join(out)
     if key == 'contact':
-        rows = f'<div class="c-grid">\n{rows}\n</div>'
+        rows = f'{contact_form(lang)}\n<div class="c-grid">\n{rows}\n</div>'
     return f'<header class="p-hero">\n{head.strip()}\n</header>\n{rows}'
+
+
+# The contact form (the Contact page): site.js sends it to Spectacast Account, which passes it on by email
+# (account: src/contact.ts). The subjects and their addresses are the same there.
+CONTACT_TO = {'demo': CONTACT, 'support': SUPPORT, 'billing': 'billing@spectacast.com', 'privacy': 'privacy@spectacast.com'}
+CONTACT_FORM = {
+    'en': {'title': 'Write to us', 'topic': 'What is it about?',
+           'topics': ('A demo or a quote', 'Help with Spectacast', 'An order or an invoice', 'Privacy and data'),
+           'name': 'Your name', 'email': 'Email', 'company': 'Organisation', 'optional': 'optional', 'halls': 'Number of halls',
+           'date': 'Date of the event', 'message': 'Message',
+           'hint': 'For a demo, say what each hall has to do: remote speakers, phone mics, translation, badges at the doors.',
+           'note': 'We use what you write only to answer you. The message reaches us by email and is not kept on the website.',
+           'send': 'Send message', 'sending': 'Sending…', 'ok': 'Thank you. Your message is on its way.',
+           'ok_text': 'We answer by email, to the address you gave.',
+           'many': 'Too many messages came from here today. Please write to',
+           'fallback': 'This page could not send your message. Send it from your own email program instead:',
+           'open': 'Open my email program', 'trap': 'Leave this field empty', 'subject': 'Spectacast'},
+    'de': {'title': 'Schreiben Sie uns', 'topic': 'Worum geht es?',
+           'topics': ('Eine Demo oder ein Angebot', 'Hilfe mit Spectacast', 'Eine Bestellung oder Rechnung', 'Datenschutz und Daten'),
+           'name': 'Ihr Name', 'email': 'E-Mail', 'company': 'Organisation', 'optional': 'optional', 'halls': 'Anzahl der Säle',
+           'date': 'Datum der Veranstaltung', 'message': 'Nachricht',
+           'hint': 'Für eine Demo: was jeder Saal leisten soll, also zugeschaltete Vortragende, Telefone als Mikrofone, Übersetzung, Badges an den Eingängen.',
+           'note': 'Wir verwenden Ihre Angaben nur, um Ihnen zu antworten. Die Nachricht erreicht uns per E-Mail und wird nicht auf der Website gespeichert.',
+           'send': 'Nachricht senden', 'sending': 'Wird gesendet …', 'ok': 'Danke. Ihre Nachricht ist unterwegs.',
+           'ok_text': 'Wir antworten per E-Mail an die Adresse, die Sie angegeben haben.',
+           'many': 'Heute kamen von hier zu viele Nachrichten. Bitte schreiben Sie an',
+           'fallback': 'Diese Seite konnte Ihre Nachricht nicht senden. Senden Sie sie stattdessen aus Ihrem eigenen E-Mail-Programm:',
+           'open': 'Mein E-Mail-Programm öffnen', 'trap': 'Dieses Feld bitte leer lassen', 'subject': 'Spectacast'},
+    'es': {'title': 'Escríbenos', 'topic': '¿De qué se trata?',
+           'topics': ('Una demo o un presupuesto', 'Ayuda con Spectacast', 'Un pedido o una factura', 'Privacidad y datos'),
+           'name': 'Tu nombre', 'email': 'Correo electrónico', 'company': 'Organización', 'optional': 'opcional', 'halls': 'Número de salas',
+           'date': 'Fecha del evento', 'message': 'Mensaje',
+           'hint': 'Para una demo, di qué debe hacer cada sala: ponentes remotos, teléfonos como micrófonos, traducción, acreditaciones en los accesos.',
+           'note': 'Usamos lo que escribes solo para responderte. El mensaje nos llega por correo electrónico y no se guarda en el sitio web.',
+           'send': 'Enviar mensaje', 'sending': 'Enviando…', 'ok': 'Gracias. Tu mensaje está en camino.',
+           'ok_text': 'Te respondemos por correo electrónico, a la dirección que has indicado.',
+           'many': 'Hoy han llegado demasiados mensajes desde aquí. Escribe a',
+           'fallback': 'Esta página no ha podido enviar tu mensaje. Envíalo desde tu propio programa de correo:',
+           'open': 'Abrir mi programa de correo', 'trap': 'Deja este campo vacío', 'subject': 'Spectacast'},
+    'it': {'title': 'Scrivici', 'topic': 'Di cosa si tratta?',
+           'topics': ('Una demo o un preventivo', 'Aiuto con Spectacast', 'Un ordine o una fattura', 'Privacy e dati'),
+           'name': 'Il tuo nome', 'email': 'Email', 'company': 'Organizzazione', 'optional': 'facoltativo', 'halls': 'Numero di sale',
+           'date': "Data dell'evento", 'message': 'Messaggio',
+           'hint': 'Per una demo, di\' cosa deve fare ogni sala: relatori remoti, telefoni come microfoni, traduzione, badge agli ingressi.',
+           'note': 'Usiamo quello che scrivi solo per risponderti. Il messaggio ci arriva via email e non viene conservato sul sito.',
+           'send': 'Invia il messaggio', 'sending': 'Invio in corso…', 'ok': 'Grazie. Il tuo messaggio è in arrivo.',
+           'ok_text': "Ti rispondiamo via email, all'indirizzo che hai indicato.",
+           'many': 'Oggi da qui sono arrivati troppi messaggi. Scrivi a',
+           'fallback': 'Questa pagina non è riuscita a inviare il messaggio. Invialo dal tuo programma di posta:',
+           'open': 'Apri il mio programma di posta', 'trap': 'Lascia vuoto questo campo', 'subject': 'Spectacast'},
+}
+
+
+def contact_form(lang):
+    """The form on the Contact page. It needs site.js to send, so it shows only once the script is there
+    (html.js); without it the page is the four addresses, as before."""
+    f, e = CONTACT_FORM[lang], lambda t: html.escape(t, quote=True)
+    opt = f' <small>{e(f["optional"])}</small>'
+    topics = ''.join(f'<option value="{k}" data-to="{CONTACT_TO[k]}">{e(t)}</option>' for k, t in zip(CONTACT_TO, f['topics']))
+    return f'''<form class="c-form" id="write" data-contact lang="{lang}" hidden
+  data-sending="{e(f['sending'])}" data-many="{e(f['many'])}" data-fallback="{e(f['fallback'])}" data-open="{e(f['open'])}" data-subject="{e(f['subject'])}">
+  <h2>{e(f['title'])}</h2>
+  <div class="c-fields">
+    <label class="sc-field wide"><span>{e(f['topic'])}</span><select class="sc-select" name="topic">{topics}</select></label>
+    <label class="sc-field"><span>{e(f['name'])}</span><input class="sc-input" name="name" required maxlength="200" autocomplete="name"></label>
+    <label class="sc-field"><span>{e(f['email'])}</span><input class="sc-input" type="email" name="email" required maxlength="254" autocomplete="email"></label>
+    <label class="sc-field wide"><span>{e(f['company'])}{opt}</span><input class="sc-input" name="company" maxlength="200" autocomplete="organization"></label>
+    <label class="sc-field for-demo"><span>{e(f['halls'])}{opt}</span><input class="sc-input" name="halls" maxlength="60" inputmode="numeric"></label>
+    <label class="sc-field for-demo"><span>{e(f['date'])}{opt}</span><input class="sc-input" name="date" maxlength="60"></label>
+    <label class="sc-field wide"><span>{e(f['message'])}</span><textarea class="sc-textarea" name="message" required maxlength="4000" rows="6" aria-describedby="c-hint"></textarea>
+      <span class="sc-hint for-demo" id="c-hint">{e(f['hint'])}</span></label>
+    <label class="c-trap" aria-hidden="true"><span>{e(f['trap'])}</span><input name="website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <p class="c-note">{e(f['note'])} <a href="{url(lang, 'privacy')}">{LABELS[lang]['privacy']}</a></p>
+  <p class="c-send"><button class="sc-btn sc-btn--primary" type="submit">{e(f['send'])}</button><span class="c-status" role="status" aria-live="polite"></span></p>
+  <div class="c-done" hidden tabindex="-1"><h2>{e(f['ok'])}</h2><p>{e(f['ok_text'])}</p></div>
+</form>'''
 
 
 # The words of each audience's link on the home page, also its page title.
@@ -704,7 +801,7 @@ def md_page(lang, key):
         body = product_layout(lang, key, body)
     if key in INFO:
         main = f'product info {key}'
-        body = info_layout(key, body)
+        body = info_layout(lang, key, body)
     if key in DOCS:
         main = 'doc guide'
         body = f'{doc_nav(lang, key)}\n<article>\n{body}\n</article>'

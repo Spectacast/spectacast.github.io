@@ -2,7 +2,7 @@
 
 Zuletzt aktualisiert am {{date}}
 
-Diese Erklärung beschreibt, welche personenbezogenen Daten Spectacast verarbeitet, warum, und welche Rechte Sie haben. Sie gilt für die Website spectacast.com, das Spectacast-Kundenkonto, Spectacast Pass, Spectacast Translator und die Lizenzprüfung in Spectacast Director, Meet und Mic. Die Telefon-App Spectacast Mic hat eine eigene kurze Erklärung, die am Ende verlinkt ist.
+Diese Erklärung beschreibt, welche personenbezogenen Daten Spectacast verarbeitet, warum, und welche Rechte Sie haben. Sie gilt für die Website spectacast.com, das Spectacast-Kundenkonto, Spectacast Pass, Spectacast Translator und die Lizenzprüfung in Spectacast Director, Meet und Mic. Was die Telefon-App Spectacast Mic mit Ihrer Stimme macht, steht in Abschnitt 11.
 
 ## Wer wir sind
 
@@ -98,4 +98,49 @@ Spectacast ist ein Werkzeug für Veranstaltungen. Es richtet sich nicht an Kinde
 
 Wenn sich diese Erklärung ändert, veröffentlichen wir die neue Fassung hier mit neuem Datum und informieren Kunden per E-Mail, wenn die Änderung wesentlich ist.
 
-Die Datenschutzerklärung der Telefon-App Spectacast Mic: {{MIC_PRIVACY_URL}}.
+## 11. Die Telefon-App Spectacast Mic
+
+Spectacast Mic macht ein Telefon zum Mikrofon für einen Computer im selben Netzwerk, auf dem Spectacast Mic läuft.
+
+**Kurz gesagt: Ihre Stimme geht direkt von Ihrem Telefon zu dem Computer, den Sie wählen, über Ihr lokales Netzwerk und an keinen Server.** Es gibt kein Konto, keine Werbung und kein Tracking. Wir erhalten weder Ihre Stimme noch irgendwelche Daten über Sie.
+
+### Was die App an den Computer sendet
+
+Nur solange Sie in einem Kanal sind, und nur an den Computer dieses Kanals:
+
+- **Ihre Stimme**, live, solange Ihr Mikrofon eingeschaltet ist. Die App zeichnet sie nicht auf. Der Computer gibt sie auf einem Mikrofon aus, das seine Programme (Zoom, Teams, OBS und andere) verwenden können; was diese damit tun, richtet sich nach deren eigenen Bedingungen und liegt in der Hand dessen, der den Computer betreibt.
+- **Den Namen, den Sie** in den Einstellungen **wählen** (solange Sie keinen wählen, die Modellbezeichnung Ihres Telefons). Der Computer zeigt ihn seinem Betreiber und den anderen Telefonen im Kanal.
+- **Eine Zufallszahl**, die bei der Installation der App erzeugt wird, damit der Computer Ihr Telefon nach dem Koppeln wiedererkennt.
+- **Den Zustand der Verbindung**, damit der Betreiber sieht, warum eine Stimme abbricht: Signalstärke, Band, Kanal und Geschwindigkeit des WLANs, wie oft das Telefon zu einem anderen Zugangspunkt wechselt, Paketverlust und Verzögerung, und ob der Bildschirm aus oder der Energiesparmodus an ist.
+
+Der Computer sieht außerdem die Adresse Ihres Telefons im Netzwerk, wie jedes Gerät, mit dem Sie sich verbinden.
+
+### Was die App nicht erhebt
+
+Ihren Standort, Ihre Kontakte, Dateien und Fotos, den Namen Ihres WLANs oder wie Sie die App nutzen. Die App enthält keinen Code für Analyse, Absturzberichte oder Werbung.
+
+### Verschlüsselung
+
+Wenn Sie sich zum ersten Mal mit einem Computer verbinden, koppeln Sie Ihr Telefon mit einem Code, den der Computer anzeigt. Von da an ist alles zwischen Ihrem Telefon und diesem Computer verschlüsselt (Schlüsselaustausch X25519, XChaCha20-Poly1305), mit Schlüsseln, die nur Ihr Telefon und der Computer besitzen. Der Betreiber eines Computers kann das Koppeln für einen Kanal abschalten; Ihre Stimme geht dann unverschlüsselt durch das lokale Netzwerk zu diesem Computer.
+
+### Scannen des Kopplungscodes
+
+Auf einem iPhone oder iPad liest die App den QR-Code selbst mit der Kamera, nachdem sie Sie darum gebeten hat, und das Bild verlässt das Telefon nie.
+
+Wenn Sie auf Android den QR-Code scannen, statt den Code einzutippen, übernehmen die Google Play-Dienste das Scannen, ohne dass die App Zugriff auf Ihre Kamera erhält. Google kann Diagnosedaten über den Scan erheben, wie in Googles [Datenoffenlegung zu ML Kit](https://developers.google.com/ml-kit/android-data-disclosure) und [Datenschutzerklärung](https://policies.google.com/privacy?hl=de) beschrieben. Wenn Sie den Code eintippen, entfällt das.
+
+### Was auf Ihrem Telefon bleibt
+
+Ihre Einstellungen, Ihr Name, die zuletzt eingegebene Adresse und die Kopplungsschlüssel.
+
+Auf Android sind sie mit einem Schlüssel im sicheren Speicher von Android geschützt und werden nicht in der Cloud gesichert. Beim Deinstallieren der App werden sie gelöscht.
+
+Auf einem iPhone oder iPad liegen die Kopplungsschlüssel im Schlüsselbund nur dieses Geräts: Sie sind in keinem Backup und auf keinem anderen Gerät. Die Einstellungen, der Name und die Adresse gehören zum Backup des Telefons, wie die Einstellungen jeder App. Beim Löschen der App werden die Einstellungen gelöscht; iOS kann die Schlüssel behalten, die ohne den Computer mit der anderen Hälfte nutzlos sind.
+
+### Auf dem Computer
+
+Den Computer betreibt, wer den Kanal eingerichtet hat, zum Beispiel Ihre Organisation oder die Veranstaltung, nicht wir. Er speichert den Namen Ihres Telefons, dessen Nummer und den Kopplungsschlüssel, damit Sie nicht erneut koppeln müssen, sowie ein Protokoll der Verbindungsqualität, das bei jedem Start von Spectacast Mic neu beginnt. Ihre Stimme speichert er nicht. Der Betreiber des Computers kann Ihr Telefon aus den gekoppelten Telefonen entfernen.
+
+### Ihre Rechte
+
+Da wir aus der App keine Daten über Sie haben, gibt es nichts, was wir Ihnen herausgeben oder löschen könnten; Ihre Daten auf einem Computer liegen bei dessen Betreiber. Bei Fragen schreiben Sie an {{PRIVACY_EMAIL}}.
