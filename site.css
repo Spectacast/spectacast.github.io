@@ -38,6 +38,10 @@
 @media (hover: hover) { .menu:hover > .menu-panel { display: grid; } .menu:hover > .menu-btn { background: var(--sc-chip); } }
 html:not(.js) .menu:focus-within > .menu-panel { display: grid; }
 .menu-panel.two { grid-template-columns: repeat(2, minmax(0, 280px)); }
+/* The two lists hang from the header's right edge, not from their own button: a long German list stays in the window. */
+.main-nav .menu { position: static; }
+.main-nav .menu-panel { left: auto; right: 0; }
+.main-nav .menu-panel::before { top: -27px; height: 27px; }
 .m-item { display: block; padding: 12px 14px; border-radius: 12px; color: var(--sc-muted); font-size: 14px; line-height: 1.4; }
 .sc .m-item { text-decoration: none; font-weight: 400; }
 .m-item b { display: block; font: 700 17px/1.25 var(--sc-font-display); letter-spacing: -0.02em; color: var(--sc-ink); margin-bottom: 2px; }
@@ -239,7 +243,7 @@ mark.todo {
 .foot-brand p { margin: 14px 0 0; max-width: 24ch; }
 .site-foot .foot-title { font: 600 12px/1.3 var(--sc-font); letter-spacing: 0.1em; text-transform: uppercase; color: var(--sc-muted); margin: 6px 0 12px; }
 .site-foot ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
-.site-foot li a { color: var(--sc-ink); text-decoration: none; font-weight: 400; }
+.site-foot li a { color: var(--sc-ink); text-decoration: none; font-weight: 400; overflow-wrap: anywhere; hyphens: auto; }
 .site-foot li a:hover { text-decoration: underline; }
 .foot-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--sc-line); font-size: 13px; }
 .foot-base p { margin: 0; }
@@ -342,7 +346,7 @@ mark.todo {
 .venue[data-step="5"] .v-path { stroke: var(--v-ok); stroke-width: 3; }
 /* The places a step is not about step back, so the one it is about stands out. */
 .v-area { transition: opacity 0.5s; }
-.venue[data-step] .v-area { opacity: 0.5; }
+.venue[data-step] .v-area { opacity: 0.55; }
 .venue[data-step="2"] .v-ah { opacity: 0.8; }
 .venue[data-step="1"] .v-a1, .venue[data-step="2"] .v-a2, .venue[data-step="3"] .v-a3, .venue[data-step="4"] .v-a4, .venue[data-step="5"] .v-a5, .venue[data-step="0"] .v-area { opacity: 1; }
 .venue[data-step="2"] .v-ring.v-s2, .venue[data-step="3"] .v-ring.v-s3, .venue[data-step="4"] .v-ring.v-s4, .venue[data-step="5"] .v-ring.v-s5 { opacity: 1; }
@@ -720,7 +724,7 @@ mark.todo {
   .others div { grid-template-columns: minmax(0, 1fr); }
   .cta-row .sc-btn { flex: 1 1 auto; justify-content: center; }
 }
-@media (max-width: 360px) {
+@media (max-width: 480px) {
   .foot-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 24px; }
 }
 .sc .doc h1, .sc .pricing h1 { overflow-wrap: break-word; hyphens: auto; }
@@ -931,3 +935,4 @@ mark.todo {
   /* A wide loop keeps its height and loses its sides, so the text in it stays readable. */
   .loop:not(.tall) video { aspect-ratio: var(--crop, 3 / 2); object-fit: cover; object-position: var(--focus, 50%) 50%; }
 }
+@media (min-width: 721px) { .sc .story h1 { hyphens: manual; } }
