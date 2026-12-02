@@ -21,6 +21,8 @@ Spectacast Translator wird nach Verbrauch berechnet, weil jede Minute an eine KI
 
 **Kann ich den Plan wechseln?** Ja. Upgrades gelten sofort, die Differenz wird anteilig berechnet; weitere Säle können jederzeit hinzugefügt werden.
 
+**Kann ich es vorher testen?** Ja, ab dem Erscheinungstag: 30 Tage kostenlos mit allen Modulen, in begrenztem Umfang. Die Einzelheiten stehen unter [Erste Schritte](/de/hilfe/erste-schritte/).
+
 **Wie funktionieren Erstattungen?** Sie können innerhalb von {{REFUND_DAYS}} Tagen eine vollständige Erstattung beantragen. Siehe die [Erstattungsrichtlinie]({{REFUND_URL}}).
 
 **Wer stellt die Rechnung aus?** Paddle.com, unser Wiederverkäufer und Merchant of Record, zieht die Zahlung ein und sendet die Rechnung mit den für Ihr Land richtigen Steuern.

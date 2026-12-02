@@ -8,11 +8,11 @@
 
 ## In jedem Saal: ein PC
 
-Auf dem Saal-PC läuft OBS Studio und mischt Kameras, Folien und zugeschaltete Vortragende zu dem Bild, das der Saal sieht. Spectacast Meet tritt von diesem PC aus dem Zoom-Meeting des Saals bei und übergibt jede zugeschaltete Person und jeden geteilten Bildschirm mit eigenem Bild und eigenem Ton an OBS. Das Programm des Saals geht zurück ins Meeting, so sehen und hören die Menschen online den Saal.
+Auf dem Saal-PC läuft OBS Studio und mischt Kameras, Folien und zugeschaltete Vortragende zu dem Bild, das der Saal sieht. Spectacast Meet tritt von diesem PC aus dem Zoom-Meeting des Saals bei und übergibt jede zugeschaltete Person und jede Bildschirmfreigabe mit eigenem Bild und eigenem Ton an OBS. Das Programm des Saals geht zurück ins Meeting, so sehen und hören die Zugeschalteten den Saal.
 
 {{story:feeds}}
 
-## In der Regie: jeder Saal auf einem Bildschirm
+## In der Regie: alle Säle auf einem Bildschirm
 
 Spectacast Director läuft auf dem Regie-PC und spricht mit jedem Saal-PC über das eigene Netzwerk der Location. Jeder Saal ist ein Streifen auf dem Dashboard: wer im Meeting ist und wer spricht, der Warteraum, Preview und Program. Die Regie wählt eine Rednerin, bringt sie mit einem Tippen auf Sendung, und der nächste Saal steht gleich daneben.
 
@@ -36,13 +36,13 @@ Mit der kostenlosen App Spectacast Mic spricht eine Rednerin, ein Moderator oder
 
 ## Zwischen den Sprachen: Live-Übersetzung
 
-Spectacast Translator hört einer Rednerin zu und spricht, was sie sagt, in einer anderen Sprache: über die Lautsprecher des Saals, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Die Bedienseite zeigt jeden Satz wie gehört und wie gesagt, so kann jemand, der beide Sprachen beherrscht, mitverfolgen.
+Spectacast Translator hört einer Rednerin zu, und eine KI-Stimme spricht, was sie sagt, in einer anderen Sprache: über die Lautsprecher des Saals, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Die Bedienseite zeigt jeden Satz wie gehört und wie gesagt, so kann jemand, der beide Sprachen beherrscht, mitverfolgen.
 
 {{story:translate}}
 
 ## An den Eingängen: Badges und Anwesenheit
 
-Spectacast Pass läuft im Browser. Jeder Badge trägt einen QR-Code; an jedem Eingang liest ihn ein Telefon, ein Tablet oder ein Scanner und antwortet in Grün, Gelb oder Rot. Danach zeigt Pass, wer in welcher Session war und wie lange, und Teilnehmende laden ihre Teilnahmebescheinigung herunter, sobald sie die von Ihnen festgelegten Anforderungen erfüllen.
+Spectacast Pass läuft im Browser. Jedes Badge trägt einen QR-Code; an jedem Eingang liest ihn ein Telefon, ein Tablet oder ein Scanner und antwortet in Grün, Gelb oder Rot. Danach zeigt Pass, wer in welcher Sitzung war und wie lange, und Teilnehmende laden ihre Teilnahmebescheinigung herunter, sobald sie die von Ihnen festgelegten Anforderungen erfüllen.
 
 {{story:cert}}
 
@@ -59,7 +59,7 @@ Spectacast Pass läuft im Browser. Jeder Badge trägt einen QR-Code; an jedem Ei
 
 1. **Installieren.** Führen Sie Spectacast Setup auf jedem PC aus und wählen Sie Control room (Regie) oder Hall PC (Saal-PC). Es installiert, was dieser PC braucht.
 2. **Verbinden.** Jeder PC zeigt einen Code. Geben Sie ihn in Ihrem Konto ein, um den PC zu aktivieren, öffnen Sie dann das Dashboard und verbinden Sie Ihre Säle, ausgehend von der Beispiel-Show.
-3. **Den Tag fahren.** Verfolgen Sie alle Säle auf einem Bildschirm. Die Regeln lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.
+3. **Die Show fahren.** Verfolgen Sie alle Säle auf einem Bildschirm. Die Regeln lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.
 
 Die vollständige Reihenfolge, PC für PC, steht unter [Erste Schritte](/de/hilfe/erste-schritte/).
 
@@ -69,4 +69,4 @@ Säle und Regie sprechen über das eigene Netzwerk der Location miteinander, des
 
 ## Was Spectacast nicht macht
 
-Spectacast ersetzt Zoom nicht: Die Menschen online treten einem Zoom-Meeting bei, und Meet arbeitet heute mit Zoom. Es ersetzt auch nicht Ihre Kameras, Ihr Mischpult oder OBS Studio; es verbindet sie und steuert sie von einem Platz aus. Ein Meeting, bei dem alle am eigenen Computer sitzen, braucht nichts davon. Installation, Personal vor Ort und Durchführung der Show sind nicht Teil der Pläne; fragen Sie uns nach einem Angebot.
+Spectacast ersetzt Zoom nicht: Die Zugeschalteten treten einem Zoom-Meeting bei, und Meet arbeitet heute mit Zoom. Es ersetzt auch nicht Ihre Kameras, Ihr Mischpult oder OBS Studio; es verbindet sie und steuert sie von einem Platz aus. Ein Meeting, bei dem alle am eigenen Computer sitzen, braucht nichts davon. Installation, Personal vor Ort und Durchführung der Show sind nicht Teil der Pläne; fragen Sie uns nach einem Angebot.

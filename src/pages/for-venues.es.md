@@ -8,19 +8,19 @@
 
 ## Lo híbrido, como un servicio de la casa
 
-Un cliente reserva una sala y trae ponentes que no pueden viajar. Con Spectacast Meet en el PC de sala, cada uno aparece en la pantalla de la sala a través de una reunión de Zoom normal y corriente, y la sala vuelve a ellos. No hay que montar nada de nuevo para cada evento.
+Un cliente reserva una sala y trae ponentes que no pueden viajar. Con Spectacast Meet en el PC de sala, cada uno aparece en la pantalla de la sala a través de una reunión de Zoom normal y corriente, y ellos ven y oyen la sala. No hay que montar nada de nuevo para cada evento.
 
 {{story:feeds}}
 
 ## Una sola sala de control para todas tus salas
 
-Spectacast Director sigue todas las salas desde un solo puesto, por la red del propio recinto. Las reglas admiten a los ponentes, hacen el relevo entre ellos y encaminan el sonido, igual en cada evento.
+Spectacast Director sigue todas las salas desde un solo puesto, por la red del propio recinto. Las reglas admiten a los ponentes, dan paso de uno a otro y encaminan el sonido, igual en cada evento.
 
 {{shot:director-channels|Spectacast Director con cuatro salas una al lado de otra: quién está en cada reunión, la sala de espera, Preview y Program}}
 
 ## Una sala nueva es una copia más
 
-El dashboard se monta con bloques, así que cuando equipas otra sala es una copia más de un panel, no un diseño nuevo. La página de la flota muestra de un vistazo el PC, la reunión y la salida de cada sala.
+El panel se monta con bloques, así que cuando equipas otra sala es una copia más, no un diseño nuevo. La página de la flota muestra de un vistazo el PC, la reunión y la salida de cada sala.
 
 ## Funciona con lo que ya está instalado
 

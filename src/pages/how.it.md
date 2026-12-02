@@ -12,7 +12,7 @@ Sul PC di sala gira OBS Studio, che mixa le telecamere, le slide e i relatori re
 
 {{story:feeds}}
 
-## In regia: tutte le sale su uno schermo
+## In regia: tutte le sale su un solo schermo
 
 Spectacast Director gira sul PC di regia e parla con ogni PC di sala attraverso la rete della sede. Ogni sala è una colonna della dashboard: chi è nella riunione e chi parla, la sala d'attesa, Preview e Program. L'operatore sceglie un relatore e lo manda in onda con un tocco, e la sala successiva è subito accanto.
 
@@ -36,7 +36,7 @@ Con l'app gratuita Spectacast Mic, un relatore, un moderatore o qualcuno del pub
 
 ## Tra le lingue: traduzione simultanea
 
-Spectacast Translator ascolta un relatore e ripete quello che dice in un'altra lingua: sugli altoparlanti della sala, su un canale di interpretariato della riunione o in cuffia. La sua pagina di controllo mostra ogni frase come sentita e come detta, così chi conosce entrambe le lingue può seguire.
+Spectacast Translator ascolta un relatore, e una voce IA ripete quello che dice in un'altra lingua: sugli altoparlanti della sala, su un canale di interpretariato della riunione o in cuffia. La sua pagina di controllo mostra ogni frase come sentita e come detta, così chi conosce entrambe le lingue può seguire.
 
 {{story:translate}}
 
@@ -59,7 +59,7 @@ Spectacast Pass funziona nel browser. Ogni badge ha un codice QR; a ogni ingress
 
 1. **Installa.** Avvia Spectacast Setup su ogni PC e scegli Control room (regia) o Hall PC (PC di sala). Installa quello che serve a quel PC.
 2. **Collega.** Ogni PC mostra un codice. Scrivilo nel tuo account per attivare il PC, poi apri la dashboard e collega le tue sale, partendo dallo show di esempio.
-3. **Gestisci la giornata.** Segui tutte le sale su uno schermo. Le regole ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.
+3. **Gestisci la giornata.** Segui tutte le sale su un solo schermo. Le regole ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.
 
 L'ordine completo, PC per PC, è in [Primi passi](/it/guida/primi-passi/).
 

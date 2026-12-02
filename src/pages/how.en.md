@@ -36,7 +36,7 @@ With the free Spectacast Mic app, a speaker, a moderator or someone in the audie
 
 ## Between languages: live translation
 
-Spectacast Translator listens to a speaker and says it in another language: on the hall's loudspeakers, on an interpretation channel of the meeting, or in headsets. Its control page shows every sentence as heard and as said, so someone who knows both languages can follow along.
+Spectacast Translator listens to a speaker, and an AI voice says it in another language: on the hall's loudspeakers, on an interpretation channel of the meeting, or in headsets. Its control page shows every sentence as heard and as said, so someone who knows both languages can follow along.
 
 {{story:translate}}
 

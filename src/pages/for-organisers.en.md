@@ -41,7 +41,7 @@ Spectacast Director shows every hall side by side, and rules admit the faculty, 
 - One network for all the PCs, and Wi-Fi in the halls for the phones
 - Badges and attendance need none of this: Pass runs in the browser
 
-Installation, on-site crew and show operation are not part of the plans; ask us for a quote.
+Spectacast is run by your AV team or by the venue's technicians. If you have neither, ask us for a quote: installation, on-site crew and show operation are not part of the plans.
 
 ## Which plan
 
@@ -49,6 +49,6 @@ Installation, on-site crew and show operation are not part of the plans; ask us 
 - **Hybrid halls with remote speakers and phone microphones:** Spectacast Show.
 - **All of it, with live translation:** Spectacast Complete.
 
-For a single congress, take the event pass: it covers one event of up to 7 days, per hall.
+For a single congress, take the event pass: it covers one event of up to 7 days, per hall. An example: a three-hall congress with Spectacast Complete costs 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} before VAT.
 
 {{fit:Pass,Show,Complete}}

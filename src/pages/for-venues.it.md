@@ -8,7 +8,7 @@
 
 ## L'ibrido come servizio della casa
 
-Un cliente prenota una sala e porta relatori che non possono spostarsi. Con Spectacast Meet sul PC di sala, ognuno di loro compare sullo schermo della sala attraverso una normale riunione Zoom, e la sala torna a loro. Non c'è niente da rifare a ogni evento.
+Un cliente prenota una sala e porta relatori che non possono spostarsi. Con Spectacast Meet sul PC di sala, ognuno di loro compare sullo schermo della sala attraverso una normale riunione Zoom, e loro vedono e sentono la sala. Non c'è niente da rifare a ogni evento.
 
 {{story:feeds}}
 

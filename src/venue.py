@@ -77,16 +77,16 @@ def face(x, y0, z0, z1, k=1.0, cls='v-face'):
             f'<circle cx="{X:.1f}" cy="{Y - w * 0.86 - r * 0.95:.1f}" r="{r:.1f}"/></g>')
 
 
-def audience(x0, y0, rows, cols, dx=1.15, dy=1.35, skip=(), hot=None):
+def audience(x0, y0, rows, cols, dx=1.15, dy=1.35, skip=(), hot=None, cls0='v-aud'):
     out = []
     for r in range(rows):
         for c in range(cols):
             if (r, c) in skip:
                 continue
-            cls = 'v-aud'
+            cls, k = cls0, 0.74
             if hot and (r, c) == hot[0]:
-                cls += ' ' + hot[1]
-            out.append((x0 + c * dx + y0 + r * dy, pawn(x0 + c * dx, y0 + r * dy, cls, 0.74)))
+                cls, k = cls + ' ' + hot[1], 1.0
+            out.append((x0 + c * dx + y0 + r * dy, pawn(x0 + c * dx, y0 + r * dy, cls, k)))
     return [p for _, p in sorted(out, key=lambda t: t[0])]
 
 
@@ -94,7 +94,7 @@ def waves(x, y, z, cls, n=3, flip=False):
     X, Y = P(x, y, z)
     arcs = []
     for i in range(1, n + 1):
-        r = 5.5 * i + 2
+        r = 8.5 * i + 5
         d = (f'M{X - r * 0.7:.1f} {Y - r * 0.7:.1f} A{r:.1f} {r:.1f} 0 0 1 {X + r * 0.7:.1f} {Y - r * 0.7:.1f}')
         arcs.append(f'<path class="v-wave w{i}" d="{d}"/>')
     return f'<g class="{cls}">{"".join(arcs)}</g>'
@@ -102,9 +102,15 @@ def waves(x, y, z, cls, n=3, flip=False):
 
 def bubble(x, y, z, code, cls):
     X, Y = P(x, y, z)
-    return (f'<g class="v-bubble {cls}"><rect x="{X - 17:.1f}" y="{Y - 24:.1f}" width="34" height="22" rx="7"/>'
-            f'<path d="M{X - 4:.1f} {Y - 3:.1f} l4 6 l4 -6 z"/>'
-            f'<text x="{X:.1f}" y="{Y - 8.5:.1f}" text-anchor="middle">{code}</text></g>')
+    return (f'<g class="v-bubble {cls}"><rect x="{X - 23:.1f}" y="{Y - 33:.1f}" width="46" height="30" rx="9"/>'
+            f'<path d="M{X - 5:.1f} {Y - 4:.1f} l5 7 l5 -7 z"/>'
+            f'<text x="{X:.1f}" y="{Y - 12.5:.1f}" text-anchor="middle">{code}</text></g>')
+
+
+def ring(x, y, cls, r=1.1):
+    """A ring on the floor around where someone stands; it pulses while its step shows."""
+    X, Y = P(x, y)
+    return f'<ellipse class="v-ring {cls}" cx="{X:.1f}" cy="{Y:.1f}" rx="{r * S * 1.414:.1f}" ry="{r * S * 0.707:.1f}"/>'
 
 
 # Where things are (venue units). The islands stand apart so that no wall hides a neighbour's floor.
@@ -143,7 +149,7 @@ def svg(names):
                       '<circle class="v-livedot" cx="6.75" cy="3.4" r="0.16"/>', face(a[0] + 4.6, a[1], 1.35, 3.85)))
     out.append(box(a[0] + 0.9, a[1] + 1.2, a[0] + 1.7, a[1] + 1.9, 1.0, 'v-desk'))
     out.append(pawn(a[0] + 1.3, a[1] + 1.0, 'v-staff'))
-    out += audience(a[0] + 1.6, a[1] + 3.4, 3, 6)
+    out += audience(a[0] + 1.6, a[1] + 3.4, 3, 6, cls0='v-aud v-s1')
 
     # ---- Hall B: a speaker on stage, a question from a phone, translation ----
     out.append(island(*b, WALL, 'v-hall v-s3 v-s4'))
@@ -153,24 +159,27 @@ def svg(names):
               '<rect class="v-bar" x="16.0" y="2.1" width="3.6" height="0.2"/><rect class="v-bar" x="16.0" y="1.65" width="3.9" height="0.2"/>')
     out.append(screen(b[0] + 1.9, b[0] + 7.3, b[1], 1.35, 3.85, 'v-scr-b', slides))
     out.append(box(b[0] + 0.9, b[1] + 1.2, b[0] + 1.7, b[1] + 1.9, 1.0, 'v-desk'))
-    out.append(pawn(b[0] + 1.3, b[1] + 1.0, 'v-speaker v-s4'))
-    out += audience(b[0] + 1.6, b[1] + 3.4, 3, 6, hot=((1, 3), 'v-asker v-s3'))
+    out.append(pawn(b[0] + 1.3, b[1] + 1.0, 'v-speaker v-s4', 1.1))
     ax, ay = b[0] + 1.6 + 3 * 1.15, b[1] + 3.4 + 1.35
-    out.append(waves(ax, ay, 1.55, 'v-waves v-s3'))
-    out.append(bubble(b[0] + 1.3, b[1] + 1.0, 2.25, 'IT', 'v-s4 v-from'))
+    out.append(ring(ax, ay, 'v-s3'))
+    out.append(ring(b[0] + 1.3, b[1] + 1.0, 'v-s4', 0.9))
+    out += audience(b[0] + 1.6, b[1] + 3.4, 3, 6, hot=((1, 3), 'v-asker v-s3'), cls0='v-aud v-in-b')
+    out.append(waves(ax, ay, 1.95, 'v-waves v-s3'))
+    out.append(bubble(b[0] + 1.3, b[1] + 1.0, 2.3, 'IT', 'v-s4 v-from'))
     out.append(bubble(b[0] + 7.9, b[1] + 4.6, 1.5, 'EN', 'v-s4 v-to'))
     X1, Y1 = P(b[0] + 1.3, b[1] + 1.0, 2.25)
     X2, Y2 = P(b[0] + 7.9, b[1] + 4.6, 1.5)
-    out.append(f'<path class="v-arc v-s4" d="M{X1 + 19:.1f} {Y1 - 13:.1f} Q{X2 + 4:.1f} {Y1 - 22:.1f} {X2:.1f} {Y2 - 27:.1f}"/>')
+    out.append(f'<path class="v-arc v-s4" d="M{X1 + 25:.1f} {Y1 - 18:.1f} Q{X2 + 6:.1f} {Y1 - 30:.1f} {X2:.1f} {Y2 - 36:.1f}"/>')
 
     # ---- The doors: a badge is read, green ----
     out.append(island(*d, LOW, 'v-doors v-s5'))
     out.append(floor_name(d[0] + 0.5, d[3] - 0.45, names['doors'], 'v-s5'))
     out.append(box(d[0] + 3.4, d[1] + 1.9, d[0] + 3.8, d[1] + 2.3, 1.25, 'v-stand'))
     sx, sy = P(d[0] + 3.6, d[1] + 2.1, 1.25)
-    out.append(f'<g class="v-scan v-s5"><rect x="{sx - 9:.1f}" y="{sy - 24:.1f}" width="18" height="24" rx="4"/>'
-               f'<path d="M{sx - 4.5:.1f} {sy - 12:.1f} l3.2 3.4 l6 -7"/></g>')
-    out.append(pawn(d[0] + 4.9, d[1] + 2.4, 'v-guest v-s5'))
+    out.append(ring(d[0] + 4.9, d[1] + 2.4, 'v-s5', 0.9))
+    out.append(f'<g class="v-scan v-s5"><rect x="{sx - 14:.1f}" y="{sy - 38:.1f}" width="28" height="38" rx="6"/>'
+               f'<path d="M{sx - 7:.1f} {sy - 19:.1f} l5 5.4 l9.4 -11"/></g>')
+    out.append(pawn(d[0] + 4.9, d[1] + 2.4, 'v-guest v-s5', 1.1))
     out.append(pawn(d[0] + 6.3, d[1] + 2.6, 'v-aud'))
     out.append(pawn(d[0] + 7.4, d[1] + 3.5, 'v-aud'))
 
@@ -180,7 +189,8 @@ def svg(names):
     tiles = ''.join(f'<rect class="v-tile t{i}" x="{c[0] + 1.3 + (i % 2) * 2.3:.2f}" y="{0.75 + (i // 2) * 0.9:.2f}" width="2.1" height="0.74"/>'
                     for i in range(4))
     out.append(f'<g transform="{on_back_wall(c[1])}" class="v-multi v-s2">{tiles}</g>')
-    out.append(pawn(c[0] + 3.0, c[1] + 2.0, 'v-op v-s2'))
+    out.append(ring(c[0] + 3.0, c[1] + 2.0, 'v-s2', 0.9))
+    out.append(pawn(c[0] + 3.0, c[1] + 2.0, 'v-op v-s2', 1.1))
     out.append(box(c[0] + 1.6, c[1] + 2.5, c[0] + 4.6, c[1] + 3.3, 0.85, 'v-desk'))
 
     # ---- Online: the people who are not in the building ----

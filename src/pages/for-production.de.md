@@ -6,7 +6,7 @@
 
 {{shot:director-channels|Spectacast Director mit vier Sälen nebeneinander: wer in jedem Meeting ist, der Warteraum, Preview und Program}}
 
-## Jeder Saal auf einem Bildschirm
+## Alle Säle auf einem Bildschirm
 
 Jeder Saal hat seinen eigenen Streifen: wer im Meeting ist und wer spricht, der Warteraum, Preview und Program, Banner und Stream. Sie wählen eine Rednerin, bringen sie mit einem Tippen auf Sendung, und der nächste Saal steht gleich daneben.
 

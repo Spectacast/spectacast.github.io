@@ -6,15 +6,13 @@
 
 {{venue}}
 
-## Die Menschen online, auf der großen Leinwand
+## Die Zugeschalteten, auf der großen Leinwand
 
 Eine Kollegin an einem anderen Standort, ein Gastdozent, ein Vorstandsmitglied, das nicht anreisen konnte: Alle erscheinen als eigenes Bild auf der Leinwand des Raums, und sie sehen und hören den Raum. Sie treten einem gewöhnlichen Zoom-Meeting bei.
 
-{{story:feeds}}
-
 ## Fragen aus dem Raum, über die Telefone
 
-Niemand muss ein Mikrofon herumreichen. Mit der kostenlosen App Spectacast Mic stellt eine Person im Raum ihre Frage über das eigene Telefon, und der Raum und die Menschen online hören sie.
+Niemand muss ein Mikrofon herumreichen. Mit der kostenlosen App Spectacast Mic stellt eine Person im Raum ihre Frage über das eigene Telefon, und der Raum und die Zugeschalteten hören sie.
 
 {{story:mic}}
 

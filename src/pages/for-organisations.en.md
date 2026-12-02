@@ -10,8 +10,6 @@
 
 A colleague in another office, a guest lecturer, a board member who could not travel: each one appears on the room's screen as a picture of their own, and they see and hear the room. They join an ordinary Zoom meeting.
 
-{{story:feeds}}
-
 ## Questions from the room, through the phones
 
 Nobody has to pass a microphone around. With the free Spectacast Mic app, a person in the room asks through their own phone, and both the room and the people online hear the question.

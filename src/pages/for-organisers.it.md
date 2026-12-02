@@ -41,7 +41,7 @@ Spectacast Director mostra tutte le sale affiancate, e le regole ammettono la fa
 - Una sola rete per tutti i PC, e il Wi-Fi nelle sale per i telefoni
 - A badge e presenze non serve niente di tutto questo: Pass funziona nel browser
 
-Installazione, personale in loco e gestione dello show non fanno parte dei piani; chiedici un preventivo.
+Spectacast viene gestito dal tuo service audio-video o dai tecnici della sede. Se non hai né l'uno né gli altri, chiedici un preventivo: installazione, personale in loco e gestione dello show non fanno parte dei piani.
 
 ## Quale piano
 
@@ -49,6 +49,6 @@ Installazione, personale in loco e gestione dello show non fanno parte dei piani
 - **Sale ibride con relatori remoti e telefoni come microfoni:** Spectacast Show.
 - **Tutto, con la traduzione simultanea:** Spectacast Complete.
 
-Per un singolo congresso scegli il pass evento: copre un evento fino a 7 giorni, per sala.
+Per un singolo congresso scegli il pass evento: copre un evento fino a 7 giorni, per sala. Un esempio: un congresso con tre sale e Spectacast Complete costa 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} IVA esclusa.
 
 {{fit:Pass,Show,Complete}}

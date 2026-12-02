@@ -12,7 +12,7 @@ En el PC de sala funciona OBS Studio, que mezcla las cámaras, las diapositivas 
 
 {{story:feeds}}
 
-## En la sala de control: todas las salas en una pantalla
+## En la sala de control: todas las salas en una sola pantalla
 
 Spectacast Director funciona en el PC de control y habla con cada PC de sala por la red del propio recinto. Cada sala es una franja del panel: quién está en la reunión y quién habla, la sala de espera, Preview y Program. El operador elige a un ponente y lo pone al aire con un toque, y la siguiente sala está justo al lado.
 
@@ -30,13 +30,13 @@ Los ponentes remotos y el público en línea entran en una reunión de Zoom como
 
 ## En la mano: teléfonos como micrófonos
 
-Con la app gratuita Spectacast Mic, un ponente, un moderador o alguien del público habla a su propio teléfono. El PC de sala recibe cada teléfono como un micrófono más, por la wifi del recinto, y Director muestra su nivel y puede silenciarlo desde la sala de control.
+Con la app gratuita Spectacast Mic, un ponente, un moderador o alguien del público habla a su propio teléfono. El PC de sala recibe cada teléfono como un micrófono más, por el wifi del recinto, y Director muestra su nivel y puede silenciarlo desde la sala de control.
 
 {{story:mic}}
 
 ## Entre idiomas: traducción en directo
 
-Spectacast Translator escucha a un ponente y lo dice en otro idioma: en los altavoces de la sala, en un canal de interpretación de la reunión o en auriculares. Su página de control muestra cada frase tal como se oyó y tal como se dijo, así alguien que conozca los dos idiomas puede seguirla.
+Spectacast Translator escucha a un ponente, y una voz de IA lo dice en otro idioma: en los altavoces de la sala, en un canal de interpretación de la reunión o en auriculares. Su página de control muestra cada frase tal como se oyó y tal como se dijo, así alguien que conozca los dos idiomas puede seguirla.
 
 {{story:translate}}
 
@@ -57,9 +57,9 @@ Spectacast Pass funciona en el navegador. Cada acreditación lleva un código QR
 
 ## Configúralo en tres pasos
 
-1. **Instalar.** Ejecuta Spectacast Setup en cada PC y elige Control room (sala de control) o Hall PC (PC de sala). Instala lo que necesita ese PC.
-2. **Conectar.** Cada PC muestra un código. Escríbelo en tu cuenta para activar el PC; luego abre el panel y conecta tus salas, a partir del show de ejemplo.
-3. **Dirige la jornada.** Sigue todas las salas en una pantalla. Las reglas admiten a los ponentes, hacen el relevo entre ellos y encaminan el sonido.
+1. **Instala.** Ejecuta Spectacast Setup en cada PC y elige Control room (sala de control) o Hall PC (PC de sala). Instala lo que necesita ese PC.
+2. **Conecta.** Cada PC muestra un código. Escríbelo en tu cuenta para activar el PC; luego abre el panel y conecta tus salas, a partir del show de ejemplo.
+3. **Dirige la jornada.** Sigue todas las salas en una sola pantalla. Las reglas admiten a los ponentes, hacen el relevo entre ellos y encaminan el sonido.
 
 El orden completo, PC por PC, está en [Primeros pasos](/es/ayuda/primeros-pasos/).
 

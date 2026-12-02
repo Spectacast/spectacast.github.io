@@ -43,9 +43,9 @@ BODY = {
         'it': 'Software per congressi, eventi e riunioni ibridi',
     },
     'Run a hybrid congress from one control room.': {
-        'de': 'Hybride Kongresse aus einer einzigen Regie steuern.',
-        'es': 'Dirige un congreso híbrido desde una sola sala de control.',
-        'it': "Gestisci un congresso ibrido da un'unica regia.",
+        'de': 'Ihr hybrider Kongress, aus einer einzigen Regie gesteuert.',
+        'es': 'Dirige tu congreso híbrido desde una sola sala de control.',
+        'it': "Dirigi il tuo congresso ibrido da un'unica regia.",
     },
     "Spectacast is software for events that happen in a venue and online at the same time. It brings remote speakers from Zoom onto each hall's screen, turns phones into microphones, translates speakers live and checks badges at the doors.": {
         'de': 'Spectacast ist Software für Veranstaltungen, die gleichzeitig vor Ort und online stattfinden. Sie bringt zugeschaltete Vortragende aus Zoom auf die Leinwand jedes Saals, macht Telefone zu Mikrofonen, übersetzt Vorträge live und prüft Badges an den Eingängen.',
@@ -59,8 +59,8 @@ BODY = {
     },
     'What you get': {
         'de': 'Was Sie bekommen',
-        'es': 'Qué obtienes',
-        'it': 'Cosa ottieni',
+        'es': 'Qué incluye',
+        'it': 'Cosa ti dà',
     },
     'Five things a hybrid event needs. One system.': {
         'de': 'Fünf Dinge, die ein hybrides Event braucht. Ein System.',
@@ -74,8 +74,8 @@ BODY = {
     },
     'Every hall on one screen': {
         'de': 'Alle Säle auf einem Bildschirm',
-        'es': 'Todas las salas en una pantalla',
-        'it': 'Tutte le sale su uno schermo',
+        'es': 'Todas las salas en una sola pantalla',
+        'it': 'Tutte le sale su un solo schermo',
     },
     'Phones as microphones': {
         'de': 'Telefone als Mikrofone',
@@ -98,14 +98,14 @@ BODY = {
         'it': 'I relatori remoti sullo schermo della sala, come una telecamera in più.',
     },
     "Meet joins the Zoom meeting from the hall's PC and gives every remote speaker, and every shared screen, a picture and sound of their own. The hall mixes them like cameras, and sends itself back to the meeting.": {
-        'de': 'Meet tritt dem Zoom-Meeting vom Saal-PC aus bei und gibt jeder zugeschalteten Person und jedem geteilten Bildschirm ein eigenes Bild und einen eigenen Ton. Der Saal mischt sie wie Kameras und schickt sein eigenes Bild zurück ins Meeting.',
-        'es': 'Meet entra en la reunión de Zoom desde el PC de sala y da a cada ponente remoto, y a cada pantalla compartida, su propia imagen y su propio sonido. La sala los mezcla como si fueran cámaras y se envía de vuelta a la reunión.',
-        'it': "Meet entra nella riunione Zoom dal PC di sala e dà a ogni relatore remoto, e a ogni schermo condiviso, un'immagine e un audio propri. La sala li mixa come telecamere e rimanda sé stessa alla riunione.",
+        'de': 'Meet tritt dem Zoom-Meeting vom Saal-PC aus bei und gibt jeder zugeschalteten Person und jeder Bildschirmfreigabe ein eigenes Bild und einen eigenen Ton. Der Saal mischt sie wie Kameras und schickt sein eigenes Bild zurück ins Meeting.',
+        'es': 'Meet entra en la reunión de Zoom desde el PC de sala y da a cada ponente remoto, y a cada pantalla compartida, su propia imagen y su propio sonido. La sala los mezcla como si fueran cámaras y devuelve su programa a la reunión.',
+        'it': "Meet entra nella riunione Zoom dal PC di sala e dà a ogni relatore remoto, e a ogni schermo condiviso, un'immagine e un audio propri. La sala li mixa come telecamere e rimanda il proprio programma alla riunione.",
     },
     'Every hall on one screen, and one person to run them.': {
         'de': 'Alle Säle auf einem Bildschirm, und eine Person, die sie steuert.',
-        'es': 'Todas las salas en una pantalla, y una sola persona para dirigirlas.',
-        'it': 'Tutte le sale su uno schermo, e una sola persona a gestirle.',
+        'es': 'Todas las salas en una sola pantalla, y una sola persona para dirigirlas.',
+        'it': 'Tutte le sale su un solo schermo, e una sola persona a gestirle.',
     },
     'Director shows the halls side by side: who is speaking, who is waiting, what the audience sees. One touch puts a speaker on air, and automatic steps do what an operator would otherwise do by hand, many times a day.': {
         'de': 'Director zeigt die Säle nebeneinander: wer spricht, wer wartet, was das Publikum sieht. Ein Fingertipp bringt eine Person auf Sendung, und automatische Schritte erledigen, was sonst jemand von Hand tun müsste, viele Male am Tag.',
@@ -119,7 +119,7 @@ BODY = {
     },
     "Speakers, moderators and people in the audience talk into the phone they already have. The hall's PC receives each phone as one more microphone, over the venue's Wi-Fi, next to the hall's own.": {
         'de': 'Vortragende, Moderation und Publikum sprechen in das Telefon, das sie schon haben. Der Saal-PC empfängt jedes Telefon als ein weiteres Mikrofon, über das WLAN der Location, neben den Mikrofonen des Saals.',
-        'es': 'Ponentes, moderadores y público hablan por el teléfono que ya tienen. El PC de sala recibe cada teléfono como un micrófono más, por la wifi del recinto, junto a los de la sala.',
+        'es': 'Ponentes, moderadores y público hablan por el teléfono que ya tienen. El PC de sala recibe cada teléfono como un micrófono más, por el wifi del recinto, junto a los de la sala.',
         'it': 'Relatori, moderatori e pubblico parlano nel telefono che hanno già. Il PC di sala riceve ogni telefono come un microfono in più, sul Wi-Fi della sede, accanto a quelli della sala.',
     },
     'The speaker talks in one language. The room hears another.': {
@@ -127,15 +127,15 @@ BODY = {
         'es': 'El ponente habla en un idioma. La sala lo oye en otro.',
         'it': "Il relatore parla in una lingua. La sala ne sente un'altra.",
     },
-    'Translator listens to a speaker and says it in another language, in the hall, on an interpretation channel of the meeting or in headsets. Every sentence is shown as heard and as said, so you can check it.': {
-        'de': 'Translator hört einer sprechenden Person zu und gibt das Gesagte in einer anderen Sprache wieder: im Saal, auf einem Dolmetschkanal des Meetings oder im Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, damit Sie ihn prüfen können.',
-        'es': 'Translator escucha a quien habla y lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que puedas comprobarla.',
-        'it': "Translator ascolta chi parla e lo dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così puoi controllarla.",
+    'Translator listens to a speaker, and an AI voice says it in another language: in the hall, on an interpretation channel of the meeting or in headsets. Every sentence is shown as heard and as said, so you can check it.': {
+        'de': 'Translator hört einer sprechenden Person zu, und eine KI-Stimme gibt das Gesagte in einer anderen Sprache wieder: im Saal, auf einem Dolmetschkanal des Meetings oder im Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, damit Sie ihn prüfen können.',
+        'es': 'Translator escucha a quien habla, y una voz de IA lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que puedas comprobarla.',
+        'it': "Translator ascolta chi parla, e una voce IA lo dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così puoi controllarla.",
     },
     'Know who attended what, and hand out the certificates.': {
         'de': 'Wissen, wer woran teilgenommen hat, und die Bescheinigungen ausstellen.',
         'es': 'Saber quién asistió a qué, y entregar los certificados.',
-        'it': 'Sapere chi ha seguito cosa, e consegnare gli attestati.',
+        'it': 'Sapere chi ha seguito cosa, e rilasciare gli attestati.',
     },
     'Every badge carries a QR code. A phone at each door answers in green, amber or red, even when the network is down. Pass counts the minutes in each session and prepares attendance reports and certificates.': {
         'de': 'Jedes Badge trägt einen QR-Code. Ein Telefon an jedem Eingang antwortet in Grün, Gelb oder Rot, auch wenn das Netzwerk ausfällt. Pass zählt die Minuten in jeder Sitzung und bereitet Anwesenheitsberichte und Bescheinigungen vor.',
@@ -158,7 +158,7 @@ BODY = {
         'it': 'Organizzatori di congressi',
     },
     'Remote faculty on screen, live translation, attendance and certificates, without a large crew.': {
-        'de': 'Zugeschaltete Referenten auf der Leinwand, Live-Übersetzung, Anwesenheit und Bescheinigungen, ohne große Crew.',
+        'de': 'Zugeschaltete Vortragende auf der Leinwand, Live-Übersetzung, Anwesenheit und Bescheinigungen, ohne große Crew.',
         'es': 'Ponentes remotos en pantalla, traducción en directo, asistencia y certificados, sin un gran equipo técnico.',
         'it': 'Relatori remoti sullo schermo, traduzione simultanea, presenze e attestati, senza una grande squadra tecnica.',
     },
@@ -169,21 +169,21 @@ BODY = {
     },
     'AV and production teams': {
         'de': 'AV- und Produktionsteams',
-        'es': 'Equipos audiovisuales y de producción',
-        'it': 'Service audio-video e regie',
+        'es': 'Audiovisuales y producción',
+        'it': 'Service audio-video e produzione',
     },
     'Follow every hall from one desk, with the OBS, NDI and audio equipment you already use.': {
         'de': 'Alle Säle von einem Platz aus verfolgen, mit OBS, NDI und der Audiotechnik, die Sie schon nutzen.',
         'es': 'Sigue todas las salas desde un solo puesto, con OBS, NDI y el equipo de audio que ya usas.',
-        'it': "Segui tutte le sale da una sola postazione, con OBS, NDI e l'audio che usi già.",
+        'it': "Segui tutte le sale da una sola postazione, con OBS, NDI e l'impianto audio che usi già.",
     },
     'For AV and production teams →': {
         'de': 'Für AV- und Produktionsteams →',
-        'es': 'Para equipos audiovisuales y de producción →',
-        'it': 'Per service audio-video e regie →',
+        'es': 'Para audiovisuales y producción →',
+        'it': 'Per service audio-video e produzione →',
     },
     'Venues': {
-        'de': 'Veranstaltungsorte',
+        'de': 'Locations',
         'es': 'Sedes y recintos',
         'it': 'Sedi congressuali',
     },
@@ -193,7 +193,7 @@ BODY = {
         'it': "Sale pronte tutto l'anno per eventi ibridi, per ogni cliente che le prenota.",
     },
     'For venues →': {
-        'de': 'Für Veranstaltungsorte →',
+        'de': 'Für Locations →',
         'es': 'Para sedes y recintos →',
         'it': 'Per sedi congressuali →',
     },
@@ -204,7 +204,7 @@ BODY = {
     },
     'Town halls, lectures, assemblies and trainings with people in the room and online.': {
         'de': 'Town Halls, Vorlesungen, Versammlungen und Schulungen mit Menschen im Raum und online.',
-        'es': 'Reuniones generales, clases, asambleas y formaciones con personas en la sala y en línea.',
+        'es': 'Reuniones de empresa, clases, asambleas y formaciones con personas en la sala y en línea.',
         'it': 'Convention aziendali, lezioni, assemblee e corsi con persone in sala e online.',
     },
     'For companies and institutions →': {
@@ -223,13 +223,13 @@ BODY = {
         'it': 'Come funziona',
     },
     'From install to on air in three steps.': {
-        'de': 'Von der Installation bis auf Sendung in drei Schritten.',
-        'es': 'De la instalación al aire en tres pasos.',
+        'de': 'In drei Schritten von der Installation auf Sendung.',
+        'es': 'De la instalación al directo en tres pasos.',
         'it': "Dall'installazione alla messa in onda in tre passi.",
     },
     'Install': {
         'de': 'Installieren',
-        'es': 'Instalar',
+        'es': 'Instala',
         'it': 'Installa',
     },
     'Run Spectacast Setup on a Windows PC in each hall and on one in the control room. It installs what each PC needs.': {
@@ -239,7 +239,7 @@ BODY = {
     },
     'Connect': {
         'de': 'Verbinden',
-        'es': 'Conectar',
+        'es': 'Conecta',
         'it': 'Collega',
     },
     'Each PC shows a code. Type it into your account to activate the PC, then connect your halls in Director, starting from the example show.': {
@@ -248,14 +248,14 @@ BODY = {
         'it': 'Ogni PC mostra un codice. Scrivilo nel tuo account per attivare il PC, poi collega le tue sale in Director, partendo dallo show di esempio.',
     },
     'Run the day': {
-        'de': 'Den Tag fahren',
+        'de': 'Die Show fahren',
         'es': 'Dirige la jornada',
         'it': 'Gestisci la giornata',
     },
     'Follow every hall on one screen. Automatic steps admit speakers, hand over between them and route the sound.': {
         'de': 'Verfolgen Sie alle Säle auf einem Bildschirm. Automatische Schritte lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.',
-        'es': 'Sigue todas las salas en una pantalla. Los pasos automáticos admiten a los ponentes, hacen el relevo entre ellos y encaminan el sonido.',
-        'it': "Segui tutte le sale su uno schermo. I passaggi automatici ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.",
+        'es': 'Sigue todas las salas en una sola pantalla. Los pasos automáticos admiten a los ponentes, dan paso de un ponente a otro y encaminan el sonido.',
+        'it': "Segui tutte le sale su un solo schermo. I passaggi automatici ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.",
     },
     'What you need': {
         'de': 'Was Sie brauchen',
@@ -298,9 +298,9 @@ BODY = {
         'it': "Un congresso medico, diciotto sale, un'unica regia.",
     },
     "Each hall has a PC with OBS and a camera, and its own meeting that connects the auditorium with the operating room, the faculty's hospitals and the remote speakers. Everyone in the meeting appears in the hall as a separate picture, and the hall's program goes back to them. One operator watches all eighteen, and automatic steps handle admitting people, hand-overs between speakers and the audio routing that would otherwise be done by hand, many times a day.": {
-        'de': 'Jeder Saal hat einen PC mit OBS und einer Kamera und ein eigenes Meeting, das das Auditorium mit dem Operationssaal, den Kliniken der Referenten und den zugeschalteten Vortragenden verbindet. Jede Person im Meeting erscheint im Saal als eigenes Bild, und das Programm des Saals geht zu ihnen zurück. Eine Person überblickt alle achtzehn, und automatische Schritte übernehmen das Einlassen ins Meeting, die Übergaben zwischen Vortragenden und das Audio-Routing, das sonst viele Male am Tag von Hand erledigt würde.',
-        'es': 'Cada sala tiene un PC con OBS y una cámara, y su propia reunión que conecta el auditorio con el quirófano, los hospitales de los ponentes y los ponentes remotos. Cada persona de la reunión aparece en la sala como una imagen separada, y el programa de la sala vuelve a ellas. Un solo operador vigila las dieciocho, y los pasos automáticos se encargan de admitir a las personas, de los relevos entre ponentes y del encaminamiento de audio que de otro modo se haría a mano muchas veces al día.',
-        'it': "Ogni sala ha un PC con OBS e una telecamera, e una propria riunione che collega l'auditorium con la sala operatoria, gli ospedali della faculty e i relatori remoti. Chiunque sia nella riunione compare in sala come immagine separata, e il programma della sala torna a loro. Un solo operatore le segue tutte e diciotto, e i passaggi automatici gestiscono le ammissioni, i passaggi tra relatori e l'instradamento audio che altrimenti si farebbe a mano, molte volte al giorno.",
+        'de': 'Jeder Saal hat einen PC mit OBS und einer Kamera und ein eigenes Meeting, das das Auditorium mit dem Operationssaal, den Kliniken der Faculty und den zugeschalteten Vortragenden verbindet. Jede Person im Meeting erscheint im Saal als eigenes Bild, und das Programm des Saals geht zu ihnen zurück. Eine Person überblickt alle achtzehn, und automatische Schritte übernehmen das Einlassen ins Meeting, die Übergaben zwischen Vortragenden und das Audio-Routing, das sonst viele Male am Tag von Hand erledigt würde.',
+        'es': 'Cada sala tiene un PC con OBS y una cámara, y su propia reunión que conecta el auditorio con el quirófano, los hospitales del profesorado y los ponentes remotos. Cada persona de la reunión aparece en la sala como una imagen separada, y el programa de la sala vuelve a ellas. Un solo operador vigila las dieciocho, y los pasos automáticos se encargan de admitir a las personas, de los relevos entre ponentes y del encaminamiento de audio que de otro modo se haría a mano muchas veces al día.',
+        'it': "Ogni sala ha un PC con OBS e una telecamera, e una propria riunione che collega l'auditorium con la sala operatoria, gli ospedali della faculty e i relatori remoti. Tutti i presenti nella riunione compaiono in sala come immagini separate, e il programma della sala torna a loro. Un solo operatore le segue tutte e diciotto, e i passaggi automatici gestiscono le ammissioni, i passaggi tra relatori e l'instradamento audio che altrimenti si farebbe a mano, molte volte al giorno.",
     },
     'Plans': {
         'de': 'Pläne',
@@ -313,7 +313,7 @@ BODY = {
         'it': 'Paghi per sala, per i moduli che ti servono.',
     },
     'A yearly subscription if you run events all year, or an event pass for a single congress. Businesses and private persons buy the same plans.': {
-        'de': 'Ein Jahresabo, wenn Sie das ganze Jahr Veranstaltungen haben, oder ein Event-Pass für einen einzelnen Kongress. Unternehmen und Privatpersonen kaufen dieselben Pläne.',
+        'de': 'Ein Jahresabonnement, wenn Sie das ganze Jahr Veranstaltungen haben, oder ein Event-Pass für einen einzelnen Kongress. Unternehmen und Privatpersonen kaufen dieselben Pläne.',
         'es': 'Una suscripción anual si haces eventos todo el año, o un pase de evento para un solo congreso. Empresas y particulares compran los mismos planes.',
         'it': "Un abbonamento annuale se fai eventi tutto l'anno, o un pass evento per un solo congresso. Aziende e privati comprano gli stessi piani.",
     },
@@ -335,17 +335,17 @@ BODY = {
     'Director coordinates, and connectors do the talking. A device of your own is described without code, over HTTP, OSC or raw sockets.': {
         'de': 'Director koordiniert, und die Konnektoren sprechen mit den Geräten. Ein eigenes Gerät beschreiben Sie ohne Code, über HTTP, OSC oder direkte Sockets.',
         'es': 'Director coordina, y los conectores hablan con los equipos. Un equipo tuyo se describe sin código, por HTTP, OSC o sockets directos.',
-        'it': 'Director coordina, e i connettori parlano con gli apparati. Un tuo apparecchio si descrive senza codice, via HTTP, OSC o socket diretti.',
+        'it': 'Director coordina, e i connettori parlano con gli apparecchi. Un tuo apparecchio si descrive senza codice, via HTTP, OSC o socket diretti.',
     },
-    'Keeps running when the internet drops': {
-        'de': 'Läuft weiter, wenn das Internet ausfällt',
-        'es': 'Sigue funcionando si se cae internet',
-        'it': 'Continua a funzionare se cade internet',
+    'The show in the room keeps running if the internet drops': {
+        'de': 'Die Show im Saal läuft weiter, wenn das Internet ausfällt',
+        'es': 'El evento en la sala sigue si se cae internet',
+        'it': "L'evento in sala continua se cade internet",
     },
-    'In English, German, Spanish and Italian': {
-        'de': 'Auf Deutsch, Englisch, Spanisch und Italienisch',
-        'es': 'En español, inglés, alemán e italiano',
-        'it': 'In italiano, inglese, tedesco e spagnolo',
+    'Software in English, German, Spanish and Italian': {
+        'de': 'Software auf Deutsch, Englisch, Spanisch und Italienisch',
+        'es': 'Software en español, inglés, alemán e italiano',
+        'it': 'Software in italiano, inglese, tedesco e spagnolo',
     },
     'More about Director →': {
         'de': 'Mehr über Director →',
@@ -384,8 +384,8 @@ BODY = {
     },
     'In production': {
         'de': 'Im Einsatz',
-        'es': 'En producción',
-        'it': 'In produzione',
+        'es': 'Caso real',
+        'it': 'Sul campo',
     },
     'Pricing': {
         'de': 'Preise',

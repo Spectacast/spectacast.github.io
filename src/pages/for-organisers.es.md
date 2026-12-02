@@ -30,7 +30,7 @@ Alguien del público abre la app gratuita Spectacast Mic y pregunta por su propi
 
 ## Un solo operador, no uno por sala
 
-Spectacast Director muestra todas las salas una al lado de otra, y las reglas admiten al profesorado, hacen el relevo entre ponentes y encaminan el sonido. En el congreso médico de 18 salas para el que se creó Director, un solo operador siguió todas las salas.
+Spectacast Director muestra todas las salas una al lado de otra, y las reglas admiten al profesorado, dan paso de un ponente a otro y encaminan el sonido. En el congreso médico de 18 salas para el que se creó Director, un solo operador siguió todas las salas.
 
 {{shot:director-channels|Spectacast Director con cuatro salas una al lado de otra: quién está en cada reunión, la sala de espera, Preview y Program}}
 
@@ -41,7 +41,7 @@ Spectacast Director muestra todas las salas una al lado de otra, y las reglas ad
 - Una sola red para todos los PC, y wifi en las salas para los teléfonos
 - Las acreditaciones y la asistencia no necesitan nada de esto: Pass funciona en el navegador
 
-La instalación, el personal in situ y la operación del show no forman parte de los planes; pídenos un presupuesto.
+Spectacast lo maneja tu equipo audiovisual o los técnicos del recinto. Si no tienes ninguno de los dos, pídenos un presupuesto: la instalación, el personal in situ y la operación del show no forman parte de los planes.
 
 ## Qué plan elegir
 
@@ -49,6 +49,6 @@ La instalación, el personal in situ y la operación del show no forman parte de
 - **Salas híbridas con ponentes remotos y teléfonos como micrófonos:** Spectacast Show.
 - **Todo, con traducción en directo:** Spectacast Complete.
 
-Para un solo congreso, elige el pase de evento: cubre un evento de hasta 7 días, por sala.
+Para un solo congreso, elige el pase de evento: cubre un evento de hasta 7 días, por sala. Un ejemplo: un congreso de tres salas con Spectacast Complete cuesta 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} sin IVA.
 
 {{fit:Pass,Show,Complete}}

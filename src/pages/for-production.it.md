@@ -6,7 +6,7 @@
 
 {{shot:director-channels|Spectacast Director con quattro sale affiancate: chi è in ogni riunione, la sala d'attesa, Preview e Program}}
 
-## Tutte le sale su uno schermo
+## Tutte le sale su un solo schermo
 
 Ogni sala ha la sua colonna: chi è nella riunione e chi parla, la sala d'attesa, Preview e Program, il banner e lo streaming. Scegli un relatore, lo mandi in onda con un tocco, e la sala successiva è subito accanto.
 

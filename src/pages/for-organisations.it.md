@@ -10,8 +10,6 @@
 
 Un collega in un altro ufficio, un docente ospite, un membro del consiglio che non ha potuto spostarsi: ognuno compare sullo schermo della sala con un'immagine propria, e vede e sente la sala. Entrano in una normale riunione Zoom.
 
-{{story:feeds}}
-
 ## Domande dalla sala, con i telefoni
 
 Nessuno deve far girare un microfono. Con l'app gratuita Spectacast Mic, chi è in sala fa la sua domanda dal proprio telefono, e la sentono sia la sala sia chi è online.

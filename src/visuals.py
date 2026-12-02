@@ -302,7 +302,7 @@ VENUE_STEPS = (
       'de': 'Eine Person in der Regie behält alle Säle im Blick und greift ein, wo es nötig ist.',
       'es': 'Una sola persona sigue todas las salas desde la sala de control e interviene donde hace falta.',
       'it': 'Una sola persona segue tutte le sale dalla regia e interviene dove serve.'}),
-    ('Mic', {'en': 'Phone mics', 'de': 'Telefon als Mikro', 'es': 'Móvil como micro', 'it': 'Telefono microfono'},
+    ('Mic', {'en': 'Phone mics', 'de': 'Telefon-Mikros', 'es': 'Micrófonos', 'it': 'Microfoni'},
      {'en': 'A question from the floor goes through the phone that person already has in their hand.',
       'de': 'Eine Frage aus dem Publikum kommt über das Telefon, das die Person ohnehin in der Hand hat.',
       'es': 'Una pregunta del público llega a través del teléfono que esa persona ya tiene en la mano.',
@@ -314,13 +314,13 @@ VENUE_STEPS = (
       'it': 'La relatrice parla in italiano. La sala, o chi è online, la sente in inglese.'}),
     ('Pass', {'en': 'Badges', 'de': 'Badges', 'es': 'Acreditaciones', 'it': 'Badge'},
      {'en': 'A scan at the door answers in green and counts who attended which session, and for how long.',
-      'de': 'Ein Scan am Eingang antwortet in Grün und zählt, wer welche Session besucht hat und wie lange.',
+      'de': 'Ein Scan am Eingang antwortet in Grün und zählt, wer welche Sitzung besucht hat und wie lange.',
       'es': 'Una lectura en la puerta responde en verde y cuenta quién asistió a qué sesión y durante cuánto tiempo.',
       'it': "Una lettura all'ingresso risponde in verde e conta chi ha seguito quale sessione, e per quanto tempo."}),
 )
 VENUE_ALT = {
     'en': 'Animation: a congress venue seen from above, with two halls, a control room, the doors and the people online. In turn: a remote speaker from the Zoom meeting appears on the screen of Hall A; the control room follows both halls; someone in the audience of Hall B asks a question through a phone; the speaker in Hall B is translated from Italian into English; a badge is read at the doors and the answer is green.',
-    'de': 'Animation: ein Kongressort von oben, mit zwei Sälen, der Regie, dem Einlass und den Zugeschalteten. Nacheinander: Eine zugeschaltete Rednerin aus dem Zoom-Meeting erscheint auf der Leinwand von Saal A; die Regie behält beide Säle im Blick; jemand im Publikum von Saal B stellt über ein Telefon eine Frage; die Rednerin in Saal B wird vom Italienischen ins Englische übersetzt; am Einlass wird ein Badge gescannt, und die Antwort ist grün.',
+    'de': 'Animation: eine Kongress-Location von oben, mit zwei Sälen, der Regie, dem Einlass und den Zugeschalteten. Nacheinander: Eine zugeschaltete Rednerin aus dem Zoom-Meeting erscheint auf der Leinwand von Saal A; die Regie behält beide Säle im Blick; jemand im Publikum von Saal B stellt über ein Telefon eine Frage; die Rednerin in Saal B wird vom Italienischen ins Englische übersetzt; am Einlass wird ein Badge gescannt, und die Antwort ist grün.',
     'es': 'Animación: la sede de un congreso vista desde arriba, con dos salas, la sala de control, los accesos y las personas en línea. Por turnos: una ponente remota de la reunión de Zoom aparece en la pantalla de la Sala A; la sala de control sigue las dos salas; alguien del público de la Sala B hace una pregunta con un teléfono; a la ponente de la Sala B se la traduce del italiano al inglés; en los accesos se lee una acreditación y la respuesta es verde.',
     'it': "Animazione: la sede di un congresso vista dall'alto, con due sale, la regia, gli ingressi e le persone online. A turno: una relatrice remota dalla riunione Zoom compare sullo schermo della Sala A; la regia segue entrambe le sale; qualcuno in platea nella Sala B fa una domanda con il telefono; la relatrice della Sala B viene tradotta dall'italiano all'inglese; agli ingressi viene letto un badge e la risposta è verde.",
 }

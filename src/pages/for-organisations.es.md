@@ -1,4 +1,4 @@
-# Reuniones generales, clases y asambleas, en la sala y en línea.
+# Reuniones de empresa, clases y asambleas, en la sala y en línea.
 
 <p class="lede">Cuando unos están en la sala y otros se conectan por Zoom, Spectacast pone a quienes están a distancia en la pantalla grande, convierte los teléfonos en micrófonos para la sala y traduce de un idioma a otro.</p>
 
@@ -9,8 +9,6 @@
 ## Quienes están en línea, en la pantalla grande
 
 Un compañero en otra oficina, una profesora invitada, un consejero que no pudo viajar: cada uno aparece en la pantalla de la sala con su propia imagen, y ven y oyen la sala. Entran en una reunión de Zoom normal y corriente.
-
-{{story:feeds}}
 
 ## Preguntas desde la sala, por el teléfono
 

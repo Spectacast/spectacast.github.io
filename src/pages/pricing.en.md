@@ -21,6 +21,8 @@ Spectacast Translator is charged by use, because every minute is sent to an AI e
 
 **Can I change plan?** Yes. Upgrades apply at once with the difference charged pro rata; more halls can be added at any time.
 
+**Can I try it first?** Yes, from launch day: a free trial of 30 days with every module, within limits. The details are in [Getting started](/docs/getting-started/).
+
 **How do refunds work?** You can ask for a full refund within {{REFUND_DAYS}} days. See the [Refund Policy]({{REFUND_URL}}).
 
 **Who sends the invoice?** Paddle.com, our reseller and Merchant of Record, charges the payment and sends the invoice with the right taxes for your country.

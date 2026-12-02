@@ -6,7 +6,7 @@
 
 {{shot:director-channels|Spectacast Director con cuatro salas una al lado de otra: quién está en cada reunión, la sala de espera, Preview y Program}}
 
-## Todas las salas en una pantalla
+## Todas las salas en una sola pantalla
 
 Cada sala tiene su propia franja: quién está en la reunión y quién habla, la sala de espera, Preview y Program, el rótulo y el streaming. Eliges a un ponente, lo pones al aire con un toque, y la siguiente sala está justo al lado.
 

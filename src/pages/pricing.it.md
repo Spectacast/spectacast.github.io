@@ -21,6 +21,8 @@ Spectacast Translator si paga a consumo, perché ogni minuto è inviato a un mot
 
 **Posso cambiare piano?** Sì. I passaggi a un piano superiore valgono subito con la differenza addebitata in proporzione; puoi aggiungere sale in qualsiasi momento.
 
+**Posso provarlo prima?** Sì, dal giorno del lancio: una prova gratuita di 30 giorni con tutti i moduli, entro certi limiti. I dettagli sono in [Primi passi](/it/guida/primi-passi/).
+
 **Come funzionano i rimborsi?** Puoi chiedere il rimborso completo entro {{REFUND_DAYS}} giorni. Vedi la [Politica di rimborso]({{REFUND_URL}}).
 
 **Chi emette la fattura?** Paddle.com, nostro rivenditore e Merchant of Record, incassa il pagamento ed emette la fattura con le imposte corrette per il tuo paese.
