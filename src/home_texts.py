@@ -43,7 +43,7 @@ BODY = {
         'it': 'Software per congressi, eventi e riunioni ibridi',
     },
     'Run a hybrid congress from one control room.': {
-        'de': 'Ihr hybrider Kongress, aus einer einzigen Regie gesteuert.',
+        'de': 'Hybride Kongresse aus einer Regie steuern.',
         'es': 'Dirige tu congreso híbrido desde una sola sala de control.',
         'it': "Dirigi il tuo congresso ibrido da un'unica regia.",
     },
@@ -427,20 +427,45 @@ BODY = {
         'es': 'Acreditaciones, accesos y asistencia.',
         'it': 'Badge, ingressi e presenze.',
     },
-    'halls, each a station': {
-        'de': 'Säle, jeder eine Station',
-        'es': 'salas, cada una un puesto',
-        'it': 'sale, ognuna una postazione',
+    'halls at the same time': {
+        'de': 'Säle gleichzeitig',
+        'es': 'salas a la vez',
+        'it': 'sale in contemporanea',
     },
-    'meetings, one per hall': {
-        'de': 'Meetings, eines pro Saal',
-        'es': 'reuniones, una por sala',
-        'it': 'riunioni, una per sala',
+    'Zoom meetings, one per hall': {
+        'de': 'Zoom-Meetings, eines pro Saal',
+        'es': 'reuniones de Zoom, una por sala',
+        'it': 'riunioni Zoom, una per sala',
     },
-    'connectors in use': {
-        'de': 'Konnektoren im Einsatz',
-        'es': 'conectores en uso',
-        'it': 'connettori in uso',
+    'systems connected': {
+        'de': 'angebundene Systeme',
+        'es': 'sistemas conectados',
+        'it': 'sistemi collegati',
+    },
+    'Speakers': {
+        'de': 'Zugeschaltete',
+        'es': 'Ponentes',
+        'it': 'Relatori',
+    },
+    'Halls': {
+        'de': 'Säle',
+        'es': 'Salas',
+        'it': 'Sale',
+    },
+    'Mics': {
+        'de': 'Mikros',
+        'es': 'Micrófonos',
+        'it': 'Microfoni',
+    },
+    'Translation': {
+        'de': 'Übersetzung',
+        'es': 'Traducción',
+        'it': 'Traduzione',
+    },
+    'Badges': {
+        'de': 'Badges',
+        'es': 'Acreditaciones',
+        'it': 'Badge',
     },
     'operator': {
         'de': 'Operator',

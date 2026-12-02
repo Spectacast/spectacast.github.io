@@ -117,7 +117,7 @@ def ring(x, y, cls, r=1.1):
 HALL_A = (0.0, 0.0, 9.0, 8.0)
 HALL_B = (13.6, 0.0, 22.6, 8.0)
 DOORS = (1.6, 11.6, 9.6, 16.0)
-CONTROL = (13.6, 11.6, 20.6, 16.0)
+CONTROL = (13.6, 11.6, 22.2, 16.0)
 WALL, LOW = 4.3, 2.7
 
 
@@ -127,6 +127,11 @@ def floor_name(x, y, text, cls):
     return f'<text class="v-name {cls}" transform="matrix(1 0.5 -1 0.5 {X:.1f} {Y:.1f})">{text}</text>'
 
 
+def area(cls, parts):
+    """Everything of one place in one group, so that site.css can dim the places a step is not about."""
+    return f'<g class="v-area {cls}">{"".join(parts)}</g>'
+
+
 def svg(names):
     """names: what to paint on the floors and over the online card, already escaped:
     hall_a, hall_b, doors, control, online."""
@@ -134,76 +139,69 @@ def svg(names):
     out = [f'<svg class="venue-svg" viewBox="0 0 {W} {H}" aria-hidden="true" focusable="false">']
 
     # Cables on the ground between the control room and the halls (drawn first: everything stands on them).
-    cable_b = [P(17.6, 11.6), P(17.6, 8.0)]
+    # The one to Hall B leaves by the open side of the control room, so that no wall hides it.
+    cable_b = [P(c[2], 12.4), P(23.0, 12.4), P(23.0, 9.8), P(20.6, 9.8), P(20.6, 8.0)]
     cable_a = [P(15.2, 11.6), P(15.2, 9.8), P(4.5, 9.8), P(4.5, 8.0)]
-    out.append(f'<g class="v-cables v-s2">{line(cable_a, "v-cable")}{line(cable_b, "v-cable")}'
+    out.append(f'<g class="v-area v-a2 v-cables v-s2">{line(cable_a, "v-cable")}{line(cable_b, "v-cable")}'
                f'{line(cable_a, "v-cable v-run")}{line(cable_b, "v-cable v-run")}</g>')
     # The way in: from the doors to Hall A.
-    out.append(line([P(5.6, 11.6), P(5.6, 10.6), P(3.0, 10.6), P(3.0, 8.0)], 'v-path v-s5'))
+    out.append(area('v-a5', [line([P(5.6, 11.6), P(5.6, 10.6), P(3.0, 10.6), P(3.0, 8.0)], 'v-path v-s5')]))
 
     # ---- Hall A: the remote speaker is on its screen ----
-    out.append(island(*a, WALL, 'v-hall v-s1'))
-    out.append(floor_name(a[0] + 0.5, a[3] - 0.45, names['hall_a'], 'v-s1'))
-    out.append(screen(a[0] + 1.9, a[0] + 7.3, a[1], 1.35, 3.85, 'v-scr-a v-s1',
-                      '<rect class="v-glow" x="1.9" y="1.35" width="5.4" height="2.5"/>'
-                      '<circle class="v-livedot" cx="6.75" cy="3.4" r="0.16"/>', face(a[0] + 4.6, a[1], 1.35, 3.85)))
-    out.append(box(a[0] + 0.9, a[1] + 1.2, a[0] + 1.7, a[1] + 1.9, 1.0, 'v-desk'))
-    out.append(pawn(a[0] + 1.3, a[1] + 1.0, 'v-staff'))
-    out += audience(a[0] + 1.6, a[1] + 3.4, 3, 6, cls0='v-aud v-s1')
+    g = [island(*a, WALL, 'v-hall v-s1'), floor_name(a[0] + 0.5, a[3] - 0.45, names['hall_a'], 'v-s1'),
+         screen(a[0] + 1.9, a[0] + 7.3, a[1], 1.35, 3.85, 'v-scr-a v-s1',
+                '<rect class="v-glow" x="1.9" y="1.35" width="5.4" height="2.5"/>'
+                '<circle class="v-livedot" cx="6.75" cy="3.4" r="0.16"/>', face(a[0] + 4.6, a[1], 1.35, 3.85)),
+         box(a[0] + 0.9, a[1] + 1.2, a[0] + 1.7, a[1] + 1.9, 1.0, 'v-desk'), pawn(a[0] + 1.3, a[1] + 1.0, 'v-staff')]
+    g += audience(a[0] + 1.6, a[1] + 3.4, 3, 6, cls0='v-aud v-s1')
+    out.append(area('v-a1 v-ah', g))
 
     # ---- Hall B: a speaker on stage, a question from a phone, translation ----
-    out.append(island(*b, WALL, 'v-hall v-s3 v-s4'))
-    out.append(floor_name(b[0] + 0.5, b[3] - 0.45, names['hall_b'], 'v-s3 v-s4'))
     slides = ('<rect class="v-glow" x="15.5" y="1.35" width="5.4" height="2.5"/>'
               '<rect class="v-bar" x="16.0" y="3.15" width="2.6" height="0.3"/><rect class="v-bar" x="16.0" y="2.55" width="4.2" height="0.2"/>'
               '<rect class="v-bar" x="16.0" y="2.1" width="3.6" height="0.2"/><rect class="v-bar" x="16.0" y="1.65" width="3.9" height="0.2"/>')
-    out.append(screen(b[0] + 1.9, b[0] + 7.3, b[1], 1.35, 3.85, 'v-scr-b', slides))
-    out.append(box(b[0] + 0.9, b[1] + 1.2, b[0] + 1.7, b[1] + 1.9, 1.0, 'v-desk'))
-    out.append(pawn(b[0] + 1.3, b[1] + 1.0, 'v-speaker v-s4', 1.1))
     ax, ay = b[0] + 1.6 + 3 * 1.15, b[1] + 3.4 + 1.35
-    out.append(ring(ax, ay, 'v-s3'))
-    out.append(ring(b[0] + 1.3, b[1] + 1.0, 'v-s4', 0.9))
-    out += audience(b[0] + 1.6, b[1] + 3.4, 3, 6, hot=((1, 3), 'v-asker v-s3'), cls0='v-aud v-in-b')
-    out.append(waves(ax, ay, 1.95, 'v-waves v-s3'))
-    out.append(bubble(b[0] + 1.3, b[1] + 1.0, 2.3, 'IT', 'v-s4 v-from'))
-    out.append(bubble(b[0] + 7.9, b[1] + 4.6, 1.5, 'EN', 'v-s4 v-to'))
+    g = [island(*b, WALL, 'v-hall v-s3 v-s4'), floor_name(b[0] + 0.5, b[3] - 0.45, names['hall_b'], 'v-s3 v-s4'),
+         screen(b[0] + 1.9, b[0] + 7.3, b[1], 1.35, 3.85, 'v-scr-b', slides),
+         box(b[0] + 0.9, b[1] + 1.2, b[0] + 1.7, b[1] + 1.9, 1.0, 'v-desk'),
+         pawn(b[0] + 1.3, b[1] + 1.0, 'v-speaker v-s4', 1.1), ring(ax, ay, 'v-s3'), ring(b[0] + 1.3, b[1] + 1.0, 'v-s4', 0.9)]
+    g += audience(b[0] + 1.6, b[1] + 3.4, 3, 6, hot=((1, 3), 'v-asker v-s3'), cls0='v-aud v-in-b')
+    g += [waves(ax, ay, 1.95, 'v-waves v-s3'), bubble(b[0] + 1.3, b[1] + 1.0, 2.3, 'IT', 'v-s4 v-from'),
+          bubble(b[0] + 7.9, b[1] + 4.6, 1.5, 'EN', 'v-s4 v-to')]
     X1, Y1 = P(b[0] + 1.3, b[1] + 1.0, 2.25)
     X2, Y2 = P(b[0] + 7.9, b[1] + 4.6, 1.5)
-    out.append(f'<path class="v-arc v-s4" d="M{X1 + 25:.1f} {Y1 - 18:.1f} Q{X2 + 6:.1f} {Y1 - 30:.1f} {X2:.1f} {Y2 - 36:.1f}"/>')
+    g.append(f'<path class="v-arc v-s4" d="M{X1 + 25:.1f} {Y1 - 18:.1f} Q{X2 + 6:.1f} {Y1 - 30:.1f} {X2:.1f} {Y2 - 36:.1f}"/>')
+    out.append(area('v-a3 v-a4 v-ah', g))
 
     # ---- The doors: a badge is read, green ----
-    out.append(island(*d, LOW, 'v-doors v-s5'))
-    out.append(floor_name(d[0] + 0.5, d[3] - 0.45, names['doors'], 'v-s5'))
-    out.append(box(d[0] + 3.4, d[1] + 1.9, d[0] + 3.8, d[1] + 2.3, 1.25, 'v-stand'))
     sx, sy = P(d[0] + 3.6, d[1] + 2.1, 1.25)
-    out.append(ring(d[0] + 4.9, d[1] + 2.4, 'v-s5', 0.9))
-    out.append(f'<g class="v-scan v-s5"><rect x="{sx - 14:.1f}" y="{sy - 38:.1f}" width="28" height="38" rx="6"/>'
-               f'<path d="M{sx - 7:.1f} {sy - 19:.1f} l5 5.4 l9.4 -11"/></g>')
-    out.append(pawn(d[0] + 4.9, d[1] + 2.4, 'v-guest v-s5', 1.1))
-    out.append(pawn(d[0] + 6.3, d[1] + 2.6, 'v-aud'))
-    out.append(pawn(d[0] + 7.4, d[1] + 3.5, 'v-aud'))
+    out.append(area('v-a5', [
+        island(*d, LOW, 'v-doors v-s5'), floor_name(d[0] + 0.5, d[3] - 0.45, names['doors'], 'v-s5'),
+        box(d[0] + 3.4, d[1] + 1.9, d[0] + 3.8, d[1] + 2.3, 1.25, 'v-stand'), ring(d[0] + 4.9, d[1] + 2.4, 'v-s5', 0.9),
+        f'<g class="v-scan v-s5"><rect x="{sx - 14:.1f}" y="{sy - 38:.1f}" width="28" height="38" rx="6"/>'
+        f'<path d="M{sx - 7:.1f} {sy - 19:.1f} l5 5.4 l9.4 -11"/></g>',
+        pawn(d[0] + 4.9, d[1] + 2.4, 'v-guest v-s5', 1.1), pawn(d[0] + 6.3, d[1] + 2.6, 'v-aud'), pawn(d[0] + 7.4, d[1] + 3.5, 'v-aud')]))
 
     # ---- The control room: one desk, every hall on its wall ----
-    out.append(island(*c, LOW, 'v-control v-s2'))
-    out.append(floor_name(c[0] + 0.5, c[3] - 0.45, names['control'], 'v-s2'))
-    tiles = ''.join(f'<rect class="v-tile t{i}" x="{c[0] + 1.3 + (i % 2) * 2.3:.2f}" y="{0.75 + (i // 2) * 0.9:.2f}" width="2.1" height="0.74"/>'
-                    for i in range(4))
-    out.append(f'<g transform="{on_back_wall(c[1])}" class="v-multi v-s2">{tiles}</g>')
-    out.append(ring(c[0] + 3.0, c[1] + 2.0, 'v-s2', 0.9))
-    out.append(pawn(c[0] + 3.0, c[1] + 2.0, 'v-op v-s2', 1.1))
-    out.append(box(c[0] + 1.6, c[1] + 2.5, c[0] + 4.6, c[1] + 3.3, 0.85, 'v-desk'))
+    tiles = ''.join(f'<rect class="v-tile t{i}" x="{c[0] + 1.3 + (i % 3) * 2.3:.2f}" y="{0.75 + (i // 3) * 0.9:.2f}" width="2.1" height="0.74"/>'
+                    for i in range(6))
+    out.append(area('v-a2', [
+        island(*c, LOW, 'v-control v-s2'), floor_name(c[0] + 0.4, c[3] - 0.45, names['control'], 'v-s2'),
+        f'<g transform="{on_back_wall(c[1])}" class="v-multi v-s2">{tiles}</g>', ring(c[0] + 3.0, c[1] + 2.0, 'v-s2', 0.9),
+        pawn(c[0] + 3.0, c[1] + 2.0, 'v-op v-s2', 1.1), box(c[0] + 1.6, c[1] + 2.5, c[0] + 4.6, c[1] + 3.3, 0.85, 'v-desk')]))
 
     # ---- Online: the people who are not in the building ----
     ox, oy = 28, 34
-    out.append(f'<text class="v-name v-flat v-s1" x="{ox + 2}" y="{oy - 10}">{names["online"]}</text>')
-    out.append(f'<g class="v-online v-s1"><rect class="v-card" x="{ox}" y="{oy}" width="206" height="96" rx="14"/>'
-               f'<g class="v-vt v-remote"><rect x="{ox + 12}" y="{oy + 14}" width="86" height="68" rx="8"/>'
-               f'<circle cx="{ox + 55}" cy="{oy + 40}" r="11"/><path d="M{ox + 33} {oy + 74} a22 20 0 0 1 44 0 z"/></g>'
-               f'<g class="v-vt"><rect x="{ox + 108}" y="{oy + 14}" width="40" height="31" rx="6"/><circle cx="{ox + 128}" cy="{oy + 27}" r="5"/></g>'
-               f'<g class="v-vt"><rect x="{ox + 154}" y="{oy + 14}" width="40" height="31" rx="6"/><circle cx="{ox + 174}" cy="{oy + 27}" r="5"/></g>'
-               f'<g class="v-vt"><rect x="{ox + 108}" y="{oy + 51}" width="40" height="31" rx="6"/><circle cx="{ox + 128}" cy="{oy + 64}" r="5"/></g>'
-               f'<g class="v-vt"><rect x="{ox + 154}" y="{oy + 51}" width="40" height="31" rx="6"/><circle cx="{ox + 174}" cy="{oy + 64}" r="5"/></g></g>')
     tx, ty = P(a[0] + 2.2, a[1], 3.2)
-    out.append(f'<path class="v-link v-s1" d="M{ox + 206} {oy + 52} C{ox + 280} {oy + 52} {tx - 60:.1f} {ty - 46:.1f} {tx:.1f} {ty:.1f}"/>')
+    out.append(area('v-a1', [
+        f'<text class="v-name v-flat v-s1" x="{ox + 2}" y="{oy - 10}">{names["online"]}</text>',
+        f'<g class="v-online v-s1"><rect class="v-card" x="{ox}" y="{oy}" width="206" height="96" rx="14"/>'
+        f'<g class="v-vt v-remote"><rect x="{ox + 12}" y="{oy + 14}" width="86" height="68" rx="8"/>'
+        f'<circle cx="{ox + 55}" cy="{oy + 40}" r="11"/><path d="M{ox + 33} {oy + 74} a22 20 0 0 1 44 0 z"/></g>'
+        f'<g class="v-vt"><rect x="{ox + 108}" y="{oy + 14}" width="40" height="31" rx="6"/><circle cx="{ox + 128}" cy="{oy + 27}" r="5"/></g>'
+        f'<g class="v-vt"><rect x="{ox + 154}" y="{oy + 14}" width="40" height="31" rx="6"/><circle cx="{ox + 174}" cy="{oy + 27}" r="5"/></g>'
+        f'<g class="v-vt"><rect x="{ox + 108}" y="{oy + 51}" width="40" height="31" rx="6"/><circle cx="{ox + 128}" cy="{oy + 64}" r="5"/></g>'
+        f'<g class="v-vt"><rect x="{ox + 154}" y="{oy + 51}" width="40" height="31" rx="6"/><circle cx="{ox + 174}" cy="{oy + 64}" r="5"/></g></g>',
+        f'<path class="v-link v-s1" d="M{ox + 206} {oy + 52} C{ox + 280} {oy + 52} {tx - 60:.1f} {ty - 46:.1f} {tx:.1f} {ty:.1f}"/>']))
     out.append('</svg>')
     return ''.join(out)
