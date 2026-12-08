@@ -92,25 +92,25 @@ OTHER_APPS = ('/account', '/pass', '/program', '/meet')
 
 LABELS = {
     'en': {'demo': 'Ask for a demo', 'cta_title': 'Planning a hybrid event?', 'prelaunch': 'Version 1.0 is not on sale yet. Until launch day we set Spectacast up with you.', 'cta_text': 'Tell us how many halls you have and what they need to do. We will show you Spectacast on a setup like yours.', 'foot_tag': 'Live hybrid events, from one control room.', 'f_resources': 'Resources', 'f_legal': 'Legal', 'f_contact': 'Contact', 'guide': 'Read the guide', 'others': 'The other modules', 
-           'overview': 'Overview', 'docs': 'Docs', 'downloads': 'Downloads', 'guides': 'Guides', 'soon': 'Downloads open on launch day of version 1.0. Until then, write to us and we set up Spectacast with you.',
+           'overview': 'Overview', 'docs': 'Docs', 'downloads': 'Downloads', 'guides': 'Guides', 'files': 'The installers are on your account page, under Downloads: sign in, download, and the installer shows the code that activates the PC.', 'getFiles': 'Sign in to download', 'soon': 'Downloads open on launch day of version 1.0. Until then, write to us and we set up Spectacast with you.',
            'developers': 'Developers', 'security': 'Security and data', 'terms': 'Terms', 'refunds': 'Refund Policy', 'privacy': 'Privacy', 'pricing': 'Pricing',
            'product': 'Product', 'contact': 'Contact us', 'signin': 'Sign in', 'trial': 'Start free trial',
            'menu': 'Main menu', 'plans': 'Included in', 'see_pricing': 'See pricing', 'more': 'More about', 'products': 'Products', 'langs': 'Language',
            'draft': 'Draft: the highlighted parts are still to be filled in.'},
     'de': {'demo': 'Demo anfragen', 'cta_title': 'Sie planen eine hybride Veranstaltung?', 'prelaunch': 'Version 1.0 ist noch nicht im Verkauf. Bis zum Erscheinungstag richten wir Spectacast gemeinsam mit Ihnen ein.', 'cta_text': 'Sagen Sie uns, wie viele Säle Sie haben und was sie leisten sollen. Wir zeigen Ihnen Spectacast an einem Aufbau wie Ihrem.', 'foot_tag': 'Hybride Live-Veranstaltungen, aus einer Regie.', 'f_resources': 'Ressourcen', 'f_legal': 'Rechtliches', 'f_contact': 'Kontakt', 'guide': 'Zur Anleitung', 'others': 'Die anderen Module', 
-           'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'soon': 'Die Downloads stehen ab dem Erscheinungstag von Version 1.0 bereit. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
+           'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'files': 'Die Installationsprogramme liegen auf Ihrer Kontoseite unter Downloads: Melden Sie sich an, laden Sie herunter, und das Installationsprogramm zeigt den Code, der den PC aktiviert.', 'getFiles': 'Anmelden und herunterladen', 'soon': 'Die Downloads stehen ab dem Erscheinungstag von Version 1.0 bereit. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
            'developers': 'Entwickler', 'security': 'Sicherheit und Daten', 'terms': 'AGB', 'refunds': 'Erstattungen', 'privacy': 'Datenschutz', 'pricing': 'Preise',
            'product': 'Produkt', 'contact': 'Kontakt', 'signin': 'Anmelden', 'trial': 'Kostenlos testen',
            'menu': 'Hauptmenü', 'plans': 'Enthalten in', 'see_pricing': 'Preise ansehen', 'more': 'Mehr über', 'products': 'Produkte', 'langs': 'Sprache',
            'draft': 'Entwurf: Die markierten Stellen sind noch zu ergänzen.'},
     'es': {'demo': 'Pide una demo', 'cta_title': '¿Preparas un evento híbrido?', 'prelaunch': 'La versión 1.0 aún no está a la venta. Hasta el día del lanzamiento configuramos Spectacast contigo.', 'cta_text': 'Cuéntanos cuántas salas tienes y qué deben hacer. Te enseñamos Spectacast en un montaje como el tuyo.', 'foot_tag': 'Eventos híbridos en directo, desde una sola sala de control.', 'f_resources': 'Recursos', 'f_legal': 'Legal', 'f_contact': 'Contacto', 'guide': 'Leer la guía', 'others': 'Los otros módulos', 
-           'overview': 'Resumen', 'docs': 'Ayuda', 'downloads': 'Descargas', 'guides': 'Guías', 'soon': 'Las descargas se abren el día del lanzamiento de la versión 1.0. Hasta entonces, escríbenos y configuramos Spectacast contigo.',
+           'overview': 'Resumen', 'docs': 'Ayuda', 'downloads': 'Descargas', 'guides': 'Guías', 'files': 'Los instaladores están en la página de tu cuenta, en Descargas: inicia sesión, descarga, y el instalador muestra el código que activa el PC.', 'getFiles': 'Inicia sesión para descargar', 'soon': 'Las descargas se abren el día del lanzamiento de la versión 1.0. Hasta entonces, escríbenos y configuramos Spectacast contigo.',
            'developers': 'Desarrolladores', 'security': 'Seguridad y datos', 'terms': 'Términos', 'refunds': 'Reembolsos', 'privacy': 'Privacidad', 'pricing': 'Precios',
            'product': 'Producto', 'contact': 'Contacto', 'signin': 'Iniciar sesión', 'trial': 'Prueba gratis',
            'menu': 'Menú principal', 'plans': 'Incluido en', 'see_pricing': 'Ver precios', 'more': 'Más sobre', 'products': 'Productos', 'langs': 'Idioma',
            'draft': 'Borrador: las partes resaltadas aún están por completar.'},
     'it': {'demo': 'Chiedi una demo', 'cta_title': 'Stai preparando un evento ibrido?', 'prelaunch': 'La versione 1.0 non è ancora in vendita. Fino al giorno del lancio configuriamo Spectacast insieme a te.', 'cta_text': 'Dicci quante sale hai e cosa devono fare. Ti mostriamo Spectacast su un allestimento come il tuo.', 'foot_tag': "Eventi ibridi dal vivo, da un'unica regia.", 'f_resources': 'Risorse', 'f_legal': 'Note legali', 'f_contact': 'Contatti', 'guide': 'Leggi la guida', 'others': 'Gli altri moduli', 
-           'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'soon': 'I download saranno disponibili dal giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
+           'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'files': 'I programmi di installazione sono nella pagina del tuo account, in Download: accedi, scarica, e il programma di installazione mostra il codice che attiva il PC.', 'getFiles': 'Accedi per scaricare', 'soon': 'I download saranno disponibili dal giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
            'developers': 'Sviluppatori', 'security': 'Sicurezza e dati', 'terms': 'Termini', 'refunds': 'Rimborsi', 'privacy': 'Privacy', 'pricing': 'Prezzi',
            'product': 'Prodotto', 'contact': 'Contattaci', 'signin': 'Accedi', 'trial': 'Prova gratis',
            'menu': 'Menu principale', 'plans': 'Incluso in', 'see_pricing': 'Vedi i prezzi', 'more': 'Scopri', 'products': 'Prodotti', 'langs': 'Lingua',
@@ -601,8 +601,9 @@ def downloads_block(lang):
     if not LAUNCHED:
         return (f'\n<div class="notice"><p>{l["soon"]}</p>'
                 f'<p><a class="sc-btn sc-btn--primary" href="{url(lang, "contact")}">{l["contact"]}</a></p></div>\n')
-    # Launch day: the links to the files go here, and the check refuses the placeholder until they do.
-    return '\n<p>[links to the files]</p>\n'
+    # Launch day: the files are on the account page (Downloads, for anyone signed in), not here.
+    return (f'\n<div class="notice"><p>{l["files"]}</p>'
+            f'<p><a class="sc-btn sc-btn--primary" href="{SIGN_IN}">{l["getFiles"]}</a></p></div>\n')
 
 
 def product_layout(lang, key, body):
