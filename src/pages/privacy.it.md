@@ -2,7 +2,7 @@
 
 Ultimo aggiornamento {{date}}
 
-Questa informativa spiega quali dati personali tratta Spectacast, perché, e quali sono i tuoi diritti. Riguarda il sito spectacast.com, l'account cliente Spectacast, Spectacast Pass, Spectacast Translator e la verifica della licenza in Spectacast Director, Meet e Mic. L'app per telefono Spectacast Mic ha una sua breve informativa, indicata in fondo.
+Questa informativa spiega quali dati personali tratta Spectacast, perché, e quali sono i tuoi diritti. Riguarda il sito spectacast.com, l'account cliente Spectacast, Spectacast Pass, Spectacast Translator e la verifica della licenza in Spectacast Director, Meet e Mic. Cosa fa l'app per telefono Spectacast Mic con la tua voce è nella sezione 11.
 
 ## Chi siamo
 
@@ -98,4 +98,49 @@ Spectacast è uno strumento per organizzare eventi. Non si rivolge ai minori, e 
 
 Se questa informativa cambia pubblichiamo la nuova versione qui con una nuova data e, quando la modifica è rilevante, avvisiamo i clienti via email.
 
-L'informativa dell'app per telefono Spectacast Mic: {{MIC_PRIVACY_URL}}.
+## 11. L'app per telefono Spectacast Mic
+
+Spectacast Mic trasforma un telefono in un microfono per un computer su cui gira Spectacast Mic, nella stessa rete.
+
+**In breve: la tua voce va direttamente dal telefono al computer che scegli, attraverso la rete locale, e a nessun server.** Nessun account, nessuna pubblicità, nessun tracciamento. Non riceviamo mai la tua voce né alcun dato su di te.
+
+### Cosa l'app invia al computer
+
+Solo mentre sei su un canale, e solo al computer di quel canale:
+
+- **La tua voce**, in diretta, mentre il microfono è attivo. L'app non la registra. Il computer la riproduce su un microfono che i suoi programmi (Zoom, Teams, OBS e altri) possono usare; cosa ne fanno dipende dalle loro condizioni e da chi gestisce il computer.
+- **Il nome che scegli** nelle impostazioni (finché non ne scegli uno, il modello del telefono). Il computer lo mostra a chi lo gestisce e agli altri telefoni sul canale.
+- **Un numero casuale** creato all'installazione, con cui il computer riconosce il telefono dopo l'abbinamento.
+- **Lo stato della connessione**, perché chi gestisce il computer veda perché una voce si interrompe: intensità, banda, canale e velocità del Wi-Fi, quante volte il telefono passa a un altro access point, pacchetti persi e ritardo, e se lo schermo è spento o il risparmio energetico è attivo.
+
+Il computer vede anche l'indirizzo del telefono nella rete, come ogni dispositivo a cui ti colleghi.
+
+### Cosa l'app non raccoglie
+
+La tua posizione, i contatti, i file, le foto, il nome della rete Wi-Fi, o come usi l'app. L'app non contiene codice di statistiche, segnalazione di arresti anomali o pubblicità.
+
+### Cifratura
+
+La prima volta che entri su un computer, abbini il telefono con un codice che il computer mostra. Da allora tutto ciò che passa tra il telefono e quel computer è cifrato (scambio di chiavi X25519, XChaCha20-Poly1305), con chiavi che hanno solo il telefono e il computer. Chi gestisce un computer può disattivare l'abbinamento per un canale; la voce verso quel computer viaggia allora non cifrata nella rete locale.
+
+### La scansione del codice di abbinamento
+
+Su iPhone e iPad l'app legge il codice QR con la fotocamera stessa, dopo avertelo chiesto, e l'immagine non lascia mai il telefono.
+
+Su Android, se inquadri il codice QR invece di digitare il codice, la scansione la fanno i servizi Google Play, senza che l'app abbia accesso alla fotocamera. Google può raccogliere dati diagnostici sulla scansione, come descritto nell'[informativa sui dati di ML Kit](https://developers.google.com/ml-kit/android-data-disclosure) e nelle [norme sulla privacy](https://policies.google.com/privacy?hl=it) di Google. Digitando il codice lo eviti.
+
+### Cosa resta sul telefono
+
+Le impostazioni, il tuo nome, l'ultimo indirizzo digitato e le chiavi di abbinamento.
+
+Su Android sono protette con una chiave nell'archivio sicuro di Android e non vengono salvate nel cloud. Disinstallare l'app le cancella.
+
+Su iPhone e iPad le chiavi di abbinamento sono nel portachiavi solo di questo dispositivo: non finiscono in nessun backup né su altri dispositivi. Le impostazioni, il nome e l'indirizzo fanno parte del backup del telefono, come le impostazioni di ogni app. Eliminare l'app cancella le impostazioni; iOS può conservare le chiavi, inutili senza il computer che ne ha l'altra metà.
+
+### Sul computer
+
+Il computer è gestito da chi ha creato il canale, per esempio la tua organizzazione o l'evento, non da noi. Conserva il nome del telefono, il suo numero e la chiave di abbinamento, così non devi abbinarlo di nuovo, e un registro della qualità della connessione che riparte a ogni avvio di Spectacast Mic. Non salva la tua voce. Chi gestisce il computer può togliere il telefono da quelli abbinati.
+
+### I tuoi diritti
+
+Poiché non abbiamo dati su di te provenienti dall'app, non c'è nulla da consegnarti o cancellare; i tuoi dati su un computer sono presso chi lo gestisce. Per domande scrivi a {{PRIVACY_EMAIL}}.

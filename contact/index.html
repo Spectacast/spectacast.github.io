@@ -39,6 +39,24 @@
 <h1>Contact</h1>
 <p class="lede">Tell us about your event, or ask for help with one that is running. Each address below reaches the right person directly.</p>
 </header>
+<form class="c-form" id="write" data-contact lang="en" hidden
+  data-sending="Sending…" data-many="Too many messages came from here today. Please write to" data-fallback="This page could not send your message. Send it from your own email program instead:" data-open="Open my email program" data-subject="Spectacast">
+  <h2>Write to us</h2>
+  <div class="c-fields">
+    <label class="sc-field wide"><span>What is it about?</span><select class="sc-select" name="topic"><option value="demo" data-to="info@spectacast.com">A demo or a quote</option><option value="support" data-to="support@spectacast.com">Help with Spectacast</option><option value="billing" data-to="billing@spectacast.com">An order or an invoice</option><option value="privacy" data-to="privacy@spectacast.com">Privacy and data</option></select></label>
+    <label class="sc-field"><span>Your name</span><input class="sc-input" name="name" required maxlength="200" autocomplete="name"></label>
+    <label class="sc-field"><span>Email</span><input class="sc-input" type="email" name="email" required maxlength="254" autocomplete="email"></label>
+    <label class="sc-field wide"><span>Organisation <small>optional</small></span><input class="sc-input" name="company" maxlength="200" autocomplete="organization"></label>
+    <label class="sc-field for-demo"><span>Number of halls <small>optional</small></span><input class="sc-input" name="halls" maxlength="60" inputmode="numeric"></label>
+    <label class="sc-field for-demo"><span>Date of the event <small>optional</small></span><input class="sc-input" name="date" maxlength="60"></label>
+    <label class="sc-field wide"><span>Message</span><textarea class="sc-textarea" name="message" required maxlength="4000" rows="6" aria-describedby="c-hint"></textarea>
+      <span class="sc-hint for-demo" id="c-hint">For a demo, say what each hall has to do: remote speakers, phone mics, translation, badges at the doors.</span></label>
+    <label class="c-trap" aria-hidden="true"><span>Leave this field empty</span><input name="website" tabindex="-1" autocomplete="off"></label>
+  </div>
+  <p class="c-note">We use what you write only to answer you. The message reaches us by email and is not kept on the website. <a href="/privacy/">Privacy</a></p>
+  <p class="c-send"><button class="sc-btn sc-btn--primary" type="submit">Send message</button><span class="c-status" role="status" aria-live="polite"></span></p>
+  <div class="c-done" hidden tabindex="-1"><h2>Thank you. Your message is on its way.</h2><p>We answer by email, to the address you gave.</p></div>
+</form>
 <div class="c-grid">
 <section class="c-card">
 <h2>Sales and demos</h2>
