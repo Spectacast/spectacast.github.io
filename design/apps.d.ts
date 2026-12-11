@@ -15,3 +15,26 @@ export interface AppSwitcherOptions {
 
 /** The switcher: a button and its menu, to put in a header. */
 export function appSwitcher(options?: AppSwitcherOptions): HTMLElement;
+
+export interface ContactLinkOptions {
+  /** en, it, de or es; anything else is English. */
+  lang?: string;
+  /** The subject the website's form opens on. Default: support. */
+  about?: 'support' | 'demo' | 'billing' | 'privacy';
+}
+
+/** The link to the website's contact form, for the header tools. */
+export function contactLink(options?: ContactLinkOptions): HTMLAnchorElement;
+
+/** The contact page's address in that language. */
+export function contactUrl(lang?: string): string;
+
+export interface ThemeSwitchOptions {
+  lang?: string;
+  /** localStorage key of the choice. Default: sc.theme. */
+  key?: string;
+  onChange?: (theme: 'auto' | 'light' | 'dark') => void;
+}
+
+/** The Auto / Light / Dark segment; it sets <html data-theme> and remembers the choice. */
+export function themeSwitch(options?: ThemeSwitchOptions): HTMLElement;

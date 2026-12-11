@@ -1,5 +1,5 @@
 /*
- * Spectacast design system: "Paper" (A), version 0.1.3
+ * Spectacast design system: "Paper" (A), version 0.1.5
  * One file every module copies (see design/README.md). Do not edit a module's copy:
  * change it here, then run design/sync.sh into the module.
  *
@@ -83,6 +83,7 @@
   --sc-r-sm: 6px;
   --sc-r-md: 10px;
   --sc-r-lg: 18px;
+  --sc-page-x: 24px; /* page and header margin left and right (16px on phones) */
   --sc-font: 'Inter', 'Segoe UI', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --sc-font-display: 'Inter Tight', 'Inter', 'Segoe UI', system-ui, sans-serif;
   --sc-font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
@@ -236,7 +237,7 @@
   align-items: center;
   gap: 16px;
   min-height: 56px;
-  padding: 0 20px;
+  padding: 0 var(--sc-page-x);
   background: var(--sc-bg);
   border-bottom: 1px solid var(--sc-line);
   position: sticky;
@@ -262,6 +263,95 @@
   font-style: normal;
   font-weight: 600;
   color: var(--sc-muted);
+}
+
+/* ---------- App chrome: the same in every app ----------
+   <header class="sc-header">
+     [apps.js switcher] <span class="sc-lockup">…<em>pass</em></span> [sc-badge status…]
+     <div class="sc-header-tools">
+       [sc-header-link: Contact, Sign out…] [sc-seg language EN DE ES IT] [sc-seg theme Auto Light Dark]
+     </div>
+   </header>
+   <nav class="sc-subnav"><div class="sc-tabs" role="tablist">…</div> [tools on the right]</nav>
+   <main class="sc-page">…</main>  (sc-page--narrow: one 720px column for settings and forms)
+   Language is always the EN DE ES IT segment, theme always the Auto Light Dark segment (desktop
+   apps and Director: console stays dark, no theme segment). */
+.sc-header-tools {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.sc-header-link {
+  font: 600 13px/1 var(--sc-font);
+  height: 30px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--sc-r-sm);
+  background: none;
+  color: var(--sc-muted);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.sc-header-link svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.sc-header-link:hover {
+  color: var(--sc-ink);
+  background: var(--sc-chip);
+}
+.sc-header-who {
+  font-size: 13px;
+  color: var(--sc-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px;
+}
+/* The row of sections under the header. */
+.sc-subnav {
+  display: flex;
+  align-items: center;
+  gap: 8px 16px;
+  min-height: 48px;
+  padding: 8px var(--sc-page-x);
+  background: var(--sc-bg);
+  border-bottom: 1px solid var(--sc-line);
+  position: sticky;
+  top: 56px;
+  z-index: 9;
+}
+.sc-subnav > .sc-tabs {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.sc-subnav .sc-tab {
+  flex: none;
+  gap: 6px;
+}
+.sc-subnav-tools {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sc-page {
+  padding: var(--sc-page-x);
+}
+.sc-page--narrow {
+  max-width: calc(720px + 2 * var(--sc-page-x));
+  margin: 0 auto;
 }
 
 /* ---------- Tabs and segmented control ---------- */
@@ -316,6 +406,13 @@
 .sc-seg > button.is-on {
   background: var(--sc-ink);
   color: var(--sc-bg);
+}
+
+/* Dense consoles (Director). */
+.sc-seg--sm > button {
+  height: 20px;
+  padding: 0 8px;
+  font-size: 12px;
 }
 
 /* ---------- Buttons ---------- */
@@ -876,10 +973,40 @@
 
 /* ---------- Phone and tablet ---------- */
 @media (max-width: 720px) {
+  :root {
+    --sc-page-x: 16px;
+  }
   .sc-header {
     flex-wrap: wrap;
-    padding: 8px 16px;
+    padding: 8px var(--sc-page-x);
     gap: 8px 12px;
+  }
+  /* Phones: the tools take a second row of their own, the same in every app. */
+  .sc-header-tools {
+    flex-basis: 100%;
+    justify-content: flex-start;
+    margin-left: 0;
+  }
+  .sc-header-who {
+    display: none;
+  }
+  /* Contact, language and theme fit one row on a 360px phone. */
+  .sc-header-tools {
+    gap: 6px;
+  }
+  .sc-header-tools .sc-seg > button {
+    padding: 0 8px;
+  }
+  .sc-header-tools .sc-contact > span,
+  .sc-header-tools .sc-header-link--icon > span {
+    display: none;
+  }
+  /* The first row is as tall in every app, with or without the app switcher. */
+  .sc-header > .sc-lockup {
+    min-height: 40px;
+  }
+  .sc-subnav {
+    position: static;
   }
   .sc-btn,
   .sc-chip,

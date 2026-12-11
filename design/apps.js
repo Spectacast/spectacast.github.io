@@ -57,6 +57,26 @@ const downloadPages = {
   es: 'https://spectacast.com/es/descargas/',
 };
 
+// The website's contact page (a form that reaches the right person) in each language.
+const contactPages = {
+  en: 'https://spectacast.com/contact/',
+  it: 'https://spectacast.com/it/contatti/',
+  de: 'https://spectacast.com/de/kontakt/',
+  es: 'https://spectacast.com/es/contacto/',
+};
+const contactWords = {
+  en: ['Contact', 'Contact Spectacast (opens the website)'],
+  it: ['Contatti', 'Contatta Spectacast (apre il sito)'],
+  de: ['Kontakt', 'Spectacast kontaktieren (öffnet die Website)'],
+  es: ['Contacto', 'Contactar con Spectacast (abre la web)'],
+};
+const themeWords = {
+  en: ['Theme', 'Auto', 'Light', 'Dark'],
+  it: ['Tema', 'Auto', 'Chiaro', 'Scuro'],
+  de: ['Design', 'Auto', 'Hell', 'Dunkel'],
+  es: ['Tema', 'Auto', 'Claro', 'Oscuro'],
+};
+
 // 24×24 line icons, drawn in currentColor.
 const icons = {
   grid: '<circle cx="5" cy="5" r="2"/><circle cx="12" cy="5" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="12" cy="19" r="2"/><circle cx="19" cy="19" r="2"/>',
@@ -66,6 +86,8 @@ const icons = {
   program:
     '<rect x="3.5" y="5" width="17" height="15" rx="2.5" fill="none"/><path d="M3.5 9.5h17M8 3v4M16 3v4M7.5 13.5h4M7.5 16.5h7" fill="none"/>',
   door: '<path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M4 12h16" fill="none"/>',
+  contact:
+    '<path d="M4 6.5A1.5 1.5 0 0 1 5.5 5h13A1.5 1.5 0 0 1 20 6.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4 3v-3h-.5A1.5 1.5 0 0 1 4 15.5z" fill="none"/>',
   downloads:
     '<path d="M12 4v10M7.5 10l4.5 4.5 4.5-4.5M4.5 16.5v2a1.5 1.5 0 0 0 1.5 1.5h12a1.5 1.5 0 0 0 1.5-1.5v-2" fill="none"/>',
 };
@@ -209,4 +231,71 @@ export function appSwitcher(options = {}) {
 
   root.append(toggle, menu);
   return root;
+}
+
+/**
+ * The link to the website's contact form, for the header tools (same words and place in every app).
+ * @param {{ lang?: string, about?: 'support'|'demo'|'billing'|'privacy' }} options
+ * @returns {HTMLAnchorElement}
+ */
+export function contactLink(options = {}) {
+  const lang = contactPages[options.lang] ? options.lang : 'en';
+  const a = el('a', 'sc-header-link sc-contact');
+  a.href = contactPages[lang] + '?about=' + (options.about || 'support');
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.title = contactWords[lang][1];
+  a.setAttribute('aria-label', contactWords[lang][0]);
+  a.append(svg('contact'), el('span', '', contactWords[lang][0]));
+  return a;
+}
+
+/** The contact page's address in that language. */
+export function contactUrl(lang) {
+  return contactPages[lang] || contactPages.en;
+}
+
+/**
+ * The Auto / Light / Dark segment. The choice goes on <html data-theme> and in localStorage
+ * under key; call it again with another lang to relabel (it returns a new element).
+ * @param {{ lang?: string, key?: string, onChange?: (theme: string) => void }} options
+ * @returns {HTMLElement}
+ */
+export function themeSwitch(options = {}) {
+  const words = themeWords[options.lang] || themeWords.en;
+  const key = options.key || 'sc.theme';
+  const seg = el('div', 'sc-seg sc-theme');
+  seg.setAttribute('role', 'group');
+  seg.setAttribute('aria-label', words[0]);
+  const read = () => {
+    try {
+      const t = localStorage.getItem(key);
+      return t === 'light' || t === 'dark' ? t : 'auto';
+    } catch {
+      return 'auto';
+    }
+  };
+  const apply = (theme) => {
+    if (theme === 'auto') delete document.documentElement.dataset.theme;
+    else document.documentElement.dataset.theme = theme;
+    for (const b of seg.children) b.setAttribute('aria-pressed', String(b.dataset.theme === theme));
+  };
+  ['auto', 'light', 'dark'].forEach((theme, i) => {
+    const b = el('button', '', words[i + 1]);
+    b.type = 'button';
+    b.dataset.theme = theme;
+    b.addEventListener('click', () => {
+      try {
+        if (theme === 'auto') localStorage.removeItem(key);
+        else localStorage.setItem(key, theme);
+      } catch {
+        /* private mode: this page only */
+      }
+      apply(theme);
+      options.onChange?.(theme);
+    });
+    seg.append(b);
+  });
+  apply(read());
+  return seg;
 }
