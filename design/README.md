@@ -46,7 +46,7 @@ WCAG AA on paper and white (`#2a6f46`, `#8a5208`, `#cf2e25`). Red fills with whi
 
 ## Changes
 
-- 0.1.5: one app chrome everywhere: `--sc-page-x` (24px, 16px on phones) for header and page margins; `sc-header-tools` (right of the header; its own row on phones), `sc-header-link` (`sc-header-link--icon`: icon only on phones), `sc-header-who`, `sc-subnav` (sections row under the header), `sc-page` / `sc-page--narrow`, `sc-seg--sm` (Director); `apps.js` adds `contactLink()` (website contact form in the page's language) and `themeSwitch()` (the Auto / Light / Dark segment).
+- 0.1.5: one app chrome everywhere: language and theme are menu buttons (`sc-menu`, `sc-menu--lang`, `sc-menu--theme`; `languageMenu()`, `themeSwitch()`, `wireMenus()` in apps.js) that keep their size however many languages there are; `--sc-page-x` (24px, 16px on phones) for header and page margins; `sc-header-tools` (right of the header, also on phones), `sc-header-link` (`sc-header-link--icon`: icon only on phones), `sc-header-who`, `sc-subnav` (sections row under the header), `sc-page` / `sc-page--narrow`, `sc-seg--sm` (Director); `apps.js` adds `contactLink()` (website contact form in the page's language) and `themeSwitch()` (the Auto / Light / Dark segment).
 - 0.1.4: app switcher (`apps.js` + `sc-apps*` styles): one button left of the lockup on signed-in pages.
 - 0.1.3: `data-surface="console"` wins over the theme rules even on `<html>`.
 - 0.1.2: `[hidden]` always hides; `sc-table--wrap` (text wraps, rows grow); `sc-dot--off`; `sc-stale` for a page that lost its server; `sc-toast`; table scroll box keeps screen-reader text inside.

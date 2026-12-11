@@ -36,5 +36,21 @@ export interface ThemeSwitchOptions {
   onChange?: (theme: 'auto' | 'light' | 'dark') => void;
 }
 
-/** The Auto / Light / Dark segment; it sets <html data-theme> and remembers the choice. */
+/** The theme menu button (icon; Auto / Light / Dark); it sets <html data-theme> and remembers the choice. */
 export function themeSwitch(options?: ThemeSwitchOptions): HTMLElement;
+
+export interface LanguageMenuOptions {
+  /** The page's language code. */
+  lang: string;
+  /** In the order shown, each with its own name (English, Deutsch, Español, Italiano…). */
+  languages: { code: string; name: string }[];
+  /** The button's accessible name in the page's language. */
+  label?: string;
+  onPick: (code: string) => void;
+}
+
+/** The language menu button: globe + current code; opens the list of languages. */
+export function languageMenu(options: LanguageMenuOptions): HTMLElement;
+
+/** Closes open sc-menu lists after a choice, on a click outside and on Esc (once per page). */
+export function wireMenus(): void;

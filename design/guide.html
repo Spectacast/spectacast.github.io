@@ -39,10 +39,8 @@
   </a>
   <div class="sc-header-tools">
     <span class="sc-header-who">anna@example.com</span>
-    <div class="sc-seg" role="group" aria-label="Language"><button type="button" aria-pressed="true">EN</button><button type="button" aria-pressed="false">DE</button><button type="button" aria-pressed="false">ES</button><button type="button" aria-pressed="false">IT</button></div>
-    <div class="sc-seg" role="group" aria-label="Theme">
-      <button type="button" data-t="" aria-pressed="true">Auto</button><button type="button" data-t="light" aria-pressed="false">Light</button><button type="button" data-t="dark" aria-pressed="false">Dark</button>
-    </div>
+    <span id="langMenu"></span>
+    <span id="themeMenu"></span>
   </div>
 </header>
 <nav class="sc-subnav" aria-label="Sections">
@@ -187,8 +185,8 @@ header.prepend(appSwitcher({ lang, current: 'pass', account: '/account', pass: '
     <h2>App chrome</h2>
     <p class="lead">Every app opens the same way, so people who know one know them all.</p>
     <ul class="sc-hint" style="font-size:14px;line-height:1.7">
-      <li><b>Header</b> (<code>sc-header</code>, 56px): app switcher (web apps, signed in), lockup with the product word, status badges; on the right <code>sc-header-tools</code>: who is signed in, links (Contact, Sign out), language, theme. On a phone the tools take a second row.</li>
-      <li><b>Language</b> is always the EN DE ES IT segment; <b>theme</b> always Auto Light Dark (<code>themeSwitch()</code> in apps.js). Director's console is always dark and uses <code>sc-seg--sm</code>.</li>
+      <li><b>Header</b> (<code>sc-header</code>, 56px): app switcher (web apps, signed in), lockup with the product word, status badges; on the right <code>sc-header-tools</code>: who is signed in, links (Contact, Sign out), language, theme. On a phone they stay at the right while they fit.</li>
+      <li><b>Language</b> is always one small button, globe + code (<code>sc-menu--lang</code>, <code>languageMenu()</code>), that opens the languages by their own names: it stays the same size when languages are added. <b>Theme</b> is one icon button (<code>sc-menu--theme</code>, <code>themeSwitch()</code>) that opens Auto / Light / Dark. Director's console is always dark: no theme button.</li>
       <li><b>Sections</b> sit in <code>sc-subnav</code> under the header (tabs left, view tools right), never inside the page.</li>
       <li><b>Page</b> margin is <code>--sc-page-x</code>: 24px, 16px on phones. Live screens: status + one main column + side panel. Settings and forms: one 720px column (<code>sc-page--narrow</code>), label-left rows with dividers. Lists: rows + search.</li>
       <li><b>Contact</b>: web apps put <code>contactLink()</code> in the header tools; it opens the website's form in the page's language.</li>
@@ -221,20 +219,17 @@ header.prepend(appSwitcher({ lang, current: 'pass', account: '/account', pass: '
     document.getElementById('swatches').innerHTML = tokens.map(([t, n]) =>
       `<div class="sw"><b style="background:var(${t})"></b><div><strong>${n}</strong><code>${t}</code><code>${cs.getPropertyValue(t).trim()}</code></div></div>`).join('');
   }
-  document.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => {
-    if (b.dataset.t) document.documentElement.dataset.theme = b.dataset.t; else delete document.documentElement.dataset.theme;
-    document.querySelectorAll('[data-t]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
-    paint();
-  }));
   matchMedia('(prefers-color-scheme: dark)').addEventListener('change', paint);
   new MutationObserver(paint).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
   paint();
 </script>
 <script type="module">
-  import { appSwitcher, contactLink } from './apps.js';
+  import { appSwitcher, contactLink, languageMenu, themeSwitch } from './apps.js';
   // The guide has no apps of its own: the links show where they are on spectacast.com.
   document.querySelector('.sc-header').prepend(appSwitcher({ lang: 'en', current: 'account', account: '/account', pass: '/pass' }));
   document.querySelector('.sc-header-tools').prepend(contactLink({ lang: 'en' }));
+  document.getElementById('langMenu').replaceWith(languageMenu({ lang: 'en', languages: [{ code: 'en', name: 'English' }, { code: 'de', name: 'Deutsch' }, { code: 'es', name: 'Español' }, { code: 'it', name: 'Italiano' }], onPick: () => {} }));
+  document.getElementById('themeMenu').replaceWith(themeSwitch({ lang: 'en', key: 'guide.theme' }));
 </script>
 </body>
 </html>

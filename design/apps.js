@@ -255,18 +255,101 @@ export function contactUrl(lang) {
   return contactPages[lang] || contactPages.en;
 }
 
+// 24×24 icons for the menu buttons (fixed markup).
+const menuIcons = {
+  globe:
+    '<circle cx="12" cy="12" r="8.5" fill="none"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5c-2.3-2.4-3.5-5.2-3.5-8.5s1.2-6.1 3.5-8.5z" fill="none"/>',
+  auto: '<circle cx="12" cy="12" r="8" fill="none"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor" stroke="none"/>',
+  light:
+    '<circle cx="12" cy="12" r="4" fill="none"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" fill="none"/>',
+  dark: '<path d="M19.5 14.5A8 8 0 0 1 9.5 4.5a8 8 0 1 0 10 10z" fill="none"/>',
+};
+function menuIcon(name, className) {
+  const ns = 'http://www.w3.org/2000/svg';
+  const e = document.createElementNS(ns, 'svg');
+  e.setAttribute('viewBox', '0 0 24 24');
+  e.setAttribute('aria-hidden', 'true');
+  e.setAttribute('stroke', 'currentColor');
+  e.setAttribute('stroke-width', '1.8');
+  e.setAttribute('stroke-linecap', 'round');
+  e.setAttribute('stroke-linejoin', 'round');
+  if (className) e.setAttribute('class', className);
+  e.innerHTML = menuIcons[name];
+  return e;
+}
+
 /**
- * The Auto / Light / Dark segment. The choice goes on <html data-theme> and in localStorage
- * under key; call it again with another lang to relabel (it returns a new element).
+ * Closes open sc-menu lists after a choice, on a click outside and on Esc. Once per page; the
+ * native apps (Meet, Mic, Translator) carry the same few lines inline.
+ */
+let menusWired = false;
+export function wireMenus() {
+  if (menusWired) return;
+  menusWired = true;
+  document.addEventListener('click', (e) => {
+    for (const d of document.querySelectorAll('details.sc-menu[open]'))
+      if (!d.contains(e.target) || e.target.closest('.sc-menu-list button')) d.open = false;
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    for (const d of document.querySelectorAll('details.sc-menu[open]')) {
+      d.open = false;
+      d.querySelector('summary')?.focus();
+    }
+  });
+}
+
+/**
+ * The language button: a globe and the current code; it opens the list of languages by their own
+ * names. It stays the same size however many languages there are.
+ * @param {{ lang: string, languages: { code: string, name: string }[], label?: string,
+ *           onPick: (code: string) => void }} options
+ * @returns {HTMLElement}
+ */
+export function languageMenu(options) {
+  wireMenus();
+  const d = el('details', 'sc-menu sc-menu--lang');
+  d.setAttribute('translate', 'no');
+  const sum = el('summary');
+  sum.setAttribute('aria-label', options.label || 'Language');
+  sum.title = options.label || 'Language';
+  sum.append(menuIcon('globe'), el('span', 'sc-menu-now', options.lang.toUpperCase()));
+  const list = el('div', 'sc-menu-list');
+  list.setAttribute('role', 'group');
+  list.setAttribute('aria-label', options.label || 'Language');
+  for (const l of options.languages) {
+    const b = el('button', '', l.code.toUpperCase());
+    b.type = 'button';
+    b.lang = l.code;
+    b.title = l.name;
+    b.setAttribute('aria-pressed', String(l.code === options.lang));
+    b.addEventListener('click', () => {
+      if (l.code !== options.lang) options.onPick(l.code);
+    });
+    list.append(b);
+  }
+  d.append(sum, list);
+  return d;
+}
+
+/**
+ * The theme button: the icon of the current choice; it opens Auto / Light / Dark. The choice goes
+ * on <html data-theme> and in localStorage under key; call it again with another lang to relabel.
  * @param {{ lang?: string, key?: string, onChange?: (theme: string) => void }} options
  * @returns {HTMLElement}
  */
 export function themeSwitch(options = {}) {
+  wireMenus();
   const words = themeWords[options.lang] || themeWords.en;
   const key = options.key || 'sc.theme';
-  const seg = el('div', 'sc-seg sc-theme');
-  seg.setAttribute('role', 'group');
-  seg.setAttribute('aria-label', words[0]);
+  const d = el('details', 'sc-menu sc-menu--theme sc-theme');
+  const sum = el('summary');
+  sum.setAttribute('aria-label', words[0]);
+  sum.title = words[0];
+  sum.append(menuIcon('auto', 'sc-ic sc-ic-auto'), menuIcon('light', 'sc-ic sc-ic-light'), menuIcon('dark', 'sc-ic sc-ic-dark'));
+  const list = el('div', 'sc-menu-list');
+  list.setAttribute('role', 'group');
+  list.setAttribute('aria-label', words[0]);
   const read = () => {
     try {
       const t = localStorage.getItem(key);
@@ -278,7 +361,7 @@ export function themeSwitch(options = {}) {
   const apply = (theme) => {
     if (theme === 'auto') delete document.documentElement.dataset.theme;
     else document.documentElement.dataset.theme = theme;
-    for (const b of seg.children) b.setAttribute('aria-pressed', String(b.dataset.theme === theme));
+    for (const b of list.children) b.setAttribute('aria-pressed', String(b.dataset.theme === theme));
   };
   ['auto', 'light', 'dark'].forEach((theme, i) => {
     const b = el('button', '', words[i + 1]);
@@ -294,8 +377,9 @@ export function themeSwitch(options = {}) {
       apply(theme);
       options.onChange?.(theme);
     });
-    seg.append(b);
+    list.append(b);
   });
+  d.append(sum, list);
   apply(read());
-  return seg;
+  return d;
 }

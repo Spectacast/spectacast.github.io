@@ -274,8 +274,8 @@
    </header>
    <nav class="sc-subnav"><div class="sc-tabs" role="tablist">…</div> [tools on the right]</nav>
    <main class="sc-page">…</main>  (sc-page--narrow: one 720px column for settings and forms)
-   Language is always the EN DE ES IT segment, theme always the Auto Light Dark segment (desktop
-   apps and Director: console stays dark, no theme segment). */
+   Language is always the sc-menu--lang button (globe + code, list of languages), theme always the
+   sc-menu--theme button (icon, list Auto Light Dark). Director's console stays dark: no theme. */
 .sc-header-tools {
   margin-left: auto;
   display: flex;
@@ -406,6 +406,129 @@
 .sc-seg > button.is-on {
   background: var(--sc-ink);
   color: var(--sc-bg);
+}
+
+/* Menu button: one small button that opens a list (language, theme). It takes the same room
+   however many languages there are.
+   <details class="sc-menu sc-menu--lang"><summary aria-label="Language">[globe svg]<span class="sc-menu-now">EN</span></summary>
+     <div class="sc-menu-list" role="group"><button lang="de" title="Deutsch" aria-pressed="false">DE</button>…</div></details>
+   <details class="sc-menu sc-menu--theme"><summary aria-label="Theme">[svg.sc-ic-auto][svg.sc-ic-light][svg.sc-ic-dark]</summary>
+     <div class="sc-menu-list"><button data-theme="auto" aria-pressed="true">Auto</button>…</div></details>
+   The summary shows the pressed choice; the page closes the menu after a choice and on a click outside. */
+.sc-menu {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+}
+.sc-menu > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  min-width: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--sc-line);
+  border-radius: 8px;
+  background: var(--sc-surface);
+  color: var(--sc-ink);
+  font: 600 13px/1 var(--sc-font);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+.sc-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.sc-menu > summary:hover {
+  background: var(--sc-hover);
+}
+.sc-menu[open] > summary {
+  background: var(--sc-chip);
+}
+.sc-menu > summary:focus-visible {
+  outline: none;
+  box-shadow: var(--sc-focus);
+}
+.sc-menu > summary svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.sc-menu-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 60;
+  min-width: 190px;
+  padding: 6px;
+  background: var(--sc-surface);
+  border: 1px solid var(--sc-line);
+  border-radius: var(--sc-r-md);
+  box-shadow: var(--sc-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sc-menu-list > button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 34px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--sc-r-sm);
+  background: none;
+  color: var(--sc-ink);
+  font: 500 14px/1 var(--sc-font);
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.sc-menu-list > button:hover,
+.sc-menu-list > button:focus-visible {
+  background: var(--sc-hover);
+  outline: none;
+}
+.sc-menu-list > button::after {
+  content: '';
+  width: 14px;
+  margin-left: auto;
+  text-align: right;
+  font-weight: 700;
+}
+.sc-menu-list > button[aria-pressed='true']::after {
+  content: '✓';
+}
+.sc-menu-list > button[aria-pressed='true'] {
+  font-weight: 600;
+}
+/* Language: the language's own name, then its code. */
+.sc-menu--lang .sc-menu-list > button {
+  font: 500 12px/1 var(--sc-font-mono);
+  color: var(--sc-muted);
+}
+.sc-menu--lang .sc-menu-list > button::before {
+  content: attr(title);
+  flex: 1;
+  font: 500 14px/1 var(--sc-font);
+  color: var(--sc-ink);
+}
+.sc-menu--lang .sc-menu-list > button::after {
+  color: var(--sc-ink);
+  font-family: var(--sc-font);
+}
+.sc-menu--lang .sc-menu-list > button[aria-pressed='true']::before {
+  font-weight: 600;
+}
+/* Theme: the button shows the icon of the current choice only. */
+.sc-menu--theme > summary .sc-ic {
+  display: none;
+}
+.sc-menu--theme:not(:has(.sc-menu-list [aria-pressed='true']:is([data-theme='light'], [data-theme-set='light'], [data-theme='dark'], [data-theme-set='dark']))) > summary .sc-ic-auto,
+.sc-menu--theme:has(.sc-menu-list [aria-pressed='true']:is([data-theme='light'], [data-theme-set='light'])) > summary .sc-ic-light,
+.sc-menu--theme:has(.sc-menu-list [aria-pressed='true']:is([data-theme='dark'], [data-theme-set='dark'])) > summary .sc-ic-dark {
+  display: block;
 }
 
 /* Dense consoles (Director). */
@@ -981,11 +1104,9 @@
     padding: 8px var(--sc-page-x);
     gap: 8px 12px;
   }
-  /* Phones: the tools take a second row of their own, the same in every app. */
+  /* Phones: the tools stay at the right of the first row while they fit. */
   .sc-header-tools {
-    flex-basis: 100%;
-    justify-content: flex-start;
-    margin-left: 0;
+    flex-wrap: nowrap;
   }
   .sc-header-who {
     display: none;
