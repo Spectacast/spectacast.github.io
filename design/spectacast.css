@@ -1,5 +1,5 @@
 /*
- * Spectacast design system: "Paper" (A), version 0.1.3
+ * Spectacast design system: "Paper" (A), version 0.1.5
  * One file every module copies (see design/README.md). Do not edit a module's copy:
  * change it here, then run design/sync.sh into the module.
  *
@@ -83,6 +83,7 @@
   --sc-r-sm: 6px;
   --sc-r-md: 10px;
   --sc-r-lg: 18px;
+  --sc-page-x: 24px; /* page and header margin left and right (16px on phones) */
   --sc-font: 'Inter', 'Segoe UI', system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
   --sc-font-display: 'Inter Tight', 'Inter', 'Segoe UI', system-ui, sans-serif;
   --sc-font-mono: 'JetBrains Mono', ui-monospace, 'Cascadia Mono', Consolas, monospace;
@@ -236,7 +237,7 @@
   align-items: center;
   gap: 16px;
   min-height: 56px;
-  padding: 0 20px;
+  padding: 0 var(--sc-page-x);
   background: var(--sc-bg);
   border-bottom: 1px solid var(--sc-line);
   position: sticky;
@@ -262,6 +263,95 @@
   font-style: normal;
   font-weight: 600;
   color: var(--sc-muted);
+}
+
+/* ---------- App chrome: the same in every app ----------
+   <header class="sc-header">
+     [apps.js switcher] <span class="sc-lockup">…<em>pass</em></span> [sc-badge status…]
+     <div class="sc-header-tools">
+       [sc-header-link: Contact, Sign out…] [sc-seg language EN DE ES IT] [sc-seg theme Auto Light Dark]
+     </div>
+   </header>
+   <nav class="sc-subnav"><div class="sc-tabs" role="tablist">…</div> [tools on the right]</nav>
+   <main class="sc-page">…</main>  (sc-page--narrow: one 720px column for settings and forms)
+   Language is always the sc-menu--lang button (globe + code, list of languages), theme always the
+   sc-menu--theme button (icon, list Auto Light Dark). Director's console stays dark: no theme. */
+.sc-header-tools {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.sc-header-link {
+  font: 600 13px/1 var(--sc-font);
+  height: 30px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--sc-r-sm);
+  background: none;
+  color: var(--sc-muted);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.sc-header-link svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.sc-header-link:hover {
+  color: var(--sc-ink);
+  background: var(--sc-chip);
+}
+.sc-header-who {
+  font-size: 13px;
+  color: var(--sc-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 240px;
+}
+/* The row of sections under the header. */
+.sc-subnav {
+  display: flex;
+  align-items: center;
+  gap: 8px 16px;
+  min-height: 48px;
+  padding: 8px var(--sc-page-x);
+  background: var(--sc-bg);
+  border-bottom: 1px solid var(--sc-line);
+  position: sticky;
+  top: 56px;
+  z-index: 9;
+}
+.sc-subnav > .sc-tabs {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+  min-width: 0;
+}
+.sc-subnav .sc-tab {
+  flex: none;
+  gap: 6px;
+}
+.sc-subnav-tools {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sc-page {
+  padding: var(--sc-page-x);
+}
+.sc-page--narrow {
+  max-width: calc(720px + 2 * var(--sc-page-x));
+  margin: 0 auto;
 }
 
 /* ---------- Tabs and segmented control ---------- */
@@ -316,6 +406,136 @@
 .sc-seg > button.is-on {
   background: var(--sc-ink);
   color: var(--sc-bg);
+}
+
+/* Menu button: one small button that opens a list (language, theme). It takes the same room
+   however many languages there are.
+   <details class="sc-menu sc-menu--lang"><summary aria-label="Language">[globe svg]<span class="sc-menu-now">EN</span></summary>
+     <div class="sc-menu-list" role="group"><button lang="de" title="Deutsch" aria-pressed="false">DE</button>…</div></details>
+   <details class="sc-menu sc-menu--theme"><summary aria-label="Theme">[svg.sc-ic-auto][svg.sc-ic-light][svg.sc-ic-dark]</summary>
+     <div class="sc-menu-list"><button data-theme="auto" aria-pressed="true">Auto</button>…</div></details>
+   The summary shows the pressed choice; the page closes the menu after a choice and on a click outside. */
+.sc-menu {
+  position: relative;
+  display: inline-flex;
+  flex: none;
+}
+.sc-menu > summary {
+  list-style: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  min-width: 30px;
+  padding: 0 8px;
+  border: 1px solid var(--sc-line);
+  border-radius: 8px;
+  background: var(--sc-surface);
+  color: var(--sc-ink);
+  font: 600 13px/1 var(--sc-font);
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+.sc-menu > summary::-webkit-details-marker {
+  display: none;
+}
+.sc-menu > summary:hover {
+  background: var(--sc-hover);
+}
+.sc-menu[open] > summary {
+  background: var(--sc-chip);
+}
+.sc-menu > summary:focus-visible {
+  outline: none;
+  box-shadow: var(--sc-focus);
+}
+.sc-menu > summary svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.sc-menu-list {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  z-index: 60;
+  min-width: 190px;
+  padding: 6px;
+  background: var(--sc-surface);
+  border: 1px solid var(--sc-line);
+  border-radius: var(--sc-r-md);
+  box-shadow: var(--sc-shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sc-menu-list > button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 34px;
+  padding: 0 10px;
+  border: 0;
+  border-radius: var(--sc-r-sm);
+  background: none;
+  color: var(--sc-ink);
+  font: 500 14px/1 var(--sc-font);
+  text-align: left;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.sc-menu-list > button:hover,
+.sc-menu-list > button:focus-visible {
+  background: var(--sc-hover);
+  outline: none;
+}
+.sc-menu-list > button::after {
+  content: '';
+  width: 14px;
+  margin-left: auto;
+  text-align: right;
+  font-weight: 700;
+}
+.sc-menu-list > button[aria-pressed='true']::after {
+  content: '✓';
+}
+.sc-menu-list > button[aria-pressed='true'] {
+  font-weight: 600;
+}
+/* Language: the language's own name, then its code. */
+.sc-menu--lang .sc-menu-list > button {
+  font: 500 12px/1 var(--sc-font-mono);
+  color: var(--sc-muted);
+}
+.sc-menu--lang .sc-menu-list > button::before {
+  content: attr(title);
+  flex: 1;
+  font: 500 14px/1 var(--sc-font);
+  color: var(--sc-ink);
+}
+.sc-menu--lang .sc-menu-list > button::after {
+  color: var(--sc-ink);
+  font-family: var(--sc-font);
+}
+.sc-menu--lang .sc-menu-list > button[aria-pressed='true']::before {
+  font-weight: 600;
+}
+/* Theme: the button shows the icon of the current choice only. */
+.sc-menu--theme > summary .sc-ic {
+  display: none;
+}
+.sc-menu--theme:not(:has(.sc-menu-list [aria-pressed='true']:is([data-theme='light'], [data-theme-set='light'], [data-theme='dark'], [data-theme-set='dark']))) > summary .sc-ic-auto,
+.sc-menu--theme:has(.sc-menu-list [aria-pressed='true']:is([data-theme='light'], [data-theme-set='light'])) > summary .sc-ic-light,
+.sc-menu--theme:has(.sc-menu-list [aria-pressed='true']:is([data-theme='dark'], [data-theme-set='dark'])) > summary .sc-ic-dark {
+  display: block;
+}
+
+/* Dense consoles (Director). */
+.sc-seg--sm > button {
+  height: 20px;
+  padding: 0 8px;
+  font-size: 12px;
 }
 
 /* ---------- Buttons ---------- */
@@ -876,10 +1096,38 @@
 
 /* ---------- Phone and tablet ---------- */
 @media (max-width: 720px) {
+  :root {
+    --sc-page-x: 16px;
+  }
   .sc-header {
     flex-wrap: wrap;
-    padding: 8px 16px;
+    padding: 8px var(--sc-page-x);
     gap: 8px 12px;
+  }
+  /* Phones: the tools stay at the right of the first row while they fit. */
+  .sc-header-tools {
+    flex-wrap: nowrap;
+  }
+  .sc-header-who {
+    display: none;
+  }
+  /* Contact, language and theme fit one row on a 360px phone. */
+  .sc-header-tools {
+    gap: 6px;
+  }
+  .sc-header-tools .sc-seg > button {
+    padding: 0 8px;
+  }
+  .sc-header-tools .sc-contact > span,
+  .sc-header-tools .sc-header-link--icon > span {
+    display: none;
+  }
+  /* The first row is as tall in every app, with or without the app switcher. */
+  .sc-header > .sc-lockup {
+    min-height: 40px;
+  }
+  .sc-subnav {
+    position: static;
   }
   .sc-btn,
   .sc-chip,
