@@ -34,7 +34,7 @@ Director, Meet, Mic y Translator funcionan en ordenadores que tú proporcionas. 
 - Los precios se indican en la página de precios sin IVA, con un ejemplo del total con IVA incluido. Antes de pagar, el proceso de pago muestra el total con los impuestos aplicables en tu país.
 - **Las suscripciones anuales se renuevan automáticamente** por otro año al final de cada periodo, al precio vigente en ese momento, salvo que canceles antes de la fecha de renovación. Te avisamos por correo electrónico antes de que un cambio de precio entre en vigor.
 - **Los pases de evento no se renuevan.** Empiezan en la fecha que elijas y terminan tras los días comprados.
-- **Los minutos de traducción** se cobran además del plan, por minuto de audio traducido y por idioma, como se indica en la página de precios. Los minutos incluidos que no se usen no se acumulan.
+- **Los minutos de traducción** se cobran además del plan, por minuto de audio traducido y por idioma, como se indica en la página de precios. Ningún plan incluye minutos de traducción.
 - Puedes cancelar una suscripción en cualquier momento desde el enlace de tu recibo o escribiéndonos. Seguirá activa hasta el final del periodo ya pagado.
 - **Consumidores y renovaciones.** Si eres consumidor, puedes cancelar en cualquier momento, con un mes de preaviso, una suscripción que se haya renovado automáticamente. Escríbenos a {{EMAIL}}; se reembolsa el precio correspondiente al tiempo posterior al fin de ese preaviso.
 - Los reembolsos se rigen por nuestra [Política de reembolsos]({{REFUND_URL}}), que explica también el derecho de desistimiento de 14 días de los consumidores de la UE, el EEE y el Reino Unido.

@@ -34,7 +34,7 @@ Director, Meet, Mic e Translator funzionano su computer forniti da te. Pass funz
 - I prezzi sono indicati nella pagina dei prezzi IVA esclusa, con un esempio del totale IVA inclusa. Prima del pagamento il checkout mostra il totale con le imposte dovute nel tuo paese.
 - **Gli abbonamenti annuali si rinnovano automaticamente** per un altro anno alla scadenza, al prezzo allora in vigore, salvo disdetta prima della data di rinnovo. Ti avvisiamo via email prima che un cambio di prezzo abbia effetto.
 - **I pass evento non si rinnovano.** Iniziano alla data che scegli e terminano dopo i giorni acquistati.
-- **I minuti di traduzione** si pagano in aggiunta al piano, per minuto di audio tradotto per lingua, come indicato nella pagina dei prezzi. I minuti inclusi non usati non si accumulano.
+- **I minuti di traduzione** si pagano in aggiunta al piano, per minuto di audio tradotto per lingua, come indicato nella pagina dei prezzi. Nessun piano include minuti di traduzione.
 - Puoi disdire un abbonamento in qualsiasi momento dal link nella ricevuta o scrivendoci. Resta attivo fino alla fine del periodo già pagato.
 - **Consumatori e rinnovi.** Se sei un consumatore, puoi disdire in qualsiasi momento, con un mese di preavviso, un abbonamento che si è rinnovato automaticamente. Scrivici a {{EMAIL}}; il prezzo relativo al periodo successivo alla fine del preavviso viene rimborsato.
 - I rimborsi seguono la nostra [Politica di rimborso]({{REFUND_URL}}), che spiega anche il diritto di recesso di 14 giorni dei consumatori nell'UE, nel SEE e nel Regno Unito.

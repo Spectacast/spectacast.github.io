@@ -18,7 +18,7 @@ Pass non ha bisogno di niente di tutto questo: funziona online, nel browser, e g
 | Director | il PC di regia | un browser per la dashboard |
 | Meet | ogni PC di sala | un account Zoom che possa ospitare la riunione |
 | Mic | il PC di sala e i telefoni | l'app gratuita su ogni telefono, il Wi-Fi della sede |
-| Translator | un PC di sala o il PC di regia | i minuti inclusi, o una tua chiave del motore |
+| Translator | un PC di sala o il PC di regia | minuti di traduzione a consumo, o una tua chiave del motore |
 | Pass | spectacast.com | un telefono, tablet o lettore a tastiera per ingresso |
 
 ## Configura in quest'ordine

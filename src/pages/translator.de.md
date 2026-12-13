@@ -22,6 +22,6 @@ Director startet und stoppt jeden Translator wie jedes andere Gerät, und die Be
 
 ## Engines und Minuten
 
-Translator nutzt eine KI-Sprach-Engine: heute Google Gemini oder OpenAI, und die Engine ist ein Konnektor. Pläne mit Translator enthalten 300 Minuten pro Saal; weitere Minuten werden nach Verbrauch abgerechnet, pro Minute und Sprache, oder Sie nutzen Ihren eigenen Engine-Schlüssel und zahlen die Engine direkt.
+Translator nutzt eine KI-Sprach-Engine: heute Google Gemini oder OpenAI, und die Engine ist ein Konnektor. Kein Plan enthält Übersetzungsminuten: Sie werden nach Verbrauch abgerechnet, pro Minute und Sprache, oder Sie nutzen Ihren eigenen Engine-Schlüssel und zahlen die Engine direkt.
 
 {{plans:Complete}}

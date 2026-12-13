@@ -14,7 +14,7 @@ Un cirujano en el quirófano, una ponente desde casa, las diapositivas que algui
 
 ## Cada ponencia, en el idioma de tu público
 
-Spectacast Translator escucha al ponente, y una voz de IA lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que un compañero que conozca los dos idiomas pueda comprobarla. Spectacast Complete incluye {{INCLUDED_MINUTES}} minutos de traducción por sala; los minutos adicionales se facturan según el uso.
+Spectacast Translator escucha al ponente, y una voz de IA lo dice en otro idioma: en la sala, en un canal de interpretación de la reunión o en auriculares. Cada frase se muestra tal como se oyó y como se dijo, para que un compañero que conozca los dos idiomas pueda comprobarla. Spectacast Complete incluye Translator; los minutos de traducción se facturan según el uso, por idioma.
 
 {{story:translate}}
 
@@ -49,6 +49,6 @@ Spectacast lo maneja tu equipo audiovisual o los técnicos del recinto. Si no ti
 - **Salas híbridas con ponentes remotos y teléfonos como micrófonos:** Spectacast Show.
 - **Todo, con traducción en directo:** Spectacast Complete.
 
-Para un solo congreso, elige el pase de evento: cubre un evento de hasta 7 días, por sala. Un ejemplo: un congreso de tres salas con Spectacast Complete cuesta 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} sin IVA. Eso cubre tres PC de sala, tres puertas para Pass y {{INCLUDED_MINUTES}} minutos de traducción por sala.
+Para un solo congreso, elige el pase de evento: cubre un evento de hasta 7 días, por sala. Un ejemplo: un congreso de tres salas con Spectacast Complete cuesta 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} sin IVA. Eso cubre tres PC de sala, tres puertas para Pass y Translator en cada sala; los minutos de traducción se facturan aparte, según el uso.
 
 {{fit:Pass,Show,Complete}}

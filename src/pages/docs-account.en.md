@@ -40,7 +40,7 @@ Each PC with Spectacast shows a code after you install it, such as `K7QM-3XRB`. 
 
 ## Translator minutes
 
-Plans with Translator include {{INCLUDED_MINUTES}} minutes per hall, and **Plan and PCs** shows how many you have used. Extra minutes cost {{MINUTE_PRICE}} per minute and language before VAT, billed on top of the plan. Or put your own Google or OpenAI key on the PC and pay the engine directly.
+No plan includes Translator minutes, and **Plan and PCs** shows how many you have used. Each minute costs {{MINUTE_PRICE}} per language before VAT, billed on top of the plan. Or put your own Google or OpenAI key on the PC and pay the engine directly.
 
 ## Payment and invoices
 

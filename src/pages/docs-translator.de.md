@@ -38,4 +38,4 @@ Eine Spur merkt sich, was sie getan hat. Nach einem Neustart des PCs kommt sie m
 
 ## Minuten
 
-Jede Minute, die eine Spur spricht, zählt, pro Sprache. Pläne mit Translator enthalten {{INCLUDED_MINUTES}} Minuten pro Saal; Ihr Konto zeigt, wie viele Sie verbraucht haben. Siehe [Konto und Abrechnung](/de/hilfe/konto-und-abrechnung/).
+Jede Minute, die eine Spur spricht, zählt, pro Sprache, und wird berechnet: Kein Plan enthält Übersetzungsminuten; Ihr Konto zeigt, wie viele Sie verbraucht haben. Mit Ihrem eigenen Engine-Schlüssel berechnen wir nichts. Siehe [Konto und Abrechnung](/de/hilfe/konto-und-abrechnung/).

@@ -38,4 +38,4 @@ A lane remembers what it was doing. After a restart of the PC it comes back with
 
 ## Minutes
 
-Every minute a lane speaks counts, per language. Plans with Translator include {{INCLUDED_MINUTES}} minutes per hall; your account shows how many you have used. See [Account and billing](/docs/account-and-billing/).
+Every minute a lane speaks counts, per language, and is billed: no plan includes translation minutes; your account shows how many you have used. With your own engine key nothing is billed by us. See [Account and billing](/docs/account-and-billing/).

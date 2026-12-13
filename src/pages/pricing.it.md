@@ -6,7 +6,7 @@ Paghi per sala, per i moduli che ti servono. Scegli l'**abbonamento annuale** se
 
 ## Minuti di traduzione
 
-Spectacast Translator si paga a consumo, perché ogni minuto è inviato a un motore di intelligenza artificiale. Ogni piano con Translator include {{INCLUDED_MINUTES}} minuti per sala. I minuti in più costano **{{MINUTE_PRICE}} al minuto per lingua** IVA esclusa ({{MINUTE_GROSS}} con {{VAT_WHERE}}), addebitati in aggiunta al piano. Puoi anche usare la tua chiave Google o OpenAI e pagare direttamente il motore.
+Spectacast Translator si paga a consumo, perché ogni minuto è inviato a un motore di intelligenza artificiale. Nessun piano include minuti di traduzione: costano **{{MINUTE_PRICE}} al minuto per lingua** IVA esclusa ({{MINUTE_GROSS}} con {{VAT_WHERE}}), addebitati in aggiunta al piano. Puoi anche usare la tua chiave Google o OpenAI e pagare direttamente il motore.
 
 ## Incluso in ogni piano
 

@@ -40,7 +40,7 @@ Jeder PC mit Spectacast zeigt nach der Installation einen Code, etwa `K7QM-3XRB`
 
 ## Translator-Minuten
 
-Pläne mit Translator enthalten {{INCLUDED_MINUTES}} Minuten pro Saal, und **Plan und PCs** zeigt, wie viele Sie verbraucht haben. Zusätzliche Minuten kosten {{MINUTE_PRICE}} pro Minute und Sprache ohne Mehrwertsteuer und werden zusätzlich zum Plan berechnet. Oder Sie hinterlegen Ihren eigenen Google- oder OpenAI-Schlüssel auf dem PC und zahlen die Engine direkt.
+Kein Plan enthält Translator-Minuten, und **Plan und PCs** zeigt, wie viele Sie verbraucht haben. Jede Minute kostet {{MINUTE_PRICE}} pro Sprache ohne Mehrwertsteuer und wird zusätzlich zum Plan berechnet. Oder Sie hinterlegen Ihren eigenen Google- oder OpenAI-Schlüssel auf dem PC und zahlen die Engine direkt.
 
 ## Zahlung und Rechnungen
 

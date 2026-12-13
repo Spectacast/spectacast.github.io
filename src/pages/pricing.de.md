@@ -6,7 +6,7 @@ Sie zahlen pro Saal, für die Module, die Sie brauchen. Wählen Sie ein **Jahres
 
 ## Übersetzungsminuten
 
-Spectacast Translator wird nach Verbrauch berechnet, weil jede Minute an eine KI-Engine gesendet wird. Jeder Plan mit Translator enthält {{INCLUDED_MINUTES}} Minuten pro Saal. Zusätzliche Minuten kosten **{{MINUTE_PRICE}} pro Minute und Sprache** ohne Mehrwertsteuer ({{MINUTE_GROSS}} mit {{VAT_WHERE}}) und werden zusätzlich zum Plan berechnet. Sie können auch Ihren eigenen Google- oder OpenAI-Schlüssel verwenden und zahlen die Engine dann direkt.
+Spectacast Translator wird nach Verbrauch berechnet, weil jede Minute an eine KI-Engine gesendet wird. Kein Plan enthält Übersetzungsminuten: Sie kosten **{{MINUTE_PRICE}} pro Minute und Sprache** ohne Mehrwertsteuer ({{MINUTE_GROSS}} mit {{VAT_WHERE}}) und werden zusätzlich zum Plan berechnet. Sie können auch Ihren eigenen Google- oder OpenAI-Schlüssel verwenden und zahlen die Engine dann direkt.
 
 ## In jedem Plan enthalten
 

@@ -18,7 +18,7 @@ Pass braucht nichts davon: Es läuft online im Browser, und die Zugänge sind Te
 | Director | dem Regie-PC | einen Browser für das Dashboard |
 | Meet | jedem Saal-PC | ein Zoom-Konto, das das Meeting veranstalten kann |
 | Mic | dem Saal-PC und den Telefonen | die kostenlose App auf jedem Telefon, das WLAN der Location |
-| Translator | einem Saal-PC oder dem Regie-PC | die enthaltenen Minuten oder Ihren eigenen Engine-Schlüssel |
+| Translator | einem Saal-PC oder dem Regie-PC | Übersetzungsminuten nach Verbrauch oder Ihren eigenen Engine-Schlüssel |
 | Pass | spectacast.com | ein Telefon, Tablet oder Tastatur-Scanner pro Zugang |
 
 ## In dieser Reihenfolge einrichten

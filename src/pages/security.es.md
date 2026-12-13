@@ -41,7 +41,7 @@ Las salas y la sala de control siguen trabajando por la red del propio recinto, 
 | Proveedor | Para qué | Dónde |
 |---|---|---|
 | **Hetzner Online GmbH** | Alojamiento de Pass, del servidor de cuentas y de licencias y de este sitio web | Unión Europea |
-| **Google (Gemini API) y OpenAI (Realtime API)** | Traducción de voz, cuando usas los minutos incluidos en tu plan | Puede ser fuera de la Unión Europea, incluidos los Estados Unidos |
+| **Google (Gemini API) y OpenAI (Realtime API)** | Traducción de voz, cuando usas nuestros minutos de traducción | Puede ser fuera de la Unión Europea, incluidos los Estados Unidos |
 | **Brevo (Sendinblue SAS)** | Envío de los correos de tu cuenta y de las acreditaciones que Pass envía por correo electrónico a los asistentes | Francia |
 | **Porkbun, LLC** | Reenvío del correo enviado a nuestras direcciones de spectacast.com | Estados Unidos |
 

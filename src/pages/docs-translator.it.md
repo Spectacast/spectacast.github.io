@@ -38,4 +38,4 @@ Una corsia ricorda cosa stava facendo. Dopo un riavvio del PC torna con lo stess
 
 ## Minuti
 
-Ogni minuto in cui una corsia parla conta, per lingua. I piani con Translator includono {{INCLUDED_MINUTES}} minuti per sala; il tuo account mostra quanti ne hai usati. Vedi [Account e fatturazione](/it/guida/account-e-fatturazione/).
+Ogni minuto in cui una corsia parla conta, per lingua, e si paga: nessun piano include minuti di traduzione; il tuo account mostra quanti ne hai usati. Con una tua chiave del motore non ti addebitiamo nulla. Vedi [Account e fatturazione](/it/guida/account-e-fatturazione/).

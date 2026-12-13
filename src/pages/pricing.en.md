@@ -6,7 +6,7 @@ Pay per hall, for the modules you need. Take a **yearly subscription** if you ru
 
 ## Translation minutes
 
-Spectacast Translator is charged by use, because every minute is sent to an AI engine. Each plan with Translator includes {{INCLUDED_MINUTES}} minutes per hall. Extra minutes cost **{{MINUTE_PRICE}} per minute per language** before VAT ({{MINUTE_GROSS}} with {{VAT_WHERE}}), billed on top of the plan. You can also use your own Google or OpenAI key, and then pay the engine directly.
+Spectacast Translator is charged by use, because every minute is sent to an AI engine. No plan includes translation minutes: they cost **{{MINUTE_PRICE}} per minute per language** before VAT ({{MINUTE_GROSS}} with {{VAT_WHERE}}), billed on top of the plan. You can also use your own Google or OpenAI key, and then pay the engine directly.
 
 ## Included in every plan
 
