@@ -12,7 +12,7 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[email provider]',
         'REFUND_DAYS': '14',
-        'MINUTE_PRICE': '€ 0.10',
+        'MINUTE_PRICE': '€ 0.30',
     },
     'de': {
         'SELLER': 'Spectacast',
@@ -22,7 +22,7 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[E-Mail-Anbieter]',
         'REFUND_DAYS': '14',
-        'MINUTE_PRICE': '0,10 €',
+        'MINUTE_PRICE': '0,30 €',
     },
     'es': {
         'SELLER': 'Spectacast',
@@ -32,7 +32,7 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[proveedor de correo]',
         'REFUND_DAYS': '14',
-        'MINUTE_PRICE': '0,10 €',
+        'MINUTE_PRICE': '0,30 €',
     },
     'it': {
         'SELLER': 'Spectacast',
@@ -42,7 +42,7 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[fornitore email]',
         'REFUND_DAYS': '14',
-        'MINUTE_PRICE': '€ 0,10',
+        'MINUTE_PRICE': '€ 0,30',
     },
 }
 
@@ -115,7 +115,7 @@ PLANS = {
 # Prices before VAT, in euros: (yearly, event pass). Private buyers pay VAT on top, so every price is also shown
 # with the VAT of one example country per language (decided 18 Nov 2026: individuals can buy as well as businesses).
 PRICES = {'Pass': (490, 90), 'Director': (590, 150), 'Show': (1200, 290), 'Complete': (1800, 390)}
-MINUTE = Decimal('0.10')
+MINUTE = Decimal('0.30')
 VAT = {'en': 19, 'de': 19, 'es': 21, 'it': 22}  # Germany, Germany, Spain, Italy
 VAT_WHERE = {'en': '19% VAT in Germany', 'de': '19\u00a0% Mehrwertsteuer in Deutschland',
              'es': 'el 21\u00a0% de IVA de España', 'it': "l'IVA italiana al 22%"}
