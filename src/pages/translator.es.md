@@ -22,6 +22,6 @@ Director inicia y detiene cada Translator como cualquier otro dispositivo, y la 
 
 ## Motores y minutos
 
-Translator usa un motor de voz con IA: hoy Google Gemini u OpenAI, y el motor es un conector. Los planes con Translator incluyen 300 minutos por sala; los minutos adicionales se facturan según el uso, por minuto e idioma, o puedes usar tu propia clave del motor y pagar al motor directamente.
+Translator usa un motor de voz con IA: hoy Google Gemini u OpenAI, y el motor es un conector. Ningún plan incluye minutos de traducción: se facturan según el uso, por minuto e idioma, o puedes usar tu propia clave del motor y pagar al motor directamente.
 
 {{plans:Complete}}

@@ -14,7 +14,7 @@ Ein Chirurg im OP, eine Rednerin zu Hause, die Folien, die jemand teilt: Alle er
 
 ## Jeder Vortrag in der Sprache Ihres Publikums
 
-Spectacast Translator hört der Rednerin zu, und eine KI-Stimme spricht, was sie sagt, in einer anderen Sprache: im Saal, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, so kann eine Kollegin, die beide Sprachen beherrscht, ihn prüfen. Spectacast Complete enthält {{INCLUDED_MINUTES}} Übersetzungsminuten pro Saal; weitere Minuten werden nach Verbrauch berechnet.
+Spectacast Translator hört der Rednerin zu, und eine KI-Stimme spricht, was sie sagt, in einer anderen Sprache: im Saal, auf einem Dolmetschkanal des Meetings oder in die Kopfhörer. Jeder Satz wird so gezeigt, wie er gehört und wie er gesagt wurde, so kann eine Kollegin, die beide Sprachen beherrscht, ihn prüfen. Spectacast Complete enthält Translator; die Übersetzungsminuten werden nach Verbrauch berechnet, pro Sprache.
 
 {{story:translate}}
 
@@ -49,6 +49,6 @@ Spectacast wird von Ihrem AV-Team oder von den Technikern der Location bedient. 
 - **Hybride Säle mit zugeschalteten Vortragenden und Telefonen als Mikrofone:** Spectacast Show.
 - **Alles zusammen, mit Live-Übersetzung:** Spectacast Complete.
 
-Für einen einzelnen Kongress nehmen Sie den Event-Pass: Er gilt für eine Veranstaltung von bis zu 7 Tagen, pro Saal. Ein Beispiel: Ein Kongress mit drei Sälen und Spectacast Complete kostet 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} ohne Mehrwertsteuer. Das deckt drei Saal-PCs, drei Eingänge für Pass und {{INCLUDED_MINUTES}} Übersetzungsminuten pro Saal ab.
+Für einen einzelnen Kongress nehmen Sie den Event-Pass: Er gilt für eine Veranstaltung von bis zu 7 Tagen, pro Saal. Ein Beispiel: Ein Kongress mit drei Sälen und Spectacast Complete kostet 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} ohne Mehrwertsteuer. Das deckt drei Saal-PCs, drei Eingänge für Pass und Translator in jedem Saal ab; Übersetzungsminuten werden zusätzlich nach Verbrauch berechnet.
 
 {{fit:Pass,Show,Complete}}

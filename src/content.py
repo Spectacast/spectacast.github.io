@@ -12,7 +12,6 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[email provider]',
         'REFUND_DAYS': '14',
-        'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '€ 0.10',
     },
     'de': {
@@ -23,7 +22,6 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[E-Mail-Anbieter]',
         'REFUND_DAYS': '14',
-        'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '0,10 €',
     },
     'es': {
@@ -34,7 +32,6 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[proveedor de correo]',
         'REFUND_DAYS': '14',
-        'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '0,10 €',
     },
     'it': {
@@ -45,7 +42,6 @@ VALUES = {
         'EMAIL': 'support@spectacast.com', 'PRIVACY_EMAIL': 'privacy@spectacast.com',
         'EMAIL_PROVIDER': '[fornitore email]',
         'REFUND_DAYS': '14',
-        'INCLUDED_MINUTES': '300',
         'MINUTE_PRICE': '€ 0,10',
     },
 }
@@ -65,7 +61,7 @@ PLANS = {
               'Mic: phones as wireless mics and talkback', 'Connectors for OBS, NDI, Sennheiser EW-DX, MIDI and more', 'Works offline in the hall']),
             ('Complete', 'Everything, with live translation.', 'All five modules',
              ['Everything in Show', 'Everything in Pass', 'Translator: live speech translation into other languages',
-              '300 translation minutes per hall included', 'Extra minutes billed by use']),
+              'Translation minutes billed by use, per language', 'Or use your own Google or OpenAI key']),
         ]},
     'de': {
         'year': 'Jährlich', 'event': 'Event-Pass', 'per_year': 'pro Saal / Jahr', 'per_event': 'pro Saal / Event, bis zu 7 Tage',
@@ -81,7 +77,7 @@ PLANS = {
               'Mic: Telefone als Funkmikrofone und Intercom', 'Konnektoren für OBS, NDI, Sennheiser EW-DX, MIDI und mehr', 'Funktioniert offline im Saal']),
             ('Complete', 'Alles, mit Live-Übersetzung.', 'Alle fünf Module',
              ['Alles aus Show', 'Alles aus Pass', 'Translator: Live-Übersetzung von Sprache in andere Sprachen',
-              '300 Übersetzungsminuten pro Saal enthalten', 'Zusätzliche Minuten nach Verbrauch']),
+              'Übersetzungsminuten nach Verbrauch, pro Sprache', 'Oder Ihr eigener Google- oder OpenAI-Schlüssel']),
         ]},
     'es': {
         'year': 'Anual', 'event': 'Pase de evento', 'per_year': 'por sala / año', 'per_event': 'por sala / evento, hasta 7 días',
@@ -97,7 +93,7 @@ PLANS = {
               'Mic: teléfonos como micrófonos inalámbricos e intercomunicador', 'Conectores para OBS, NDI, Sennheiser EW-DX, MIDI y más', 'Funciona sin conexión en la sala']),
             ('Complete', 'Todo, con traducción en directo.', 'Los cinco módulos',
              ['Todo lo de Show', 'Todo lo de Pass', 'Translator: traducción de voz en directo a otros idiomas',
-              '300 minutos de traducción por sala incluidos', 'Minutos adicionales según el uso']),
+              'Minutos de traducción según el uso, por idioma', 'O tu propia clave de Google o de OpenAI']),
         ]},
     'it': {
         'year': 'Annuale', 'event': 'Pass evento', 'per_year': 'per sala / anno', 'per_event': 'per sala / evento, fino a 7 giorni',
@@ -113,7 +109,7 @@ PLANS = {
               'Mic: telefoni come radiomicrofoni e intercom', 'Connettori per OBS, NDI, Sennheiser EW-DX, MIDI e altri', 'Funziona offline in sala']),
             ('Complete', 'Tutto, con la traduzione simultanea.', 'Tutti e cinque i moduli',
              ['Tutto di Show', 'Tutto di Pass', 'Translator: traduzione simultanea del parlato in altre lingue',
-              '300 minuti di traduzione per sala inclusi', 'Minuti in più a consumo']),
+              'Minuti di traduzione a consumo, per lingua', 'Oppure la tua chiave Google o OpenAI']),
         ]},
 }
 # Prices before VAT, in euros: (yearly, event pass). Private buyers pay VAT on top, so every price is also shown

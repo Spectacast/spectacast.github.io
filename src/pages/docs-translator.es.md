@@ -38,4 +38,4 @@ Una pista recuerda lo que estaba haciendo. Tras un reinicio del PC vuelve con la
 
 ## Minutos
 
-Cada minuto que habla una pista cuenta, por idioma. Los planes con Translator incluyen {{INCLUDED_MINUTES}} minutos por sala; tu cuenta muestra cuántos has usado. Consulta [Cuenta y facturación](/es/ayuda/cuenta-y-facturacion/).
+Cada minuto que habla una pista cuenta, por idioma, y se factura: ningún plan incluye minutos de traducción; tu cuenta muestra cuántos has usado. Con tu propia clave del motor no te facturamos nada. Consulta [Cuenta y facturación](/es/ayuda/cuenta-y-facturacion/).

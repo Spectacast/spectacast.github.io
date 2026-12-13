@@ -34,7 +34,7 @@ Director, Meet, Mic und Translator laufen auf Computern, die Sie bereitstellen. 
 - Die Preise stehen auf der Preisseite ohne Mehrwertsteuer, mit einem Beispiel für den Gesamtpreis einschließlich Mehrwertsteuer. Vor der Zahlung zeigt der Checkout den Gesamtpreis mit den in Ihrem Land geltenden Steuern.
 - **Jahresabonnements verlängern sich automatisch** am Ende jeder Laufzeit um ein weiteres Jahr, zum dann gültigen Preis, sofern Sie nicht vor dem Verlängerungsdatum kündigen. Bevor eine Preisänderung wirksam wird, informieren wir Sie per E-Mail.
 - **Event-Pässe verlängern sich nicht.** Sie beginnen an dem von Ihnen gewählten Datum und enden nach den gekauften Tagen.
-- **Übersetzungsminuten** werden zusätzlich zum Plan berechnet, je Minute übersetzten Tons und je Sprache, wie auf der Preisseite angegeben. Nicht genutzte enthaltene Minuten verfallen.
+- **Übersetzungsminuten** werden zusätzlich zum Plan berechnet, je Minute übersetzten Tons und je Sprache, wie auf der Preisseite angegeben. Kein Plan enthält Übersetzungsminuten.
 - Sie können ein Abonnement jederzeit über den Link in Ihrer Quittung oder per Nachricht an uns kündigen. Es bleibt dann bis zum Ende der bereits bezahlten Laufzeit aktiv.
 - **Verbraucher und Verlängerungen.** Wenn Sie Verbraucher sind, können Sie ein Abonnement, das sich automatisch verlängert hat, jederzeit mit einer Frist von einem Monat kündigen. Schreiben Sie uns an {{EMAIL}}; der Preis für die Zeit nach Ablauf dieser Frist wird erstattet.
 - Erstattungen richten sich nach unserer [Erstattungsrichtlinie]({{REFUND_URL}}). Dort ist auch das 14-tägige Widerrufsrecht erklärt, das Verbraucher in der EU, im EWR und im Vereinigten Königreich haben.

@@ -22,6 +22,6 @@ Director starts and stops each Translator like any other device, and the control
 
 ## Engines and minutes
 
-Translator uses an AI speech engine: Google Gemini or OpenAI today, and the engine is a connector. Plans with Translator include 300 minutes per hall; more minutes are billed by use, per minute and language, or you can use your own engine key and pay the engine directly.
+Translator uses an AI speech engine: Google Gemini or OpenAI today, and the engine is a connector. No plan includes translation minutes: they are billed by use, per minute and language, or you can use your own engine key and pay the engine directly.
 
 {{plans:Complete}}

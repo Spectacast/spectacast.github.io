@@ -40,7 +40,7 @@ Cada PC con Spectacast muestra un código tras instalarlo, como `K7QM-3XRB`. Esc
 
 ## Minutos de Translator
 
-Los planes con Translator incluyen {{INCLUDED_MINUTES}} minutos por sala, y **Plan y PC** muestra cuántos has usado. Los minutos adicionales cuestan {{MINUTE_PRICE}} por minuto e idioma sin IVA, facturados aparte del plan. O pon tu propia clave de Google o de OpenAI en el PC y paga el motor directamente.
+Ningún plan incluye minutos de Translator, y **Plan y PC** muestra cuántos has usado. Cada minuto cuesta {{MINUTE_PRICE}} por idioma sin IVA, facturado aparte del plan. O pon tu propia clave de Google o de OpenAI en el PC y paga el motor directamente.
 
 ## Pago y facturas
 

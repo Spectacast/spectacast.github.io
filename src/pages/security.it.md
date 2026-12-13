@@ -41,7 +41,7 @@ Le sale e la regia continuano a lavorare sulla rete della sede, e una licenza a 
 | Fornitore | Per cosa | Dove |
 |---|---|---|
 | **Hetzner Online GmbH** | Hosting di Pass, del server degli account e delle licenze e di questo sito | Unione Europea |
-| **Google (Gemini API) e OpenAI (Realtime API)** | Traduzione del parlato, quando usi i minuti inclusi nel piano | Anche fuori dall'Unione Europea, Stati Uniti compresi |
+| **Google (Gemini API) e OpenAI (Realtime API)** | Traduzione del parlato, quando usi i nostri minuti di traduzione | Anche fuori dall'Unione Europea, Stati Uniti compresi |
 | **Brevo (Sendinblue SAS)** | Invio delle email del tuo account e dei badge che Pass invia per email ai partecipanti | Francia |
 | **Porkbun, LLC** | Inoltro delle email inviate ai nostri indirizzi spectacast.com | Stati Uniti |
 

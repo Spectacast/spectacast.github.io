@@ -18,7 +18,7 @@ Pass needs none of this: it runs online, in the browser, and the doors are phone
 | Director | the control-room PC | a browser for the dashboard |
 | Meet | each hall PC | a Zoom account that can host the meeting |
 | Mic | the hall PC, and the phones | the free app on each phone, the venue's Wi-Fi |
-| Translator | a hall PC or the control-room PC | the included minutes, or your own engine key |
+| Translator | a hall PC or the control-room PC | translation minutes billed by use, or your own engine key |
 | Pass | spectacast.com | a phone, tablet or keyboard scanner per door |
 
 ## Set it up in this order

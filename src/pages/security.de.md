@@ -41,7 +41,7 @@ Die Säle und die Regie arbeiten über das Netzwerk des Veranstaltungsorts weite
 | Anbieter | Wofür | Wo |
 |---|---|---|
 | **Hetzner Online GmbH** | Hosting von Pass, des Konto- und Lizenzservers und dieser Website | Europäische Union |
-| **Google (Gemini API) und OpenAI (Realtime API)** | Sprachübersetzung, wenn Sie die im Plan enthaltenen Minuten nutzen | Auch außerhalb der Europäischen Union möglich, einschließlich der Vereinigten Staaten |
+| **Google (Gemini API) und OpenAI (Realtime API)** | Sprachübersetzung, wenn Sie unsere Übersetzungsminuten nutzen | Auch außerhalb der Europäischen Union möglich, einschließlich der Vereinigten Staaten |
 | **Brevo (Sendinblue SAS)** | Versand der E-Mails Ihres Kontos und der Badges, die Pass per E-Mail an Teilnehmer schickt | Frankreich |
 | **Porkbun, LLC** | Weiterleitung von E-Mails an unsere spectacast.com-Adressen | Vereinigte Staaten |
 

@@ -41,7 +41,7 @@ The halls and the control room keep working over the venue's own network, and a 
 | Provider | What for | Where |
 |---|---|---|
 | **Hetzner Online GmbH** | Hosting of Pass, the account and licence server and this website | European Union |
-| **Google (Gemini API) and OpenAI (Realtime API)** | Speech translation, when you use the minutes included in your plan | May be outside the European Union, including the United States |
+| **Google (Gemini API) and OpenAI (Realtime API)** | Speech translation, when you use our translation minutes | May be outside the European Union, including the United States |
 | **Brevo (Sendinblue SAS)** | Sending the emails of your account and the badges that Pass emails to attendees | France |
 | **Porkbun, LLC** | Forwarding email sent to our spectacast.com addresses | United States |
 

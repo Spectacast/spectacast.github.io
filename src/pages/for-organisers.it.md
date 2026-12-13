@@ -14,7 +14,7 @@ Un chirurgo in sala operatoria, una relatrice da casa, le slide che qualcuno con
 
 ## Ogni intervento nella lingua del tuo pubblico
 
-Spectacast Translator ascolta il relatore, e una voce IA ripete quello che dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così un collega che conosce entrambe le lingue può controllarla. Spectacast Complete include {{INCLUDED_MINUTES}} minuti di traduzione per sala; i minuti in più si pagano a consumo.
+Spectacast Translator ascolta il relatore, e una voce IA ripete quello che dice in un'altra lingua: in sala, su un canale di interpretariato della riunione o in cuffia. Ogni frase è mostrata come sentita e come detta, così un collega che conosce entrambe le lingue può controllarla. Spectacast Complete include Translator; i minuti di traduzione si pagano a consumo, per lingua.
 
 {{story:translate}}
 
@@ -49,6 +49,6 @@ Spectacast viene gestito dal tuo service audio-video o dai tecnici della sede. S
 - **Sale ibride con relatori remoti e telefoni come microfoni:** Spectacast Show.
 - **Tutto, con la traduzione simultanea:** Spectacast Complete.
 
-Per un singolo congresso scegli il pass evento: copre un evento fino a 7 giorni, per sala. Un esempio: un congresso con tre sale e Spectacast Complete costa 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} IVA esclusa. Copre tre PC di sala, tre ingressi per Pass e {{INCLUDED_MINUTES}} minuti di traduzione per sala.
+Per un singolo congresso scegli il pass evento: copre un evento fino a 7 giorni, per sala. Un esempio: un congresso con tre sale e Spectacast Complete costa 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} IVA esclusa. Copre tre PC di sala, tre ingressi per Pass e Translator in ogni sala; i minuti di traduzione si pagano a parte, a consumo.
 
 {{fit:Pass,Show,Complete}}

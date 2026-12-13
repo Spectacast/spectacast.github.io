@@ -59,7 +59,7 @@ The engine returns translated audio and a written transcript. Translator shows t
 
 While the check for flipped meaning is switched on, Translator also sends the written transcript of the last minute to a text model, which flags the places where the translation says something different from the speaker: a model of Google or, when the customer has set an Anthropic key on the computer, of Anthropic (Anthropic, PBC). The check can be switched off for each lane.
 
-When the plan includes translation minutes, the program uses **our** engine account: the engine processes the speech as our sub-processor, and **we act as processor for the event organiser**, who is the controller of the speakers' voices. When the customer uses **its own** engine keys, the customer contracts with the engine directly and we receive nothing.
+When you use our translation minutes, the program uses **our** engine account: the engine processes the speech as our sub-processor, and **we act as processor for the event organiser**, who is the controller of the speakers' voices. When the customer uses **its own** engine keys, the customer contracts with the engine directly and we receive nothing.
 
 What the engines do with it: under their API terms as published on 17 November 2026, neither Google nor OpenAI uses this API data to train its general models. Both keep it for a limited time to detect abuse, then delete it: OpenAI up to 30 days, Google up to 55 days. We keep the optional request logging of our Google project switched off. Their servers may be outside the EU (including the United States); transfers rely on the EU-US Data Privacy Framework and the European Commission's Standard Contractual Clauses.
 

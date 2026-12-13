@@ -14,7 +14,7 @@ A surgeon in the operating room, a speaker at home, the slides someone shares: e
 
 ## Every talk in the language of your audience
 
-Spectacast Translator listens to the speaker, and an AI voice says it in another language: in the hall, on an interpretation channel of the meeting, or in headsets. Every sentence is shown as heard and as said, so a colleague who knows both languages can check it. Spectacast Complete includes {{INCLUDED_MINUTES}} minutes of translation per hall; more minutes are billed by use.
+Spectacast Translator listens to the speaker, and an AI voice says it in another language: in the hall, on an interpretation channel of the meeting, or in headsets. Every sentence is shown as heard and as said, so a colleague who knows both languages can check it. Spectacast Complete includes Translator; the translation minutes are billed by use, per language.
 
 {{story:translate}}
 
@@ -49,6 +49,6 @@ Spectacast is run by your AV team or by the venue's technicians. If you have nei
 - **Hybrid halls with remote speakers and phone microphones:** Spectacast Show.
 - **All of it, with live translation:** Spectacast Complete.
 
-For a single congress, take the event pass: it covers one event of up to 7 days, per hall. An example: a three-hall congress with Spectacast Complete costs 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} before VAT. That covers three hall PCs, three doors for Pass and {{INCLUDED_MINUTES}} minutes of translation per hall.
+For a single congress, take the event pass: it covers one event of up to 7 days, per hall. An example: a three-hall congress with Spectacast Complete costs 3 × {{EVENT_COMPLETE}} = {{EVENT_COMPLETE_X3}} before VAT. That covers three hall PCs, three doors for Pass and Translator in every hall; translation minutes are billed on top, by use.
 
 {{fit:Pass,Show,Complete}}

@@ -34,7 +34,7 @@ Director, Meet, Mic and Translator run on computers you provide. Pass runs on ou
 - Prices are shown on the pricing page before VAT, with an example of the total including VAT. Before you pay, the checkout shows the total with the taxes that apply in your country.
 - **Yearly subscriptions renew automatically** for another year at the end of each period, at the price then in force, unless you cancel before the renewal date. We tell you by email before a price change takes effect.
 - **Event passes do not renew.** They start on the date you choose and end after the days you bought.
-- **Translation minutes** are charged on top of the plan, by the minute of translated audio per language, as shown on the pricing page. Unused included minutes do not carry over.
+- **Translation minutes** are charged on top of the plan, by the minute of translated audio per language, as shown on the pricing page. No plan includes translation minutes.
 - You can cancel a subscription at any time from the link in your receipt or by writing to us. It then stays active until the end of the period already paid.
 - **Consumers and renewals.** If you are a consumer, you can cancel a subscription that has renewed automatically at any time with one month's notice. Write to us at {{EMAIL}}; the price for the time after the end of that notice is refunded.
 - Refunds follow our [Refund Policy]({{REFUND_URL}}), which also explains the 14-day right of withdrawal of consumers in the EU, the EEA and the United Kingdom.
