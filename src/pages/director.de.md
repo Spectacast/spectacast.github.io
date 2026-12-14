@@ -44,7 +44,7 @@ Nichts auf dem Dashboard ist fest. Panels entstehen im Editor aus Blöcken, Rege
 
 ## Für den Saal gebaut
 
-Director läuft auf einem PC in der Regie und spricht mit den Saal-PCs über das eigene Netzwerk der Location, so läuft eine Veranstaltung weiter, wenn das Internet ausfällt. Die Flotten-Seite zeigt PC, Meeting und Ausgang jedes Saals auf einen Blick; Panels bestehen aus Bausteinen, ein neuer Saal ist also eine weitere Kopie, kein neues Design. Das Dashboard spricht Deutsch, Englisch, Spanisch und Italienisch.
+Director läuft auf einem Windows-PC oder Mac in der Regie und spricht mit den Saal-PCs über das eigene Netzwerk der Location, so läuft eine Veranstaltung weiter, wenn das Internet ausfällt. Die Flotten-Seite zeigt PC, Meeting und Ausgang jedes Saals auf einen Blick; Panels bestehen aus Bausteinen, ein neuer Saal ist also eine weitere Kopie, kein neues Design. Das Dashboard spricht Deutsch, Englisch, Spanisch und Italienisch. Vor der Show sagt das Abzeichen **Bereit** im Kopf, ob jeder Saal bereit ist, und was sonst zu beheben ist.
 
 {{closeup:director-fleet|Nahaufnahme der Flotten-Seite von Director: vier Säle, jeder online und im Meeting, mit Mikrofonpegeln und Warteraum|**Der PC jedes Saals**: online und in seinem Meeting.|**Wer spricht**: ein Balken pro Mikrofon, live.|**Der Warteraum**: von hier aus alle zulassen oder ihn ein- und ausschalten.}}
 

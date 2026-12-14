@@ -10,7 +10,8 @@ Spectacast Translator si paga a consumo, perché ogni minuto è inviato a un mot
 
 ## Incluso in ogni piano
 
-- Aggiornamenti del software finché il piano è attivo
+- Aggiornamenti del software finché il piano è attivo, proposti dall'icona di Spectacast su ogni computer
+- I programmi per Windows e per Mac
 - Assistenza via email a {{EMAIL}}
 - App Spectacast Mic per Android e iOS, gratuite per tutti
 - Funziona offline: una sala che perde internet continua a funzionare per un periodo di tolleranza

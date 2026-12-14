@@ -4,7 +4,7 @@
 
 ## What you need
 
-- A Windows PC in the hall or the control room, installed by Spectacast Setup and activated in your account.
+- A Windows PC or a Mac in the hall or the control room, installed by Spectacast Setup or Spectacast for Mac and activated in your account.
 - A plan with Translator: its minutes come with the PC's licence, with nothing to set up. Or your own Google Gemini or OpenAI key.
 - An input with the speaker's voice: a microphone, the mixer, a phone through [Mic](/docs/mic/), or a feed over NDI.
 

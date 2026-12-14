@@ -46,10 +46,14 @@ Spectacast Pass funciona en el navegador. Cada acreditación lleva un código QR
 
 {{story:cert}}
 
+## En la línea de tiempo: el programa de todas las salas
+
+Spectacast Program, que viene con Pass, lleva el orden del día: las listas de ponencias y cirugías en directo de los organizadores, colocadas en cada pantalla y a cada hora. Quien lleva el programa prepara el siguiente elemento y lo pone en el aire, y Director pone la escena y los rótulos adecuados en la sala adecuada. Después, el programa real sale con las horas previstas y las reales. [Más sobre Program](/es/productos/program/)
+
 ## Qué necesitas
 
-- Un PC con Windows 10 u 11 en cada sala, y uno en la sala de control
-- OBS Studio en cada PC de sala. Es gratuito.
+- Un PC con Windows 10 u 11, o un Mac con chip de Apple, en cada sala, y uno en la sala de control
+- OBS Studio en cada ordenador de sala. Es gratuito, y Setup lo instala en Windows.
 - Una cuenta de Zoom que pueda organizar las reuniones
 - Una sola red para todos los PC
 - Para Mic: la wifi del recinto y la app gratuita en cada teléfono
@@ -57,8 +61,8 @@ Spectacast Pass funciona en el navegador. Cada acreditación lleva un código QR
 
 ## Configúralo en tres pasos
 
-1. **Instala.** Ejecuta Spectacast Setup en cada PC y elige Control room (sala de control) o Hall PC (PC de sala). Instala lo que necesita ese PC.
-2. **Conecta.** Cada PC muestra un código. Escríbelo en tu cuenta para activar el PC; luego abre el panel y conecta tus salas, a partir del show de ejemplo.
+1. **Instala.** Ejecuta Spectacast Setup en cada PC y elige Sala de control o PC de sala, o Todo en este PC para empezar con uno. En un Mac, abre Spectacast para Mac. Instala lo que necesita ese ordenador.
+2. **Conecta.** Activa cada PC con un clic en el navegador; luego abre el panel y conecta tus salas, a partir del show de ejemplo. La insignia «Listo» dice qué falta todavía.
 3. **Dirige la jornada.** Sigue todas las salas en una sola pantalla. Las reglas admiten a los ponentes, hacen el relevo entre ellos y encaminan el sonido.
 
 El orden completo, PC por PC, está en [Primeros pasos](/es/ayuda/primeros-pasos/).

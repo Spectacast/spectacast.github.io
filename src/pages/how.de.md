@@ -46,10 +46,14 @@ Spectacast Pass läuft im Browser. Jedes Badge trägt einen QR-Code; an jedem Ei
 
 {{story:cert}}
 
+## Auf der Zeitleiste: das Programm aller Säle
+
+Spectacast Program, das zu Pass gehört, führt den Ablauf: die Listen der Vorträge und Live-OPs der Veranstalter, auf jeden Bildschirm und jede Uhrzeit gelegt. Wer das Programm führt, bereitet den nächsten Punkt vor und schickt ihn auf Sendung, und Director bringt die richtige Szene und die richtigen Titel in den richtigen Saal. Danach gibt es das tatsächliche Programm mit geplanten und tatsächlichen Zeiten. [Mehr über Program](/de/produkte/program/)
+
 ## Was Sie brauchen
 
-- Ein PC mit Windows 10 oder 11 in jedem Saal und einer in der Regie
-- OBS Studio auf jedem Saal-PC. Es ist kostenlos.
+- Ein PC mit Windows 10 oder 11 oder ein Mac mit Apple-Chip in jedem Saal und einer in der Regie
+- OBS Studio auf jedem Saal-Computer. Es ist kostenlos, und Setup installiert es unter Windows.
 - Ein Zoom-Konto, das die Meetings veranstalten kann
 - Ein Netzwerk für alle PCs
 - Für Mic: das WLAN der Location und die kostenlose App auf jedem Telefon
@@ -57,8 +61,8 @@ Spectacast Pass läuft im Browser. Jedes Badge trägt einen QR-Code; an jedem Ei
 
 ## In drei Schritten eingerichtet
 
-1. **Installieren.** Führen Sie Spectacast Setup auf jedem PC aus und wählen Sie Control room (Regie) oder Hall PC (Saal-PC). Es installiert, was dieser PC braucht.
-2. **Verbinden.** Jeder PC zeigt einen Code. Geben Sie ihn in Ihrem Konto ein, um den PC zu aktivieren, öffnen Sie dann das Dashboard und verbinden Sie Ihre Säle, ausgehend von der Beispiel-Show.
+1. **Installieren.** Führen Sie Spectacast Setup auf jedem PC aus und wählen Sie Regie oder Saal-PC, oder für den Anfang Alles auf diesem PC. Auf einem Mac öffnen Sie Spectacast für Mac. Es installiert, was dieser Computer braucht.
+2. **Verbinden.** Aktivieren Sie jeden PC mit einem Klick im Browser, öffnen Sie dann das Dashboard und verbinden Sie Ihre Säle, ausgehend von der Beispiel-Show. Das Abzeichen „Bereit“ sagt, was noch fehlt.
 3. **Die Show fahren.** Verfolgen Sie alle Säle auf einem Bildschirm. Die Regeln lassen Vortragende ins Meeting, übergeben von einer Person zur nächsten und leiten den Ton.
 
 Die vollständige Reihenfolge, PC für PC, steht unter [Erste Schritte](/de/hilfe/erste-schritte/).

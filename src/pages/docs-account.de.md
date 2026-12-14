@@ -2,7 +2,7 @@
 
 <p class="lede">Ihre Organisation in Spectacast Account: die Personen darin, der Plan, die PCs, die ihn nutzen, Zahlung und Kündigung.</p>
 
-Spectacast Account finden Sie unter [spectacast.com/account](/account/). Ein Konto kann zu mehreren Organisationen gehören, zum Beispiel zu Ihrer Firma und zur Veranstaltung eines Kunden.
+Spectacast Account finden Sie unter [spectacast.com/account](/account/). Ein Konto kann zu mehreren Organisationen gehören, zum Beispiel zu Ihrer Firma und zur Veranstaltung eines Kunden. Jede Person kann dort mit einer E-Mail-Adresse ein kostenloses Konto anlegen.
 
 ## Personen und Rollen
 
@@ -32,7 +32,9 @@ Ein **Event-Pass** gilt 7 Tage ab dem ersten Tag Ihrer Veranstaltung und funktio
 
 ## Einen PC aktivieren
 
-Jeder PC mit Spectacast zeigt nach der Installation einen Code, etwa `K7QM-3XRB`. Geben Sie ihn innerhalb einer Stunde unter **Plan und PCs**, **PC aktivieren** ein und wählen Sie, ob es ein Saal-PC oder der Regie-PC ist. Der PC erhält dann seine Lizenz und erneuert sie alle paar Stunden von selbst.
+Die letzte Seite von Spectacast Setup hat **Im Browser aktivieren**; auf einem Mac, und später auf jedem PC, hat das Menü des Spectacast-Symbols **Diesen PC aktivieren…**, ebenso das Abzeichen im Kopf von Director. Ihr Konto öffnet sich mit dem PC schon eingetragen: Melden Sie sich an oder legen Sie ein kostenloses Konto an, und bestätigen Sie. Der PC erhält seine Lizenz ein paar Sekunden später und erneuert sie alle paar Stunden von selbst.
+
+Ein PC ohne Browser zeigt stattdessen seinen Code, etwa `K7QM-3XRB`. Geben Sie ihn auf einem beliebigen Gerät innerhalb einer Stunde unter **Plan und PCs**, **PC aktivieren** ein und wählen Sie, ob es ein Saal-PC oder der Regie-PC ist.
 
 - **Offline:** Eine bezahlte Lizenz funktioniert 14 Tage ohne Internet. Für eine Location ganz ohne Internet kann eine Inhaberin oder ein Inhaber unter **Plan und PCs** die **Lizenzdatei** des PCs herunterladen und auf den PC kopieren.
 - **Ein PC, den Sie nicht mehr nutzen:** Drücken Sie **Freigeben**. Er erhält keine Lizenzen mehr, und sein Platz ist nach 24 Stunden für einen anderen PC frei.

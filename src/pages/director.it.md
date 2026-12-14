@@ -44,7 +44,7 @@ Niente nella dashboard è fisso. I pannelli si compongono con blocchi nell'edito
 
 ## Fatto per la sala
 
-Director gira su un PC in regia e parla con i PC di sala attraverso la rete della sede, così l'evento continua anche se cade internet. La pagina della flotta mostra a colpo d'occhio PC, riunione e uscita di ogni sala; i pannelli si compongono a blocchi, quindi una sala nuova è una copia in più, non un nuovo progetto. La dashboard parla italiano, inglese, tedesco e spagnolo.
+Director gira su un PC Windows o un Mac in regia e parla con i PC di sala attraverso la rete della sede, così l'evento continua anche se cade internet. La pagina della flotta mostra a colpo d'occhio PC, riunione e uscita di ogni sala; i pannelli si compongono a blocchi, quindi una sala nuova è una copia in più, non un nuovo progetto. La dashboard parla italiano, inglese, tedesco e spagnolo. Prima dello show, il badge **Pronto** nell'intestazione dice se ogni sala è a posto e, se no, cosa sistemare.
 
 {{closeup:director-fleet|Primo piano della pagina della flotta di Director: quattro sale, ognuna online e nella sua riunione, con i livelli dei microfoni e la sala d'attesa|**Il PC di ogni sala**: online e nella sua riunione.|**Chi parla**: una barra per microfono, dal vivo.|**La sala d'attesa**: da qui ammetti tutti, oppure la accendi e la spegni.}}
 

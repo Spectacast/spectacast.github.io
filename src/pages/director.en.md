@@ -44,7 +44,7 @@ Nothing on the dashboard is fixed. Panels are put together from blocks in the ed
 
 ## Built for the hall
 
-Director runs on a PC in the control room and talks to the hall PCs over the venue's own network, so a show keeps going when the internet does not. The fleet page lists every hall's PC, meeting and output at a glance; panels are built from blocks, so a new hall is one more copy, not a new design. The dashboard speaks English, German, Spanish and Italian.
+Director runs on a Windows PC or a Mac in the control room and talks to the hall PCs over the venue's own network, so a show keeps going when the internet does not. The fleet page lists every hall's PC, meeting and output at a glance; panels are built from blocks, so a new hall is one more copy, not a new design. The dashboard speaks English, German, Spanish and Italian. Before the show, the **Ready** badge in the header says whether every hall is set, and what to fix if not.
 
 {{closeup:director-fleet|Close-up of Director's fleet page: four halls, each online and in its meeting, with microphone levels and the waiting room|**Each hall's PC**: online, and in its meeting.|**Who is talking**: one bar per microphone, live.|**The waiting room**: admit everyone, or switch it on and off, from here.}}
 

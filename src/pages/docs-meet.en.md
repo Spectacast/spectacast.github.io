@@ -4,14 +4,14 @@
 
 ## What you need
 
-- A Windows PC in the hall, on the same network as the control room.
+- A Windows PC or a Mac in the hall, on the same network as the control room. Interpretation channels need Windows.
 - A Zoom account that can host the meeting.
 - OBS Studio on the same PC, or a mixer that receives NDI.
 
 ## Install and sign in
 
-1. Run Spectacast Setup on the hall PC and pick **Hall PC**. Setup installs what the hall PC runs, Meet among it, and shows a code to activate the PC as a hall PC under **Plan and PCs** in your account.
-2. Start Meet. Its control panel opens in its own window; the tray icon brings it back.
+1. Run Spectacast Setup on the hall PC and pick **Hall PC**, or open Spectacast for Mac. It installs what the hall runs, Meet among it, and activates the computer in your account with one click in the browser.
+2. Start Meet from the Spectacast icon. Its control panel opens in its own window; the icon brings it back.
 3. Sign in with Zoom, and set the meeting the hall hosts under **Settings**: the meeting number, the name Meet shows in the meeting, and the microphone and speakers of the hall.
 
 Meet starts again by itself after a restart of the PC, with the same settings and outputs.

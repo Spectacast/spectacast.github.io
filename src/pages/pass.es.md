@@ -24,6 +24,10 @@ La ocupación en tiempo real muestra lo llena que está cada sala. Después del 
 
 {{shot:pass-reports|Informes de Pass: personas y minutos por sala, asistencia por sesión}}
 
+## El programa de todas las salas
+
+Pass viene con Spectacast Program, para quien lleva el programa del congreso: importa las listas de ponencias y cirugías en directo, coloca cada una en una pantalla y a una hora, y prepárala y ponla en el aire a través de Director. Se abre con su propia clave y no muestra nada de los asistentes. [Más sobre Program](/es/productos/program/)
+
 ## Nada que instalar
 
 Pass funciona en línea en spectacast.com, en español, inglés, alemán e italiano. La app de puerta funciona en el navegador y se puede añadir a la pantalla de inicio de un teléfono.

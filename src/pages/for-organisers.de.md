@@ -34,9 +34,13 @@ Spectacast Director zeigt alle Säle nebeneinander, und Regeln lassen die Facult
 
 {{shot:director-channels|Spectacast Director mit vier Sälen nebeneinander: wer in jedem Meeting ist, der Warteraum, Preview und Program}}
 
+## Das Programm, pünktlich in jedem Saal
+
+Mit Spectacast Program, das zu Pass gehört, ist der Ablauf aller Säle eine Zeitleiste: Importieren Sie die Listen Ihrer Faculty, legen Sie jeden Vortrag und jede Live-OP auf einen Bildschirm und eine Uhrzeit, und bereiten Sie ihn auf derselben Seite vor und schicken Sie ihn auf Sendung. Wenn eine Session länger dauert, rückt das Folgende mit, und danach haben Sie das tatsächliche Programm mit den echten Zeiten. [Mehr über Program](/de/produkte/program/)
+
 ## Was Sie bei Ihrer Location oder Ihrem AV-Team anfragen
 
-- Ein PC mit Windows 10 oder 11 in jedem Saal und einer in der Regie
+- Ein PC mit Windows 10 oder 11 oder ein Mac mit Apple-Chip in jedem Saal und einer in der Regie
 - OBS Studio auf jedem Saal-PC und ein Zoom-Konto, das die Meetings veranstalten kann
 - Ein Netzwerk für alle PCs und WLAN in den Sälen für die Telefone
 - Badges und Anwesenheit brauchen nichts davon: Pass läuft im Browser

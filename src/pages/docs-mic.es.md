@@ -4,7 +4,7 @@
 
 ## Qué necesitas
 
-- El receptor de Mic en un PC con Windows en la sala. Spectacast Setup lo instala con el rol **Mic receiver only**.
+- El receptor de Mic en un PC con Windows o un Mac en la sala. Spectacast Setup lo instala con **Todo en este PC**, o con **Elegir los programas** y **Mic** marcado; en un Mac lo instala Spectacast para Mac.
 - La app gratuita Spectacast Mic en cada teléfono, para Android y iPhone, en las tiendas de apps a partir de la versión 1.0.
 - El wifi del recinto, con los teléfonos y el PC en la misma red. Mic no necesita internet.
 

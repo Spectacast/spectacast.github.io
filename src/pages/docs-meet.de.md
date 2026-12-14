@@ -4,14 +4,14 @@
 
 ## Was Sie brauchen
 
-- Einen Windows-PC im Saal, im selben Netzwerk wie die Regie.
+- Einen Windows-PC oder Mac im Saal, im selben Netzwerk wie die Regie. Dolmetschkanäle brauchen Windows.
 - Ein Zoom-Konto, das das Meeting veranstalten kann.
 - OBS Studio auf demselben PC oder ein Mischer, der NDI empfängt.
 
 ## Installieren und anmelden
 
-1. Starten Sie Spectacast Setup auf dem Saal-PC und wählen Sie **Hall PC**. Setup installiert, was der Saal-PC ausführt, darunter Meet, und zeigt einen Code, mit dem Sie den PC in Ihrem Konto unter **Plan und PCs** als Saal-PC aktivieren.
-2. Starten Sie Meet. Sein Bedienfeld öffnet sich in einem eigenen Fenster; das Symbol im Infobereich holt es zurück.
+1. Starten Sie Spectacast Setup auf dem Saal-PC und wählen Sie **Saal-PC**, oder öffnen Sie Spectacast für Mac. Es installiert, was der Saal ausführt, darunter Meet, und aktiviert den Computer mit einem Klick im Browser in Ihrem Konto.
+2. Starten Sie Meet über das Spectacast-Symbol. Sein Bedienfeld öffnet sich in einem eigenen Fenster; das Symbol holt es zurück.
 3. Melden Sie sich bei Zoom an und legen Sie unter **Einstellungen** das Meeting fest, das der Saal veranstaltet: die Meeting-Nummer, den Namen, den Meet im Meeting zeigt, sowie Mikrofon und Lautsprecher des Saals.
 
 Meet startet nach einem Neustart des PCs von selbst wieder, mit denselben Einstellungen und Ausgängen.

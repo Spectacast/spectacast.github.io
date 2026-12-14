@@ -14,6 +14,7 @@
 - [Mic](/es/ayuda/mic/): teléfonos como micrófonos e intercomunicación
 - [Translator](/es/ayuda/translator/): traducción en directo como fuente de audio
 - [Pass](/es/ayuda/pass/): credenciales, puertas y asistencia
+- [Program](/es/ayuda/program/): el orden del día de todas las salas, preparado y puesto en el aire
 
 ## Director a fondo
 

@@ -34,9 +34,13 @@ Spectacast Director muestra todas las salas una al lado de otra, y las reglas ad
 
 {{shot:director-channels|Spectacast Director con cuatro salas una al lado de otra: quién está en cada reunión, la sala de espera, Preview y Program}}
 
+## El programa, a su hora en cada sala
+
+Con Spectacast Program, que viene con Pass, el orden del día de todas las salas es una sola línea de tiempo: importa las listas que envían tus ponentes, coloca cada ponencia o cirugía en directo en una pantalla y a una hora, y prepárala y ponla en el aire desde la misma página. Cuando una sesión se alarga, lo que sigue se desplaza con ella, y después tienes el programa real con sus horas de verdad. [Más sobre Program](/es/productos/program/)
+
 ## Qué pedir a tu recinto o a tu equipo audiovisual
 
-- Un PC con Windows 10 u 11 en cada sala, y uno en la sala de control
+- Un PC con Windows 10 u 11, o un Mac con chip de Apple, en cada sala, y uno en la sala de control
 - OBS Studio en cada PC de sala, y una cuenta de Zoom que pueda organizar las reuniones
 - Una sola red para todos los PC, y wifi en las salas para los teléfonos
 - Las acreditaciones y la asistencia no necesitan nada de esto: Pass funciona en el navegador

@@ -24,6 +24,10 @@ Die Belegung in Echtzeit zeigt, wie voll jeder Raum ist. Nach der Veranstaltung 
 
 {{shot:pass-reports|Berichte in Pass: Personen und Minuten pro Raum, Anwesenheit pro Session}}
 
+## Das Programm aller Säle
+
+Zu Pass gehört Spectacast Program, für die Person, die das Kongressprogramm führt: Importieren Sie die Listen der Vorträge und Live-OPs, legen Sie jeden Punkt auf einen Bildschirm und eine Uhrzeit, und bereiten Sie ihn über Director vor und schicken Sie ihn auf Sendung. Es öffnet sich mit einem eigenen Schlüssel und zeigt nichts von den Teilnehmenden. [Mehr über Program](/de/produkte/program/)
+
 ## Nichts zu installieren
 
 Pass läuft online auf spectacast.com, auf Deutsch, Englisch, Spanisch und Italienisch. Die Einlass-App läuft im Browser und lässt sich auf den Startbildschirm eines Telefons legen.

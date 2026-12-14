@@ -46,10 +46,14 @@ Spectacast Pass runs in the browser. Every badge carries a QR code; a phone, a t
 
 {{story:cert}}
 
+## On the timeline: the program of every hall
+
+Spectacast Program, which comes with Pass, holds the running order: the lists of talks and live cases from the organisers, placed on each screen and time. Whoever runs the program prepares the next item and starts it on air, and Director puts the right scene and titles on the right hall. Afterwards, the real program comes out with the planned and actual times. [More about Program](/products/program/)
+
 ## What you need
 
-- A PC with Windows 10 or 11 in each hall, and one in the control room
-- OBS Studio on each hall PC. It is free.
+- A PC with Windows 10 or 11, or a Mac with Apple silicon, in each hall and one in the control room
+- OBS Studio on each hall computer. It is free, and Setup installs it on Windows.
 - A Zoom account that can host the meetings
 - One network for all the PCs
 - For Mic: the venue's Wi-Fi, and the free app on each phone
@@ -57,8 +61,8 @@ Spectacast Pass runs in the browser. Every badge carries a QR code; a phone, a t
 
 ## Set it up in three steps
 
-1. **Install.** Run Spectacast Setup on each PC and pick Control room or Hall PC. It installs what that PC needs.
-2. **Connect.** Each PC shows a code. Type it into your account to activate the PC, then open the dashboard and connect your halls, starting from the example show.
+1. **Install.** Run Spectacast Setup on each PC and pick Control room or Hall PC, or Everything on this PC to start with one. On a Mac, open Spectacast for Mac. It installs what that computer needs.
+2. **Connect.** Activate each PC with one click in your browser, then open the dashboard and connect your halls, starting from the example show. The Ready badge says what is still missing.
 3. **Run the day.** Follow every hall on one screen. The rules admit speakers, hand over between them and route the sound.
 
 The full order, PC by PC, is in [Getting started](/docs/getting-started/).

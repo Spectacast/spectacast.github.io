@@ -14,6 +14,7 @@
 - [Mic](/it/guida/mic/): telefoni come microfoni e interfono
 - [Translator](/it/guida/translator/): traduzione dal vivo come sorgente audio
 - [Pass](/it/guida/pass/): badge, ingressi e presenze
+- [Program](/it/guida/program/): la scaletta di ogni sala, preparata e mandata in onda
 
 ## Director in dettaglio
 

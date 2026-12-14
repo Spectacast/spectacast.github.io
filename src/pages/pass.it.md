@@ -24,6 +24,10 @@ L'occupazione in tempo reale mostra quanto è piena ogni sala. Dopo l'evento Pas
 
 {{shot:pass-reports|I report di Pass: persone e minuti per sala, presenze per sessione}}
 
+## Il programma di ogni sala
+
+Pass include Spectacast Program, per chi gestisce il programma del congresso: importa le liste di relazioni e interventi in diretta, metti ognuno su uno schermo e a un orario, e preparalo e mandalo in onda tramite Director. Si apre con una chiave sua e non mostra nulla dei partecipanti. [Scopri Program](/it/prodotti/program/)
+
 ## Niente da installare
 
 Pass funziona online su spectacast.com, in italiano, inglese, tedesco e spagnolo. L'app dell'ingresso funziona nel browser e si può aggiungere alla schermata Home di un telefono.
