@@ -15,7 +15,7 @@ Setup chiede il ruolo del PC, installa ciò che quel ruolo esegue e mostra il co
 
 ## Serve anche
 
-Sono gratuiti e arrivano dai loro produttori:
+Sono gratuiti e arrivano dai loro produttori. Setup installa quelli che mancano su un PC di sala e collega OBS a Director sullo stesso PC; togli la spunta a **OBS Studio e NDI** in Setup per installarli tu:
 
 - [OBS Studio](https://obsproject.com/) su ogni PC di sala
-- [NDI Tools](https://ndi.video/tools/) dove i PC si scambiano video via NDI
+- il [runtime NDI](https://ndi.video/tools/) e [DistroAV](https://distroav.org/), il plugin NDI di OBS, dove i PC si scambiano video via NDI

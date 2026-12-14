@@ -29,4 +29,8 @@ Spectacast Translator si paga a consumo, perché ogni minuto è inviato a un mot
 
 **Posso acquistare come privato?** Sì. Un privato paga il prezzo più l'IVA del suo paese. A un'azienda che inserisce una partita IVA valida al checkout l'importo è addebitato senza IVA quando si applica l'inversione contabile (reverse charge).
 
-Installazione, personale in loco e gestione dello show non fanno parte di questi piani; chiedici un preventivo.
+## Configurazione e prova con noi
+
+Puoi configurare Spectacast da solo con [Primi passi](/it/guida/primi-passi/). Se preferisci un aiuto, configuriamo i tuoi PC insieme a te in videochiamata e facciamo una prova completa prima del tuo evento: ogni sala in onda, la riunione, i microfoni e la traduzione controllati una volta dall'inizio alla fine. [Chiedici un preventivo](/it/contatti/).
+
+Installazione in sede, personale in loco e gestione dello show non fanno parte di questi piani; chiedici un preventivo.

@@ -11,6 +11,10 @@
 
 Pass braucht nichts davon: Es läuft online im Browser, und die Zugänge sind Telefone, Tablets oder Scanner.
 
+## Ein Raum, ein PC
+
+Zum Ausprobieren oder für einen einzelnen Raum genügt ein Windows-PC. Starten Sie Spectacast Setup und wählen Sie **Alles auf diesem PC**: Es installiert Director, Meet, Mic und Translator zusammen, dazu OBS Studio und NDI, falls sie auf dem PC fehlen. Director findet OBS und Meet auf demselben PC von selbst, ohne Adresse und ohne Passwort. Einen Regie-PC und weitere Saal-PCs fügen Sie später hinzu, wenn Sie mehr Räume haben.
+
 ## Welches Modul wo läuft
 
 | Modul | Läuft auf | Braucht außerdem |
