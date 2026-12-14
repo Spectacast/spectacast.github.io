@@ -29,4 +29,8 @@ Spectacast Translator is charged by use, because every minute is sent to an AI e
 
 **Can I buy as a private person?** Yes. A private buyer pays the price plus the VAT of their country. A business that enters a valid VAT number at checkout is charged without VAT where the reverse-charge rule applies.
 
-Installation, on-site crew and show operation are not part of these plans; ask us for a quote.
+## Set-up and rehearsal with us
+
+You can set Spectacast up yourself with [Getting started](/docs/getting-started/). If you prefer a hand, we set up your PCs with you over a video call and run a full rehearsal before your event: every hall on air, the meeting, the microphones and the translation checked once from end to end. [Ask us for a quote](/contact/).
+
+Installation at the venue, on-site crew and show operation are not part of these plans; ask us for a quote.

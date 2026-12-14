@@ -11,6 +11,10 @@
 
 Pass non ha bisogno di niente di tutto questo: funziona online, nel browser, e gli ingressi sono telefoni, tablet o lettori.
 
+## Una sala, un PC
+
+Per provare Spectacast, o per una sola sala, basta un PC Windows. Avvia Spectacast Setup e scegli **Tutto su questo PC**: installa Director, Meet, Mic e Translator insieme, e con loro OBS Studio e NDI se sul PC mancano. Director trova da solo l'OBS e il Meet sullo stesso PC, senza indirizzi né password da scrivere. Aggiungi un PC di regia e altri PC di sala più avanti, quando avrai più sale.
+
 ## Dove funziona ogni modulo
 
 | Modulo | Funziona su | Serve anche |

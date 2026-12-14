@@ -29,4 +29,8 @@ Spectacast Translator wird nach Verbrauch berechnet, weil jede Minute an eine KI
 
 **Kann ich als Privatperson kaufen?** Ja. Privatpersonen zahlen den Preis zuzüglich der Mehrwertsteuer ihres Landes. Ein Unternehmen, das im Checkout eine gültige Umsatzsteuer-ID angibt, zahlt ohne Mehrwertsteuer, soweit das Reverse-Charge-Verfahren gilt.
 
-Installation, Personal vor Ort und Durchführung der Show sind nicht Teil dieser Pläne; fragen Sie uns nach einem Angebot.
+## Einrichtung und Probe mit uns
+
+Sie können Spectacast mit [Erste Schritte](/de/hilfe/erste-schritte/) selbst einrichten. Wenn Sie lieber Unterstützung möchten, richten wir Ihre PCs gemeinsam mit Ihnen per Videoanruf ein und führen vor Ihrer Veranstaltung eine vollständige Probe durch: jeder Saal auf Sendung, das Meeting, die Mikrofone und die Übersetzung einmal von Anfang bis Ende geprüft. [Fragen Sie uns nach einem Angebot](/de/kontakt/).
+
+Installation vor Ort, Personal vor Ort und Durchführung der Show sind nicht Teil dieser Pläne; fragen Sie uns nach einem Angebot.

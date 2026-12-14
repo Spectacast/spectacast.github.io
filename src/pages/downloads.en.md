@@ -15,7 +15,7 @@ Setup asks for the PC's role, installs what that role runs, and shows the code t
 
 ## Also needed
 
-These are free, and come from their makers:
+These are free, and come from their makers. Setup installs the ones a hall PC is missing, and connects OBS to Director on the same PC; clear the **OBS Studio and NDI** box in Setup to install them yourself:
 
 - [OBS Studio](https://obsproject.com/) on each hall PC
-- [NDI Tools](https://ndi.video/tools/) where the PCs exchange video over NDI
+- the [NDI runtime](https://ndi.video/tools/) and [DistroAV](https://distroav.org/), the NDI plugin of OBS, where the PCs exchange video over NDI

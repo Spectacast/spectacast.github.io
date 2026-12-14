@@ -11,6 +11,10 @@
 
 Pass needs none of this: it runs online, in the browser, and the doors are phones, tablets or scanners.
 
+## One room, one PC
+
+To try Spectacast, or to run a single room, one Windows PC is enough. Run Spectacast Setup and pick **Everything on this PC**: it installs Director, Meet, Mic and Translator together, and with them OBS Studio and NDI when the PC does not have them. Director finds the OBS and the Meet on the same PC by itself, with no address and no password to type. Add a control-room PC and more hall PCs later, when you have more rooms.
+
 ## Which module runs where
 
 | Module | Runs on | Also needs |

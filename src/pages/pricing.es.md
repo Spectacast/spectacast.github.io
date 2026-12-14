@@ -29,4 +29,8 @@ Spectacast Translator se cobra por uso, porque cada minuto se envía a un motor 
 
 **¿Puedo comprar como particular?** Sí. Un particular paga el precio más el IVA de su país. A una empresa que introduzca un NIF-IVA válido en el proceso de pago se le cobra sin IVA cuando se aplica la inversión del sujeto pasivo.
 
-La instalación, el personal in situ y la operación del show no forman parte de estos planes; pídenos un presupuesto.
+## Puesta en marcha y ensayo con nosotros
+
+Puedes configurar Spectacast tú mismo con [Primeros pasos](/es/ayuda/primeros-pasos/). Si prefieres ayuda, configuramos tus PC contigo por videollamada y hacemos un ensayo completo antes de tu evento: cada sala al aire, la reunión, los micrófonos y la traducción comprobados una vez de principio a fin. [Pídenos un presupuesto](/es/contacto/).
+
+La instalación en el recinto, el personal in situ y la operación del show no forman parte de estos planes; pídenos un presupuesto.
