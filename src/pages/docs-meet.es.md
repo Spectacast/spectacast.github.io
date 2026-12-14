@@ -4,14 +4,14 @@
 
 ## Qué necesitas
 
-- Un PC con Windows en la sala, en la misma red que la sala de control.
+- Un PC con Windows o un Mac en la sala, en la misma red que la sala de control. Los canales de interpretación necesitan Windows.
 - Una cuenta de Zoom que pueda organizar la reunión.
 - OBS Studio en el mismo PC, o un mezclador que reciba NDI.
 
 ## Instalar e iniciar sesión
 
-1. Ejecuta Spectacast Setup en el PC de sala y elige **Hall PC**. Setup instala lo que ejecuta el PC de sala, Meet incluido, y muestra un código para activar el PC como PC de sala en tu cuenta, en **Plan y PC**.
-2. Inicia Meet. Su panel de control se abre en su propia ventana; el icono de la bandeja lo vuelve a mostrar.
+1. Ejecuta Spectacast Setup en el PC de sala y elige **PC de sala**, o abre Spectacast para Mac. Instala lo que ejecuta la sala, Meet incluido, y activa el ordenador en tu cuenta con un clic en el navegador.
+2. Inicia Meet desde el icono de Spectacast. Su panel de control se abre en su propia ventana; el icono lo vuelve a mostrar.
 3. Inicia sesión con Zoom y, en **Ajustes**, indica la reunión que organiza la sala: el número de reunión, el nombre que Meet muestra en la reunión, y el micrófono y los altavoces de la sala.
 
 Meet se vuelve a iniciar solo tras un reinicio del PC, con los mismos ajustes y salidas.

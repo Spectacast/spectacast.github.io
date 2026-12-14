@@ -2,17 +2,17 @@
 
 <p class="lede">Vom neuen Regie-PC bis zum ersten Saal auf Sendung in etwa einer halben Stunde.</p>
 
-Sie brauchen einen PC mit Windows 10 oder 11 für die Regie und für jeden Saal einen Windows-PC mit OBS Studio und Spectacast Meet. Alle PCs müssen im selben Netzwerk sein.
+Sie brauchen einen PC mit Windows 10 oder 11 oder einen Mac für die Regie und für jeden Saal einen Windows-PC oder Mac mit OBS Studio und Spectacast Meet. Alle Computer müssen im selben Netzwerk sein.
 
 ## 1. Auf dem Regie-PC installieren
 
-1. Laden Sie Spectacast Setup unter [Downloads](/de/downloads/) herunter und entpacken Sie es.
-2. Doppelklicken Sie auf **Setup.cmd**. Windows fragt nach Administratorrechten.
-3. Wählen Sie **1, Control room**.
-4. Setup installiert Director, öffnet seine Ports in der Firewall und startet ihn. Dann zeigt es einen Code wie `K7QM-3XRB`.
-5. Melden Sie sich unter [spectacast.com/account](/account/) an, öffnen Sie Ihre Organisation und geben Sie den Code innerhalb einer Stunde unter **Plan und PCs** ein. Der PC hat jetzt seine Lizenz und, falls Sie noch keinen Plan haben, seine Testphase.
+1. Laden Sie Spectacast Setup in [Ihrem Konto](/account/) unter **Downloads** herunter und starten Sie es. Windows fragt nach Administratorrechten.
+2. Wählen Sie **Regie**. Um alles auf einem PC auszuprobieren, wählen Sie stattdessen **Alles auf diesem PC**.
+3. Setup installiert Director, öffnet seine Ports in der Firewall und startet ihn.
+4. Drücken Sie auf der letzten Seite **Im Browser aktivieren**. Ihr Konto öffnet sich mit dem PC schon eingetragen: Melden Sie sich an oder legen Sie ein kostenloses Konto an, und bestätigen Sie.
+5. Ein paar Sekunden später hat der PC seine Lizenz und, falls Sie noch keinen Plan haben, seine Testphase. Ein PC ohne Browser zeigt stattdessen einen Code wie `K7QM-3XRB`: Geben Sie ihn innerhalb einer Stunde unter **Plan und PCs** ein.
 
-Director startet jetzt bei jeder Anmeldung an diesem PC. Seine Dateien liegen in `C:\ProgramData\Spectacast\director`: die Show in `shows\default.json`, die Einstellungen in `.env` und das Protokoll in `logs\engine.log`.
+Director startet jetzt bei jeder Anmeldung an diesem PC. Seine Dateien liegen in `C:\ProgramData\Spectacast\director`: die Show in `shows\default.json`, die Einstellungen in `.env` und das Protokoll in `logs\engine.log`. Auf einem Mac öffnen Sie stattdessen Spectacast für Mac und aktivieren ihn über das Spectacast-Symbol in der Menüleiste; die Dateien liegen dann in `~/Library/Application Support/Spectacast/director`.
 
 ## 2. Das Dashboard öffnen
 
@@ -39,7 +39,7 @@ Das Beispiel hat zwei Säle, Raum A und Raum B, jeder mit Meet und OBS. Dazu kom
 
 Auf dem Saal-PC:
 
-1. Öffnen Sie in OBS **Werkzeuge > WebSocket-Servereinstellungen**, schalten Sie den Server ein, lassen Sie Port 4455 und setzen Sie ein Passwort.
+1. Öffnen Sie in OBS **Werkzeuge > WebSocket-Servereinstellungen**, schalten Sie den Server ein, lassen Sie Port 4455 und setzen Sie ein Passwort. Hat Spectacast Setup OBS installiert, ist der Server schon eingeschaltet und hat ein eigenes Passwort: Kopieren Sie es aus demselben Fenster.
 2. Starten Sie Spectacast Meet und melden Sie sich bei Zoom an.
 
 Im Dashboard, auf der Seite **Geräte**:
@@ -50,6 +50,8 @@ Im Dashboard, auf der Seite **Geräte**:
 4. Haben Sie nur einen Saal, entfernen Sie die zwei Geräte von Raum B oder lassen Sie sie: Sie erscheinen offline und tun nichts.
 
 ## 5. Auf Sendung
+
+Schauen Sie vor dem Start auf das Abzeichen **Bereit für die Show?** im Kopf. Es zeigt **Bereit** oder wie viele Dinge zu beheben sind: Ein Klick listet jedes Gerät, das nicht antwortet, ein OBS ohne Szenen, ein Meet außerhalb seines Meetings und was jeweils zu tun ist.
 
 Öffnen Sie **Panels**. Der Kanalstreifen von Raum A zeigt sein Bild, sein Meeting und ob er auf Sendung ist.
 

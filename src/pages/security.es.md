@@ -14,7 +14,7 @@ La reunión en línea es una reunión de Zoom corriente, en tu propia cuenta de 
 
 | Qué | Adónde va | Para qué |
 |---|---|---|
-| **Comprobación de la licencia:** la clave del PC, el identificador que Windows da al PC (solo guardamos su hash), el nombre del PC, la versión del programa y los totales diarios de uso: minutos en emisión, minutos de Translator por idioma, acreditaciones leídas | Nuestro servidor de cuentas en la Unión Europea | Para comprobar que tu plan está activo, cuántos PC se usan y cuántos minutos de traducción se han gastado |
+| **Comprobación de la licencia:** la clave del PC, el identificador que Windows o macOS da al PC (solo guardamos su hash), el nombre del PC, la versión del programa y los totales diarios de uso: minutos en emisión, minutos de Translator por idioma, acreditaciones leídas | Nuestro servidor de cuentas en la Unión Europea | Para comprobar que tu plan está activo, cuántos PC se usan y cuántos minutos de traducción se han gastado |
 | **Tu cuenta:** nombre, correo electrónico, organización, país, plan | Nuestro servidor de cuentas en la Unión Europea | Para gestionar tu cuenta y tus licencias |
 | **Inicio de sesión de Meet en Zoom:** tu nombre y tu correo electrónico de Zoom, y la autorización para organizar tus reuniones | Nuestro servidor en la Unión Europea | Para que Meet pueda organizar la reunión en tu cuenta de Zoom; se elimina cuando desconectas Meet de Zoom |
 | **Spectacast Pass:** asistentes, acreditaciones, lecturas en las puertas, asistencia | Nuestro servidor de Pass en la Unión Europea | Alojamos Pass para el organizador del evento |

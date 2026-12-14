@@ -10,7 +10,8 @@ Spectacast Translator is charged by use, because every minute is sent to an AI e
 
 ## Included in every plan
 
-- Software updates for as long as the plan is active
+- Software updates for as long as the plan is active, offered by the Spectacast icon on each computer
+- The programs for Windows and for Mac
 - Email support at {{EMAIL}}
 - Spectacast Mic phone apps for Android and iOS, free for everyone
 - Works offline: a hall that loses internet keeps running for a grace period

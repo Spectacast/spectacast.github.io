@@ -52,7 +52,8 @@ PLANS = {
         'from': 'Billing', 'plans': [
             ('Pass', 'Badges, doors and attendance.', 'Spectacast Pass',
              ['Badges with QR codes, printed or emailed', 'Door scanning on any phone, tablet or scanner, also offline',
-              'Live occupancy per room', 'Attendance reports and certificates', 'Import from a spreadsheet or a registration site']),
+              'Live occupancy per room', 'Attendance reports and certificates', 'Import from a spreadsheet or a registration site',
+              'Program: the running order of every hall, on a timeline']),
             ('Director', 'The control room, on its own.', 'Spectacast Director',
              ['One dashboard for every hall, with rules', 'Connectors for OBS, NDI, Sennheiser EW-DX, MIDI and more',
               'Your own connectors over HTTP, OSC or sockets', 'Multiview of every hall', 'Add Meet and Mic later by moving to Show']),
@@ -68,7 +69,8 @@ PLANS = {
         'from': 'Abrechnung', 'plans': [
             ('Pass', 'Badges, Einlass und Anwesenheit.', 'Spectacast Pass',
              ['Badges mit QR-Code, gedruckt oder per E-Mail', 'Scannen am Eingang mit Telefon, Tablet oder Scanner, auch offline',
-              'Belegung der Räume in Echtzeit', 'Anwesenheitsberichte und Teilnahmebescheinigungen', 'Import aus einer Tabelle oder einer Anmeldeseite']),
+              'Belegung der Räume in Echtzeit', 'Anwesenheitsberichte und Teilnahmebescheinigungen', 'Import aus einer Tabelle oder einer Anmeldeseite',
+              'Program: der Ablauf aller Säle auf einer Zeitleiste']),
             ('Director', 'Die Regie, einzeln.', 'Spectacast Director',
              ['Ein Dashboard für alle Säle, mit Regeln', 'Konnektoren für OBS, NDI, Sennheiser EW-DX, MIDI und mehr',
               'Eigene Konnektoren über HTTP, OSC oder Sockets', 'Multiview aller Säle', 'Meet und Mic später durch Wechsel zu Show hinzufügen']),
@@ -84,7 +86,8 @@ PLANS = {
         'from': 'Facturación', 'plans': [
             ('Pass', 'Acreditaciones, accesos y asistencia.', 'Spectacast Pass',
              ['Acreditaciones con código QR, impresas o por correo electrónico', 'Lectura en las puertas con teléfono, tableta o lector, también sin conexión',
-              'Ocupación de las salas en tiempo real', 'Informes de asistencia y certificados', 'Importación desde una hoja de cálculo o un sitio de inscripción']),
+              'Ocupación de las salas en tiempo real', 'Informes de asistencia y certificados', 'Importación desde una hoja de cálculo o un sitio de inscripción',
+              'Program: el orden del día de todas las salas, en una línea de tiempo']),
             ('Director', 'La sala de control, por separado.', 'Spectacast Director',
              ['Un panel para todas las salas, con reglas', 'Conectores para OBS, NDI, Sennheiser EW-DX, MIDI y más',
               'Tus propios conectores por HTTP, OSC o sockets', 'Multiview de todas las salas', 'Añade Meet y Mic más adelante pasando a Show']),
@@ -100,7 +103,8 @@ PLANS = {
         'from': 'Fatturazione', 'plans': [
             ('Pass', 'Badge, ingressi e presenze.', 'Spectacast Pass',
              ['Badge con codice QR, stampati o inviati via email', 'Lettura agli ingressi con telefono, tablet o lettore, anche offline',
-              'Occupazione delle sale in tempo reale', 'Report di presenza e attestati', 'Import da foglio di calcolo o sito di iscrizione']),
+              'Occupazione delle sale in tempo reale', 'Report di presenza e attestati', 'Import da foglio di calcolo o sito di iscrizione',
+              'Program: la scaletta di ogni sala, su una linea del tempo']),
             ('Director', 'La regia, da sola.', 'Spectacast Director',
              ['Una dashboard per tutte le sale, con regole', 'Connettori per OBS, NDI, Sennheiser EW-DX, MIDI e altri',
               'I tuoi connettori via HTTP, OSC o socket', 'Multiview di tutte le sale', 'Aggiungi Meet e Mic in seguito passando a Show']),

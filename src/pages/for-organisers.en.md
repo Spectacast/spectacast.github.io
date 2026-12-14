@@ -34,9 +34,13 @@ Spectacast Director shows every hall side by side, and rules admit the faculty, 
 
 {{shot:director-channels|Spectacast Director with four halls side by side: who is in each meeting, the waiting room, Preview and Program}}
 
+## The program, on time in every hall
+
+With Spectacast Program, which comes with Pass, the running order of every hall is one timeline: import the lists your faculty sends, place each talk or live case on a screen and a time, and prepare and start it on air from the same page. When a session runs late, what follows moves with it, and afterwards you have the real program with its actual times. [More about Program](/products/program/)
+
 ## What to ask your venue or AV team
 
-- A PC with Windows 10 or 11 in each hall, and one in the control room
+- A PC with Windows 10 or 11, or a Mac with Apple silicon, in each hall and one in the control room
 - OBS Studio on each hall PC, and a Zoom account that can host the meetings
 - One network for all the PCs, and Wi-Fi in the halls for the phones
 - Badges and attendance need none of this: Pass runs in the browser

@@ -24,6 +24,10 @@ Live occupancy shows how full each room is. After the event, Pass gives the minu
 
 {{shot:pass-reports|Pass reports: people and minutes per room, attendance per session}}
 
+## The program of every hall
+
+Pass comes with Spectacast Program, for whoever runs the congress program: import the lists of talks and live cases, place each one on a screen and a time, and prepare and start it on air through Director. It opens with its own key and shows nothing of the attendees. [More about Program](/products/program/)
+
 ## Nothing to install
 
 Pass runs online at spectacast.com, in English, German, Spanish and Italian. The door app works in the browser, and can be added to a phone's home screen.

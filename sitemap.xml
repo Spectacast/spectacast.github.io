@@ -281,6 +281,34 @@
     <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/prodotti/pass/"/>
   </url>
   <url>
+    <loc>https://spectacast.com/products/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/products/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/produkte/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/productos/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/prodotti/program/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/produkte/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/products/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/produkte/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/productos/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/prodotti/program/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/productos/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/products/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/produkte/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/productos/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/prodotti/program/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/prodotti/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/products/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/produkte/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/productos/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/prodotti/program/"/>
+  </url>
+  <url>
     <loc>https://spectacast.com/docs/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/docs/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/hilfe/"/>
@@ -643,6 +671,34 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/hilfe/pass/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/ayuda/pass/"/>
     <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/guida/pass/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/docs/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/docs/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/hilfe/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/ayuda/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/guida/program/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/de/hilfe/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/docs/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/hilfe/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/ayuda/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/guida/program/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/es/ayuda/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/docs/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/hilfe/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/ayuda/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/guida/program/"/>
+  </url>
+  <url>
+    <loc>https://spectacast.com/it/guida/program/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://spectacast.com/docs/program/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://spectacast.com/de/hilfe/program/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://spectacast.com/es/ayuda/program/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://spectacast.com/it/guida/program/"/>
   </url>
   <url>
     <loc>https://spectacast.com/downloads/</loc>

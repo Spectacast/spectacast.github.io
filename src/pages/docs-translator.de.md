@@ -4,7 +4,7 @@
 
 ## Was Sie brauchen
 
-- Einen Windows-PC im Saal oder in der Regie, mit Spectacast Setup installiert und in Ihrem Konto aktiviert.
+- Einen Windows-PC oder Mac im Saal oder in der Regie, mit Spectacast Setup oder Spectacast für Mac installiert und in Ihrem Konto aktiviert.
 - Einen Plan mit Translator: Seine Minuten kommen mit der Lizenz des PCs, ohne etwas einzurichten. Oder Ihren eigenen Schlüssel für Google Gemini oder OpenAI.
 - Einen Eingang mit der Stimme der sprechenden Person: ein Mikrofon, der Mischer, ein Telefon über [Mic](/de/hilfe/mic/) oder ein Signal über NDI.
 

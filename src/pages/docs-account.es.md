@@ -2,7 +2,7 @@
 
 <p class="lede">Tu organización en Spectacast Account: sus personas, el plan, los PC que lo usan, el pago y la cancelación.</p>
 
-Spectacast Account está en [spectacast.com/account](/account/). Una cuenta puede pertenecer a varias organizaciones, por ejemplo tu empresa y el evento de un cliente.
+Spectacast Account está en [spectacast.com/account](/account/). Una cuenta puede pertenecer a varias organizaciones, por ejemplo tu empresa y el evento de un cliente. Cualquiera puede crear allí una cuenta gratuita con una dirección de correo.
 
 ## Personas y roles
 
@@ -32,7 +32,9 @@ Un **pase de evento** dura 7 días desde el primer día de tu evento, y funciona
 
 ## Activar un PC
 
-Cada PC con Spectacast muestra un código tras instalarlo, como `K7QM-3XRB`. Escríbelo en **Plan y PC**, **Activar un PC**, antes de una hora, e indica si es un PC de sala o el PC de control. El PC recibe entonces su licencia y la renueva solo cada pocas horas.
+La última página de Spectacast Setup tiene **Activar en el navegador**; en un Mac, y más tarde en cualquier PC, el menú del icono de Spectacast tiene **Activar este PC…**, igual que la insignia en la cabecera de Director. Tu cuenta se abre con el PC ya nombrado: inicia sesión, o crea una cuenta gratuita, y confirma. El PC recibe su licencia unos segundos después y la renueva solo cada pocas horas.
+
+Un PC sin navegador muestra en su lugar su código, como `K7QM-3XRB`. En cualquier dispositivo, escríbelo en **Plan y PC**, **Activar un PC**, antes de una hora, e indica si es un PC de sala o el PC de control.
 
 - **Sin conexión:** una licencia de pago sigue funcionando 14 días sin internet. Para un recinto sin internet, un titular puede descargar el **Archivo de licencia** del PC en **Plan y PC** y copiarlo al PC.
 - **Un PC que ya no usas:** pulsa **Liberar**. No recibe más licencias, y su puesto queda libre para otro PC tras 24 horas.

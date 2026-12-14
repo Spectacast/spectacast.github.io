@@ -2,17 +2,17 @@
 
 <p class="lede">De un PC de control nuevo a tu primera sala al aire en una media hora.</p>
 
-Necesitas un PC con Windows 10 u 11 para la sala de control y, para cada sala, un PC con Windows con OBS Studio y Spectacast Meet. Todos los PC deben estar en la misma red.
+Necesitas un PC con Windows 10 u 11 o un Mac para la sala de control y, para cada sala, un PC con Windows o un Mac con OBS Studio y Spectacast Meet. Todos los ordenadores deben estar en la misma red.
 
 ## 1. Instalar en el PC de control
 
-1. Descarga Spectacast Setup desde [Descargas](/es/descargas/) y descomprímelo.
-2. Haz doble clic en **Setup.cmd**. Windows pide permisos de administrador.
-3. Elige **1, Control room**.
-4. Setup instala Director, abre sus puertos en el cortafuegos y lo inicia. Luego muestra un código como `K7QM-3XRB`.
-5. Inicia sesión en [spectacast.com/account](/account/), abre tu organización y escribe el código en **Plan y PC** antes de una hora. El PC ya tiene su licencia y, si aún no tienes plan, su prueba.
+1. Descarga Spectacast Setup desde **Descargas** en [tu cuenta](/account/) y ejecútalo. Windows pide permisos de administrador.
+2. Elige **Sala de control**. Para probarlo todo en un solo PC, elige en su lugar **Todo en este PC**.
+3. Setup instala Director, abre sus puertos en el cortafuegos y lo inicia.
+4. En la última página, pulsa **Activar en el navegador**. Tu cuenta se abre con el PC ya nombrado: inicia sesión, o crea una cuenta gratuita, y confirma.
+5. Unos segundos después el PC tiene su licencia y, si aún no tienes plan, su prueba. Un PC sin navegador muestra en su lugar un código como `K7QM-3XRB`: escríbelo en **Plan y PC** antes de una hora.
 
-Director se inicia ahora cada vez que inicias sesión en este PC. Sus archivos están en `C:\ProgramData\Spectacast\director`: el show en `shows\default.json`, los ajustes en `.env` y el registro en `logs\engine.log`.
+Director se inicia ahora cada vez que inicias sesión en este PC. Sus archivos están en `C:\ProgramData\Spectacast\director`: el show en `shows\default.json`, los ajustes en `.env` y el registro en `logs\engine.log`. En un Mac, abre en su lugar Spectacast para Mac y actívalo desde el icono de Spectacast en la barra de menús; los archivos están entonces en `~/Library/Application Support/Spectacast/director`.
 
 ## 2. Abrir el panel
 
@@ -39,7 +39,7 @@ El ejemplo tiene dos salas, Sala A y Sala B, cada una con Meet y OBS. También t
 
 En el PC de sala:
 
-1. En OBS, abre **Herramientas > Configuración del servidor WebSocket**, activa el servidor, deja el puerto 4455 y pon una contraseña.
+1. En OBS, abre **Herramientas > Configuración del servidor WebSocket**, activa el servidor, deja el puerto 4455 y pon una contraseña. Si Spectacast Setup instaló OBS, el servidor ya está activado con una contraseña propia: cópiala de la misma ventana.
 2. Inicia Spectacast Meet e inicia sesión con Zoom.
 
 En el panel, en la página **Dispositivos**:
@@ -50,6 +50,8 @@ En el panel, en la página **Dispositivos**:
 4. Si tienes una sola sala, quita los dos dispositivos de Sala B, o déjalos: aparecen desconectados y no hacen nada.
 
 ## 5. Al aire
+
+Antes de empezar, mira la insignia **¿Listo para el show?** en la cabecera. Dice **Listo**, o cuántas cosas hay que arreglar: un clic lista cada dispositivo que no responde, un OBS sin escenas, un Meet fuera de su reunión, y qué hacer con cada uno.
 
 Abre **Paneles**. La tira de canal de Sala A muestra su imagen, su reunión y si está al aire.
 

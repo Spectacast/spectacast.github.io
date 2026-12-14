@@ -10,7 +10,8 @@ Spectacast Translator se cobra por uso, porque cada minuto se envía a un motor 
 
 ## Incluido en todos los planes
 
-- Actualizaciones del software mientras el plan esté activo
+- Actualizaciones del software mientras el plan esté activo, ofrecidas por el icono de Spectacast en cada ordenador
+- Los programas para Windows y para Mac
 - Soporte por correo electrónico en {{EMAIL}}
 - Las aplicaciones de Spectacast Mic para Android e iOS, gratuitas para todos
 - Funciona sin conexión: una sala que pierde internet sigue funcionando durante un periodo de gracia

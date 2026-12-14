@@ -2,17 +2,17 @@
 
 <p class="lede">From a new control-room PC to your first hall on air in about half an hour.</p>
 
-You need a Windows 10 or 11 PC for the control room and, for each hall, a Windows PC with OBS Studio and Spectacast Meet. All the PCs must be on the same network.
+You need a Windows 10 or 11 PC or a Mac for the control room and, for each hall, a Windows PC or a Mac with OBS Studio and Spectacast Meet. All the computers must be on the same network.
 
 ## 1. Install on the control-room PC
 
-1. Download Spectacast Setup from [Downloads](/downloads/) and unzip it.
-2. Double-click **Setup.cmd**. Windows asks for administrator rights.
-3. Pick **1, Control room**.
-4. Setup installs Director, opens its firewall ports and starts it. It then shows a code such as `K7QM-3XRB`.
-5. Sign in at [spectacast.com/account](/account/), open your organisation and type the code under **Plan and PCs** within an hour. The PC now has its licence, and its trial if you have no plan yet.
+1. Download Spectacast Setup from **Downloads** in [your account](/account/) and run it. Windows asks for administrator rights.
+2. Pick **Control room**. To try everything on one PC, pick **Everything on this PC** instead.
+3. Setup installs Director, opens its firewall ports and starts it.
+4. On the last page, press **Activate in the browser**. Your account opens with the PC already named: sign in, or create a free account, and confirm.
+5. A few seconds later the PC has its licence, and its trial if you have no plan yet. A PC without a browser shows a code such as `K7QM-3XRB` instead: type it under **Plan and PCs** within an hour.
 
-Director now starts every time you log on to this PC. Its files are in `C:\ProgramData\Spectacast\director`: the show in `shows\default.json`, the settings in `.env` and the log in `logs\engine.log`.
+Director now starts every time you log on to this PC. Its files are in `C:\ProgramData\Spectacast\director`: the show in `shows\default.json`, the settings in `.env` and the log in `logs\engine.log`. On a Mac, open Spectacast for Mac instead and activate it from the Spectacast icon in the menu bar; the files are then in `~/Library/Application Support/Spectacast/director`.
 
 ## 2. Open the dashboard
 
@@ -39,7 +39,7 @@ The example has two halls, Room A and Room B, each with Meet and OBS. It also ha
 
 On the hall PC:
 
-1. In OBS, open **Tools > WebSocket Server Settings**, turn the server on, keep port 4455 and set a password.
+1. In OBS, open **Tools > WebSocket Server Settings**, turn the server on, keep port 4455 and set a password. If Spectacast Setup installed OBS, the server is already on with a password of its own: copy it from the same window.
 2. Start Spectacast Meet and sign in with Zoom.
 
 On the dashboard, on the **Devices** page:
@@ -50,6 +50,8 @@ On the dashboard, on the **Devices** page:
 4. If you have one hall, remove Room B's two devices, or leave them: they show as offline and do nothing.
 
 ## 5. On air
+
+Before you start, look at the **Ready for the show?** badge in the header. It says **Ready**, or how many things to fix: a click lists every device that does not answer, an OBS without scenes, a Meet outside its meeting, and what to do about each.
 
 Open **Panels**. Room A's channel strip shows its picture, its meeting and its on-air state.
 

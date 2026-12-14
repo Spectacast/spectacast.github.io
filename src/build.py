@@ -49,7 +49,7 @@ PAGES = {  # key: path per language
     'privacy': {'en': 'privacy/', 'de': 'de/datenschutz/', 'es': 'es/privacidad/', 'it': 'it/privacy/'},
 }
 # Product pages live under a folder of their own: /pass and /meet on this domain belong to the apps.
-PRODUCTS = ('director', 'meet', 'mic', 'translator', 'pass')
+PRODUCTS = ('director', 'meet', 'mic', 'translator', 'pass', 'program')  # Program is part of the Pass plan
 PRODUCT_DIR = {'en': 'products/', 'de': 'de/produkte/', 'es': 'es/productos/', 'it': 'it/prodotti/'}
 for _p in PRODUCTS:
     PAGES[_p] = {l: f'{d}{_p}/' for l, d in PRODUCT_DIR.items()}
@@ -92,25 +92,25 @@ OTHER_APPS = ('/account', '/pass', '/program', '/meet')
 
 LABELS = {
     'en': {'film': 'Watch the film', 'film_title': 'Spectacast in 39 seconds', 'close': 'Close', 'demo': 'Ask for a demo', 'cta_title': 'Planning a hybrid event?', 'prelaunch': 'Version 1.0 is not on sale yet. Until launch day we set Spectacast up with you.', 'cta_text': 'Tell us how many halls you have and what they need to do. We will show you Spectacast on a setup like yours.', 'foot_tag': 'Live hybrid events, from one control room.', 'f_resources': 'Resources', 'f_legal': 'Legal', 'f_contact': 'Contact', 'guide': 'Read the guide', 'others': 'The other modules', 
-           'overview': 'Overview', 'docs': 'Docs', 'downloads': 'Downloads', 'guides': 'Guides', 'files': 'The installers are on your account page, under Downloads: sign in, download, and the installer shows the code that activates the PC.', 'getFiles': 'Sign in to download', 'soon': 'Downloads open on launch day of version 1.0. Until then, write to us and we set up Spectacast with you.',
+           'overview': 'Overview', 'docs': 'Docs', 'downloads': 'Downloads', 'guides': 'Guides', 'files': 'The installers are on your account page, under Downloads: sign in, download, and the installer activates the PC with one click in your browser.', 'getFiles': 'Sign in to download', 'soon': 'Downloads open on launch day of version 1.0. Until then, write to us and we set up Spectacast with you.',
            'developers': 'Developers', 'security': 'Security and data', 'terms': 'Terms', 'refunds': 'Refund Policy', 'privacy': 'Privacy', 'pricing': 'Pricing',
            'product': 'Product', 'contact': 'Contact us', 'signin': 'Sign in', 'trial': 'Start free trial',
            'menu': 'Main menu', 'plans': 'Included in', 'see_pricing': 'See pricing', 'more': 'More about', 'products': 'Products', 'langs': 'Language',
            'draft': 'Draft: the highlighted parts are still to be filled in.'},
     'de': {'film': 'Film ansehen', 'film_title': 'Spectacast in 39 Sekunden', 'close': 'Schließen', 'demo': 'Demo anfragen', 'cta_title': 'Sie planen eine hybride Veranstaltung?', 'prelaunch': 'Version 1.0 ist noch nicht im Verkauf. Bis zum Erscheinungstag richten wir Spectacast gemeinsam mit Ihnen ein.', 'cta_text': 'Sagen Sie uns, wie viele Säle Sie haben und was sie leisten sollen. Wir zeigen Ihnen Spectacast an einem Aufbau wie Ihrem.', 'foot_tag': 'Hybride Live-Veranstaltungen, aus einer Regie.', 'f_resources': 'Ressourcen', 'f_legal': 'Rechtliches', 'f_contact': 'Kontakt', 'guide': 'Zur Anleitung', 'others': 'Die anderen Module', 
-           'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'files': 'Die Installationsprogramme liegen auf Ihrer Kontoseite unter Downloads: Melden Sie sich an, laden Sie herunter, und das Installationsprogramm zeigt den Code, der den PC aktiviert.', 'getFiles': 'Anmelden und herunterladen', 'soon': 'Die Downloads stehen ab dem Erscheinungstag von Version 1.0 bereit. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
+           'overview': 'Überblick', 'docs': 'Hilfe', 'downloads': 'Downloads', 'guides': 'Anleitungen', 'files': 'Die Installationsprogramme liegen auf Ihrer Kontoseite unter Downloads: Melden Sie sich an, laden Sie herunter, und das Installationsprogramm aktiviert den PC mit einem Klick im Browser.', 'getFiles': 'Anmelden und herunterladen', 'soon': 'Die Downloads stehen ab dem Erscheinungstag von Version 1.0 bereit. Bis dahin schreiben Sie uns, und wir richten Spectacast mit Ihnen ein.',
            'developers': 'Entwickler', 'security': 'Sicherheit und Daten', 'terms': 'AGB', 'refunds': 'Erstattungen', 'privacy': 'Datenschutz', 'pricing': 'Preise',
            'product': 'Produkt', 'contact': 'Kontakt', 'signin': 'Anmelden', 'trial': 'Kostenlos testen',
            'menu': 'Hauptmenü', 'plans': 'Enthalten in', 'see_pricing': 'Preise ansehen', 'more': 'Mehr über', 'products': 'Produkte', 'langs': 'Sprache',
            'draft': 'Entwurf: Die markierten Stellen sind noch zu ergänzen.'},
     'es': {'film': 'Ver el vídeo', 'film_title': 'Spectacast en 39 segundos', 'close': 'Cerrar', 'demo': 'Pide una demo', 'cta_title': '¿Preparas un evento híbrido?', 'prelaunch': 'La versión 1.0 aún no está a la venta. Hasta el día del lanzamiento configuramos Spectacast contigo.', 'cta_text': 'Cuéntanos cuántas salas tienes y qué deben hacer. Te enseñamos Spectacast en un montaje como el tuyo.', 'foot_tag': 'Eventos híbridos en directo, desde una sola sala de control.', 'f_resources': 'Recursos', 'f_legal': 'Legal', 'f_contact': 'Contacto', 'guide': 'Leer la guía', 'others': 'Los otros módulos', 
-           'overview': 'Resumen', 'docs': 'Ayuda', 'downloads': 'Descargas', 'guides': 'Guías', 'files': 'Los instaladores están en la página de tu cuenta, en Descargas: inicia sesión, descarga, y el instalador muestra el código que activa el PC.', 'getFiles': 'Inicia sesión para descargar', 'soon': 'Las descargas se abren el día del lanzamiento de la versión 1.0. Hasta entonces, escríbenos y configuramos Spectacast contigo.',
+           'overview': 'Resumen', 'docs': 'Ayuda', 'downloads': 'Descargas', 'guides': 'Guías', 'files': 'Los instaladores están en la página de tu cuenta, en Descargas: inicia sesión, descarga, y el instalador activa el PC con un clic en el navegador.', 'getFiles': 'Inicia sesión para descargar', 'soon': 'Las descargas se abren el día del lanzamiento de la versión 1.0. Hasta entonces, escríbenos y configuramos Spectacast contigo.',
            'developers': 'Desarrolladores', 'security': 'Seguridad y datos', 'terms': 'Términos', 'refunds': 'Reembolsos', 'privacy': 'Privacidad', 'pricing': 'Precios',
            'product': 'Producto', 'contact': 'Contacto', 'signin': 'Iniciar sesión', 'trial': 'Prueba gratis',
            'menu': 'Menú principal', 'plans': 'Incluido en', 'see_pricing': 'Ver precios', 'more': 'Más sobre', 'products': 'Productos', 'langs': 'Idioma',
            'draft': 'Borrador: las partes resaltadas aún están por completar.'},
     'it': {'film': 'Guarda il video', 'film_title': 'Spectacast in 39 secondi', 'close': 'Chiudi', 'demo': 'Chiedi una demo', 'cta_title': 'Stai preparando un evento ibrido?', 'prelaunch': 'La versione 1.0 non è ancora in vendita. Fino al giorno del lancio configuriamo Spectacast insieme a te.', 'cta_text': 'Dicci quante sale hai e cosa devono fare. Ti mostriamo Spectacast su un allestimento come il tuo.', 'foot_tag': "Eventi ibridi dal vivo, da un'unica regia.", 'f_resources': 'Risorse', 'f_legal': 'Note legali', 'f_contact': 'Contatti', 'guide': 'Leggi la guida', 'others': 'Gli altri moduli', 
-           'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'files': 'I programmi di installazione sono nella pagina del tuo account, in Download: accedi, scarica, e il programma di installazione mostra il codice che attiva il PC.', 'getFiles': 'Accedi per scaricare', 'soon': 'I download saranno disponibili dal giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
+           'overview': 'Panoramica', 'docs': 'Guida', 'downloads': 'Download', 'guides': 'Guide', 'files': 'I programmi di installazione sono nella pagina del tuo account, in Download: accedi, scarica, e il programma di installazione attiva il PC con un clic nel browser.', 'getFiles': 'Accedi per scaricare', 'soon': 'I download saranno disponibili dal giorno del lancio della versione 1.0. Fino ad allora scrivici e configuriamo Spectacast insieme.',
            'developers': 'Sviluppatori', 'security': 'Sicurezza e dati', 'terms': 'Termini', 'refunds': 'Rimborsi', 'privacy': 'Privacy', 'pricing': 'Prezzi',
            'product': 'Prodotto', 'contact': 'Contattaci', 'signin': 'Accedi', 'trial': 'Prova gratis',
            'menu': 'Menu principale', 'plans': 'Incluso in', 'see_pricing': 'Vedi i prezzi', 'more': 'Scopri', 'products': 'Prodotti', 'langs': 'Lingua',
@@ -201,7 +201,7 @@ TRADEMARKS = ('Zoom is a trademark of Zoom Communications, Inc. NDI is a registe
               'OBS Studio is a project of the OBS Project.')
 DATE = {'en': '18 November 2026', 'de': '18. November 2026', 'es': '18 de noviembre de 2026', 'it': '18 novembre 2026'}
 # A legal page changed after that day carries its own date.
-DATE_OF = {'privacy': {'en': '2 December 2026', 'de': '2. Dezember 2026', 'es': '2 de diciembre de 2026', 'it': '2 dicembre 2026'}}
+DATE_OF = {'privacy': {'en': '14 December 2026', 'de': '14. Dezember 2026', 'es': '14 de diciembre de 2026', 'it': '14 dicembre 2026'}}
 
 MARK_SVG = ('<svg viewBox="140 80 250 340" aria-hidden="true"><path d="M290 116 H252 A68 68 0 0 0 252 252 H260 '
             'A68 68 0 0 1 260 388 H196" fill="none" stroke="currentColor" stroke-width="56" stroke-linecap="round" '
@@ -294,7 +294,8 @@ def header(lang, key):
 
 # One plain line per module, as on the home page: what it gives you, not how it does it.
 TAGLINES = {'director': 'Every hall on one screen', 'meet': 'Remote speakers on screen', 'mic': 'Phones as microphones',
-            'translator': 'Live translation', 'pass': 'Badges and attendance'}
+            'translator': 'Live translation', 'pass': 'Badges and attendance',
+            'program': 'Congress program and timing'}
 SUPPORT = 'support@spectacast.com'
 # Pages that end with the invitation to get in touch: the ones a buyer reads, not the manuals or the legal texts.
 SELLING = ('home', 'pricing', 'developers') + PRODUCTS + STORY_PAGES

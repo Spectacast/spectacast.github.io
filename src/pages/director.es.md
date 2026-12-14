@@ -44,7 +44,7 @@ Nada en el dashboard es fijo. Los paneles se montan con bloques en el editor, la
 
 ## Hecho para la sala
 
-Director funciona en un PC de la sala de control y habla con los PC de sala por la red del propio recinto, así que el evento sigue aunque falle internet. La página de la flota muestra de un vistazo el PC, la reunión y la salida de cada sala; los paneles se montan con bloques, de modo que una sala nueva es una copia más, no un diseño nuevo. El panel habla español, inglés, alemán e italiano.
+Director funciona en un PC con Windows o un Mac de la sala de control y habla con los PC de sala por la red del propio recinto, así que el evento sigue aunque falle internet. La página de la flota muestra de un vistazo el PC, la reunión y la salida de cada sala; los paneles se montan con bloques, de modo que una sala nueva es una copia más, no un diseño nuevo. El panel habla español, inglés, alemán e italiano. Antes del show, la insignia **Listo** de la cabecera dice si cada sala está a punto y, si no, qué arreglar.
 
 {{closeup:director-fleet|Primer plano de la página de la flota de Director: cuatro salas, cada una en línea y en su reunión, con niveles de micrófono y sala de espera|**El PC de cada sala**: en línea y en su reunión.|**Quién habla**: una barra por micrófono, en vivo.|**La sala de espera**: admite a todos, o actívala y desactívala, desde aquí.}}
 

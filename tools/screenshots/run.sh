@@ -9,6 +9,7 @@ set -e
 PASS=${1:?pass repo}; DIRECTOR=${2:?director repo}; TRANSLATOR=${3:?translator repo}; MEET=${4:?meet repo}
 RAW=$(mktemp -d)
 node tools/screenshots/shot-pass.js "$PASS" "$RAW"
+node tools/screenshots/shot-program.js "$PASS" "$RAW"
 node tools/screenshots/shot-director.js "$DIRECTOR" "$RAW"
 node tools/screenshots/shot-translator.js "$TRANSLATOR" "$RAW"
 mkdir -p img/screens

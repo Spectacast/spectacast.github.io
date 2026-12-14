@@ -14,7 +14,7 @@ La riunione online è una normale riunione Zoom, sul tuo account Zoom e alle con
 
 | Cosa | Dove va | Perché |
 |---|---|---|
-| **Verifica della licenza:** la chiave del PC, l'identificativo che Windows assegna al PC (ne conserviamo solo l'hash), il nome del PC, la versione del programma e i totali giornalieri d'uso: minuti in onda, minuti di Translator per lingua, badge letti | Il nostro server degli account nell'Unione Europea | Per verificare che il piano sia attivo, quanti PC sono in uso e quanti minuti di traduzione sono stati consumati |
+| **Verifica della licenza:** la chiave del PC, l'identificativo che Windows o macOS assegna al PC (ne conserviamo solo l'hash), il nome del PC, la versione del programma e i totali giornalieri d'uso: minuti in onda, minuti di Translator per lingua, badge letti | Il nostro server degli account nell'Unione Europea | Per verificare che il piano sia attivo, quanti PC sono in uso e quanti minuti di traduzione sono stati consumati |
 | **Il tuo account:** nome, email, organizzazione, paese, piano | Il nostro server degli account nell'Unione Europea | Per gestire il tuo account e le tue licenze |
 | **Accesso di Meet a Zoom:** il tuo nome e la tua email di Zoom, e l'autorizzazione a ospitare le tue riunioni | Il nostro server nell'Unione Europea | Perché Meet possa ospitare la riunione sul tuo account Zoom; rimosso quando scolleghi Meet da Zoom |
 | **Spectacast Pass:** partecipanti, badge, letture agli ingressi, presenze | Il nostro server di Pass nell'Unione Europea | Pass è ospitato da noi per l'organizzatore dell'evento |

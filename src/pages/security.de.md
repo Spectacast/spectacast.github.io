@@ -14,7 +14,7 @@ Das Online-Meeting selbst ist ein gewöhnliches Zoom-Meeting, auf Ihrem eigenen 
 
 | Was | Wohin | Warum |
 |---|---|---|
-| **Lizenzprüfung:** der Schlüssel des PCs, die Kennung, die Windows dem PC gibt (wir speichern nur einen Hash davon), der Name des PCs, die Programmversion und Tagessummen der Nutzung: Minuten auf Sendung, Translator-Minuten je Sprache, gescannte Badges | Unser Kontoserver in der Europäischen Union | Um zu prüfen, ob Ihr Plan aktiv ist, wie viele PCs in Gebrauch sind und wie viele Übersetzungsminuten verbraucht wurden |
+| **Lizenzprüfung:** der Schlüssel des PCs, die Kennung, die Windows oder macOS dem PC gibt (wir speichern nur einen Hash davon), der Name des PCs, die Programmversion und Tagessummen der Nutzung: Minuten auf Sendung, Translator-Minuten je Sprache, gescannte Badges | Unser Kontoserver in der Europäischen Union | Um zu prüfen, ob Ihr Plan aktiv ist, wie viele PCs in Gebrauch sind und wie viele Übersetzungsminuten verbraucht wurden |
 | **Ihr Konto:** Name, E-Mail-Adresse, Organisation, Land, Plan | Unser Kontoserver in der Europäischen Union | Um Ihr Konto und Ihre Lizenzen zu führen |
 | **Zoom-Anmeldung von Meet:** Ihr Zoom-Name, Ihre E-Mail-Adresse und die Berechtigung, Ihre Meetings zu hosten | Unser Server in der Europäischen Union | Damit Meet das Meeting auf Ihrem Zoom-Konto hosten kann; entfernt, wenn Sie Meet von Zoom trennen |
 | **Spectacast Pass:** Teilnehmer, Badges, Scans an den Eingängen, Anwesenheit | Unser Pass-Server in der Europäischen Union | Pass wird von uns für den Veranstalter gehostet |

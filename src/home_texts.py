@@ -52,10 +52,10 @@ BODY = {
         'es': 'Spectacast es un software para eventos que se celebran de forma presencial y en línea al mismo tiempo. Lleva a los ponentes remotos de Zoom a la pantalla de cada sala, convierte los teléfonos en micrófonos, traduce a los ponentes en directo y comprueba las acreditaciones en las puertas.',
         'it': 'Spectacast è un software per eventi che si svolgono in presenza e online allo stesso tempo. Porta i relatori remoti da Zoom sullo schermo di ogni sala, trasforma i telefoni in microfoni, traduce i relatori in simultanea e controlla i badge agli ingressi.',
     },
-    'The halls run on your own PCs, with OBS Studio and Zoom': {
-        'de': 'Die Säle laufen auf Ihren eigenen PCs, mit OBS Studio und Zoom',
-        'es': 'Las salas funcionan en tus propios PC, con OBS Studio y Zoom',
-        'it': 'Le sale funzionano sui tuoi PC, con OBS Studio e Zoom',
+    'The halls run on your own Windows PCs or Macs, with OBS Studio and Zoom': {
+        'de': 'Die Säle laufen auf Ihren eigenen Windows-PCs oder Macs, mit OBS Studio und Zoom',
+        'es': 'Las salas funcionan en tus propios PC con Windows o Mac, con OBS Studio y Zoom',
+        'it': 'Le sale funzionano sui tuoi PC Windows o Mac, con OBS Studio e Zoom',
     },
     'What you get': {
         'de': 'Was Sie bekommen',
@@ -91,6 +91,11 @@ BODY = {
         'de': 'Badges und Anwesenheit',
         'es': 'Acreditaciones y asistencia',
         'it': 'Badge e presenze',
+    },
+    'Congress program and timing': {
+        'de': 'Kongressprogramm und Zeitplan',
+        'es': 'Programa del congreso y horarios',
+        'it': 'Programma del congresso e orari',
     },
     "Remote speakers on the hall's screen, like one more camera.": {
         'de': 'Zugeschaltete Vortragende auf der Leinwand des Saals, wie eine weitere Kamera.',
@@ -137,10 +142,10 @@ BODY = {
         'es': 'Saber quién asistió a qué, y entregar los certificados.',
         'it': 'Sapere chi ha seguito cosa, e rilasciare gli attestati.',
     },
-    'Every badge carries a QR code. A phone at each door answers in green, amber or red, even when the network is down. Pass counts the minutes in each session and prepares attendance reports and certificates.': {
-        'de': 'Jedes Badge trägt einen QR-Code. Ein Telefon an jedem Eingang antwortet in Grün, Gelb oder Rot, auch wenn das Netzwerk ausfällt. Pass zählt die Minuten in jeder Sitzung und bereitet Anwesenheitsberichte und Bescheinigungen vor.',
-        'es': 'Cada acreditación lleva un código QR. Un teléfono en cada puerta responde en verde, ámbar o rojo, incluso sin red. Pass cuenta los minutos en cada sesión y prepara los informes de asistencia y los certificados.',
-        'it': 'Ogni badge ha un codice QR. Un telefono a ogni ingresso risponde in verde, giallo o rosso, anche senza rete. Pass conta i minuti in ogni sessione e prepara i report delle presenze e gli attestati.',
+    'Every badge carries a QR code. A phone at each door answers in green, amber or red, even when the network is down. Pass counts the minutes in each session and prepares attendance reports and certificates. With Program, which comes with it, the running order of every hall is one timeline.': {
+        'de': 'Jedes Badge trägt einen QR-Code. Ein Telefon an jedem Eingang antwortet in Grün, Gelb oder Rot, auch wenn das Netzwerk ausfällt. Pass zählt die Minuten in jeder Sitzung und bereitet Anwesenheitsberichte und Bescheinigungen vor. Mit Program, das dazugehört, ist der Ablauf aller Säle eine Zeitleiste.',
+        'es': 'Cada acreditación lleva un código QR. Un teléfono en cada puerta responde en verde, ámbar o rojo, incluso sin red. Pass cuenta los minutos en cada sesión y prepara los informes de asistencia y los certificados. Con Program, que viene incluido, el orden del día de todas las salas es una sola línea de tiempo.',
+        'it': "Ogni badge ha un codice QR. Un telefono a ogni ingresso risponde in verde, giallo o rosso, anche senza rete. Pass conta i minuti in ogni sessione e prepara i report delle presenze e gli attestati. Con Program, incluso, la scaletta di tutte le sale è un'unica linea del tempo.",
     },
     "Who it's for": {
         'de': 'Für wen',
@@ -227,20 +232,20 @@ BODY = {
         'es': 'Instala',
         'it': 'Installa',
     },
-    'Run Spectacast Setup on a Windows PC in each hall and on one in the control room. It installs what each PC needs.': {
-        'de': 'Führen Sie Spectacast Setup auf einem Windows-PC in jedem Saal und auf einem in der Regie aus. Es installiert, was jeder PC braucht.',
-        'es': 'Ejecuta Spectacast Setup en un PC con Windows en cada sala y en uno en la sala de control. Instala lo que necesita cada PC.',
-        'it': 'Avvia Spectacast Setup su un PC Windows in ogni sala e su uno in regia. Installa quello che serve a ogni PC.',
+    'Run Spectacast Setup on a Windows PC in each hall and on one in the control room, or Spectacast for Mac on a Mac. It installs what each computer needs, and one PC is enough to start.': {
+        'de': 'Führen Sie Spectacast Setup auf einem Windows-PC in jedem Saal und auf einem in der Regie aus, oder Spectacast für Mac auf einem Mac. Es installiert, was jeder Computer braucht, und für den Anfang genügt ein PC.',
+        'es': 'Ejecuta Spectacast Setup en un PC con Windows en cada sala y en uno en la sala de control, o Spectacast para Mac en un Mac. Instala lo que necesita cada ordenador, y para empezar basta un PC.',
+        'it': 'Avvia Spectacast Setup su un PC Windows in ogni sala e su uno in regia, oppure Spectacast per Mac su un Mac. Installa quello che serve a ogni computer, e per iniziare basta un PC.',
     },
     'Connect': {
         'de': 'Verbinden',
         'es': 'Conecta',
         'it': 'Collega',
     },
-    'Each PC shows a code. Type it into your account to activate the PC, then connect your halls in Director, starting from the example show.': {
-        'de': 'Jeder PC zeigt einen Code. Geben Sie ihn in Ihrem Konto ein, um den PC zu aktivieren, und verbinden Sie dann Ihre Säle in Director, ausgehend von der Beispiel-Show.',
-        'es': 'Cada PC muestra un código. Escríbelo en tu cuenta para activar el PC y luego conecta tus salas en Director, a partir del show de ejemplo.',
-        'it': 'Ogni PC mostra un codice. Scrivilo nel tuo account per attivare il PC, poi collega le tue sale in Director, partendo dallo show di esempio.',
+    'Activate each PC with one click in your browser, then connect your halls in Director, starting from the example show. The Ready badge says what is still missing.': {
+        'de': 'Aktivieren Sie jeden PC mit einem Klick im Browser und verbinden Sie dann Ihre Säle in Director, ausgehend von der Beispiel-Show. Das Abzeichen „Bereit“ sagt, was noch fehlt.',
+        'es': 'Activa cada PC con un clic en el navegador y luego conecta tus salas en Director, a partir del show de ejemplo. La insignia «Listo» dice qué falta todavía.',
+        'it': 'Attiva ogni PC con un clic nel browser, poi collega le tue sale in Director, partendo dallo show di esempio. Il badge «Pronto» dice cosa manca ancora.',
     },
     'Run the day': {
         'de': 'Die Show fahren',
@@ -257,15 +262,15 @@ BODY = {
         'es': 'Qué necesitas',
         'it': 'Cosa ti serve',
     },
-    'A Windows 10 or 11 PC in each hall, and one in the control room': {
-        'de': 'Ein PC mit Windows 10 oder 11 in jedem Saal und einer in der Regie',
-        'es': 'Un PC con Windows 10 u 11 en cada sala, y uno en la sala de control',
-        'it': 'Un PC con Windows 10 o 11 in ogni sala, e uno in regia',
+    'A Windows 10 or 11 PC or a Mac in each hall, and one in the control room': {
+        'de': 'Ein PC mit Windows 10 oder 11 oder ein Mac in jedem Saal und einer in der Regie',
+        'es': 'Un PC con Windows 10 u 11 o un Mac en cada sala, y uno en la sala de control',
+        'it': 'Un PC con Windows 10 o 11 o un Mac in ogni sala, e uno in regia',
     },
-    'OBS Studio on each hall PC. It is free.': {
-        'de': 'OBS Studio auf jedem Saal-PC. Es ist kostenlos.',
-        'es': 'OBS Studio en cada PC de sala. Es gratuito.',
-        'it': 'OBS Studio su ogni PC di sala. È gratuito.',
+    'OBS Studio on each hall computer. It is free, and Setup installs it on Windows.': {
+        'de': 'OBS Studio auf jedem Saal-Computer. Es ist kostenlos, und Setup installiert es unter Windows.',
+        'es': 'OBS Studio en cada ordenador de sala. Es gratuito, y Setup lo instala en Windows.',
+        'it': 'OBS Studio su ogni computer di sala. È gratuito, e su Windows lo installa Setup.',
     },
     'A Zoom account that can host the meetings': {
         'de': 'Ein Zoom-Konto, das die Meetings veranstalten kann',

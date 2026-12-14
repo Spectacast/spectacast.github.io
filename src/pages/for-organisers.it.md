@@ -34,9 +34,13 @@ Spectacast Director mostra tutte le sale affiancate, e le regole ammettono la fa
 
 {{shot:director-channels|Spectacast Director con quattro sale affiancate: chi è in ogni riunione, la sala d'attesa, Preview e Program}}
 
+## Il programma, puntuale in ogni sala
+
+Con Spectacast Program, incluso in Pass, la scaletta di tutte le sale è un'unica linea del tempo: importa le liste che manda la tua faculty, metti ogni relazione o intervento in diretta su uno schermo e a un orario, e preparalo e mandalo in onda dalla stessa pagina. Quando una sessione si allunga, quello che segue si sposta con lei, e dopo hai il programma reale con gli orari effettivi. [Scopri Program](/it/prodotti/program/)
+
 ## Cosa chiedere alla sede o al tuo service audio-video
 
-- Un PC con Windows 10 o 11 in ogni sala, e uno in regia
+- Un PC con Windows 10 o 11, oppure un Mac con chip Apple, in ogni sala, e uno in regia
 - OBS Studio su ogni PC di sala, e un account Zoom che possa ospitare le riunioni
 - Una sola rete per tutti i PC, e il Wi-Fi nelle sale per i telefoni
 - A badge e presenze non serve niente di tutto questo: Pass funziona nel browser

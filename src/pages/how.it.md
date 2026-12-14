@@ -46,10 +46,14 @@ Spectacast Pass funziona nel browser. Ogni badge ha un codice QR; a ogni ingress
 
 {{story:cert}}
 
+## Sulla linea del tempo: il programma di ogni sala
+
+Spectacast Program, incluso in Pass, tiene la scaletta: le liste di relazioni e interventi in diretta degli organizzatori, messe su ogni schermo e a ogni orario. Chi gestisce il programma prepara la voce successiva e la manda in onda, e Director mette la scena e i titoli giusti nella sala giusta. Dopo, il programma reale esce con gli orari previsti e quelli effettivi. [Scopri Program](/it/prodotti/program/)
+
 ## Cosa ti serve
 
-- Un PC con Windows 10 o 11 in ogni sala, e uno in regia
-- OBS Studio su ogni PC di sala. È gratuito.
+- Un PC con Windows 10 o 11, oppure un Mac con chip Apple, in ogni sala, e uno in regia
+- OBS Studio su ogni computer di sala. È gratuito, e su Windows lo installa Setup.
 - Un account Zoom che possa ospitare le riunioni
 - Una sola rete per tutti i PC
 - Per Mic: il Wi-Fi della sede e l'app gratuita su ogni telefono
@@ -57,8 +61,8 @@ Spectacast Pass funziona nel browser. Ogni badge ha un codice QR; a ogni ingress
 
 ## Si configura in tre passi
 
-1. **Installa.** Avvia Spectacast Setup su ogni PC e scegli Control room (regia) o Hall PC (PC di sala). Installa quello che serve a quel PC.
-2. **Collega.** Ogni PC mostra un codice. Scrivilo nel tuo account per attivare il PC, poi apri la dashboard e collega le tue sale, partendo dallo show di esempio.
+1. **Installa.** Avvia Spectacast Setup su ogni PC e scegli Regia o PC di sala, oppure Tutto su questo PC per iniziare con uno. Su un Mac, apri Spectacast per Mac. Installa quello che serve a quel computer.
+2. **Collega.** Attiva ogni PC con un clic nel browser, poi apri la dashboard e collega le tue sale, partendo dallo show di esempio. Il badge «Pronto» dice cosa manca ancora.
 3. **Gestisci la giornata.** Segui tutte le sale su un solo schermo. Le regole ammettono i relatori, gestiscono il passaggio dall'uno all'altro e instradano l'audio.
 
 L'ordine completo, PC per PC, è in [Primi passi](/it/guida/primi-passi/).

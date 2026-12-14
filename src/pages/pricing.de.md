@@ -10,7 +10,8 @@ Spectacast Translator wird nach Verbrauch berechnet, weil jede Minute an eine KI
 
 ## In jedem Plan enthalten
 
-- Software-Updates, solange der Plan aktiv ist
+- Software-Updates, solange der Plan aktiv ist, angeboten vom Spectacast-Symbol auf jedem Computer
+- Die Programme für Windows und für Mac
 - E-Mail-Support unter {{EMAIL}}
 - Die Telefon-Apps von Spectacast Mic für Android und iOS, kostenlos für alle
 - Funktioniert offline: Ein Saal, der das Internet verliert, läuft für eine Karenzzeit weiter

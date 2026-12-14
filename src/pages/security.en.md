@@ -14,7 +14,7 @@ The online meeting itself is an ordinary Zoom meeting, held on your own Zoom acc
 
 | What | Where it goes | Why |
 |---|---|---|
-| **Licence check:** the PC's key, the identifier Windows gives the PC (we keep only a hash of it), the PC's name, the program version, and daily totals of use: minutes on air, Translator minutes per language, badges scanned | Our account server in the European Union | To check that your plan is active, how many PCs are in use and how many translation minutes were used |
+| **Licence check:** the PC's key, the identifier Windows or macOS gives the PC (we keep only a hash of it), the PC's name, the program version, and daily totals of use: minutes on air, Translator minutes per language, badges scanned | Our account server in the European Union | To check that your plan is active, how many PCs are in use and how many translation minutes were used |
 | **Your account:** name, email, organisation, country, plan | Our account server in the European Union | To run your account and your licences |
 | **Meet's Zoom sign-in:** your Zoom name and email, and the authorisation to host your meetings | Our server in the European Union | So that Meet can host the meeting on your Zoom account; removed when you disconnect Meet from Zoom |
 | **Spectacast Pass:** attendees, badges, door scans, attendance | Our Pass server in the European Union | Pass is hosted by us for the event organiser |

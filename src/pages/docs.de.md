@@ -14,6 +14,7 @@
 - [Mic](/de/hilfe/mic/): Telefone als Mikrofone und Kommando
 - [Translator](/de/hilfe/translator/): Live-Übersetzung als Audioquelle
 - [Pass](/de/hilfe/pass/): Badges, Zugänge und Anwesenheit
+- [Program](/de/hilfe/program/): der Ablauf aller Säle, vorbereitet und auf Sendung geschickt
 
 ## Director im Detail
 
