@@ -37,7 +37,7 @@ SITE = 'https://spectacast.com'
 LAUNCHED = False
 CONTACT = 'info@spectacast.com'
 SIGN_IN = '/account/'
-TRIAL = '/account/'  # the sign-up page of Account, once it exists
+TRIAL = '/account/#signup'  # the free sign-up page of Account (it shows the sign-in until that is on production)
 
 LANGS = ('en', 'de', 'es', 'it')  # English is the source; the order shown in the language menu
 NAMES = {'en': 'English', 'de': 'Deutsch', 'es': 'Español', 'it': 'Italiano'}
