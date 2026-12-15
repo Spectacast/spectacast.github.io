@@ -11,7 +11,8 @@ with every component in light, dark and console.
 | `tokens.json` | the same values for native code (Mic Android/iOS, Meet and Mic desktop) |
 | `fonts/` | Inter, Inter Tight, JetBrains Mono (latin + latin-ext, variable, SIL OFL) |
 | `guide.html` | brand guide and component sheet |
-| `sync.sh` | copies the files into a module |
+| `check-pages.mjs` | the page check every module runs in CI: each page in EN, DE, ES, IT, light and dark; fails on a blank page, a script or console error, `undefined` or an unfilled `{placeholder}`, or a sentence left in English; saves screenshots |
+| `sync.sh` | copies the files into a module (`sync.sh <design-folder> <tools-folder>` also copies the page check) |
 
 ## Use it
 
@@ -44,7 +45,20 @@ Light `ok`, `warn` and `live` are one shade darker than the first mock-ups so sm
 WCAG AA on paper and white (`#2a6f46`, `#8a5208`, `#cf2e25`). Red fills with white text use
 `--sc-live-fill` (`#cf2e25`) in every theme.
 
+## Page check
+
+```sh
+./design/sync.sh ../translator/web/design ../translator/scripts
+cd ../translator && node scripts/check-pages.mjs scripts/page-check.json
+```
+
+The config names the pages, how to start the module's server, and the words that rightly stay the
+same in every language (see the comment at the top of `check-pages.mjs`). It needs Playwright with
+Chromium (`npm i --no-save playwright && npx playwright install --with-deps chromium`).
+
 ## Changes
+
+- 0.1.6: `check-pages.mjs`, the page check; `sc-dialog` styles its header, body and footer also inside a `<form method="dialog">` (Pass and Program dialogs had no padding).
 
 - 0.1.5: one app chrome everywhere: language and theme are menu buttons (`sc-menu`, `sc-menu--lang`, `sc-menu--theme`; `languageMenu()`, `themeSwitch()`, `wireMenus()` in apps.js) that keep their size however many languages there are; `--sc-page-x` (24px, 16px on phones) for header and page margins; `sc-header-tools` (right of the header, also on phones), `sc-header-link` (`sc-header-link--icon`: icon only on phones), `sc-header-who`, `sc-subnav` (sections row under the header), `sc-page` / `sc-page--narrow`, `sc-seg--sm` (Director); `apps.js` adds `contactLink()` (website contact form in the page's language) and `themeSwitch()` (the Auto / Light / Dark segment).
 - 0.1.4: app switcher (`apps.js` + `sc-apps*` styles): one button left of the lockup on signed-in pages.
