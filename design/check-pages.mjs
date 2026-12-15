@@ -20,6 +20,7 @@
 //   "ignoreConsole": ["regex of a console error, or of an answer like '401 GET /api/me', that is expected"],
 //   "sameInEveryLanguage": ["OBS", "Zoom", "Spectacast"],  // words that are rightly not translated
 //   "ignoreText": ["^Spectacast Translator \\d"],          // regex of whole texts that may stay English
+//   "languageParam": "lang",                               // pick the language by ?lang=xx, not the menu
 //   "storage": { "pass.token": "check" },                  // localStorage set before each page loads
 //   "setup": "node scripts/page-check-setup.mjs",          // run once before start (seed data, sign in)
 //   "storageState": "page-check/state.json",              // cookies the setup saved (Playwright format);
@@ -146,6 +147,13 @@ async function pickLanguage(page, lang) {
   }, lang);
 }
 
+/** The page's address; with languageParam the language rides in the query (?lang=de). */
+function pageUrl(path, lang) {
+  const url = new URL(config.base + path);
+  if (config.languageParam) url.searchParams.set(config.languageParam, lang);
+  return url.href;
+}
+
 /** A sentence a translator should have changed: real words, not only names and codes. */
 function wordy(text) {
   const words = text.toLowerCase().match(/[a-zà-ÿ]{3,}/g) ?? [];
@@ -197,7 +205,7 @@ try {
         });
         // 'load', not 'networkidle': live pages keep a stream open. Then a moment for the first data.
         await page
-          .goto(config.base + spec.path, { waitUntil: 'load', timeout: 20000 })
+          .goto(pageUrl(spec.path, lang), { waitUntil: 'load', timeout: 20000 })
           .catch((e) => problems.push(`${where}: did not load: ${e.message}`));
         await page.waitForTimeout(spec.settle ?? 1200);
         if (spec.click)
@@ -209,7 +217,12 @@ try {
           await page
             .waitForSelector(spec.waitFor, { timeout: 10000 })
             .catch(() => problems.push(`${where}: ${spec.waitFor} never appeared`));
-        if (lang !== 'en' && spec.languageMenu !== false && !(await pickLanguage(page, lang)))
+        if (
+          lang !== 'en' &&
+          spec.languageMenu !== false &&
+          !config.languageParam &&
+          !(await pickLanguage(page, lang))
+        )
           problems.push(`${where}: no ${lang.toUpperCase()} in the language menu`);
         await page.waitForTimeout(400);
         await page.evaluate((theme) => (document.documentElement.dataset.theme = theme), theme);
