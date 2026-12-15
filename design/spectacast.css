@@ -1,5 +1,5 @@
 /*
- * Spectacast design system: "Paper" (A), version 0.1.5
+ * Spectacast design system: "Paper" (A), version 0.1.6
  * One file every module copies (see design/README.md). Do not edit a module's copy:
  * change it here, then run design/sync.sh into the module.
  *
@@ -1018,7 +1018,7 @@
   background: var(--sc-warn);
 }
 
-/* ---------- Dialog (native <dialog class="sc-dialog">) ---------- */
+/* ---------- Dialog (native <dialog class="sc-dialog">; header, body and footer may sit in a <form method="dialog">) ---------- */
 .sc-dialog {
   border: 1px solid var(--sc-line);
   border-radius: var(--sc-r-lg);
@@ -1032,26 +1032,30 @@
 .sc-dialog::backdrop {
   background: rgba(17, 19, 24, 0.45);
 }
-.sc-dialog > header {
+.sc-dialog > header,
+.sc-dialog > form > header {
   display: flex;
   align-items: center;
   gap: 12px;
   padding: 16px 18px 8px;
 }
-.sc-dialog > header h2 {
+.sc-dialog > header h2,
+.sc-dialog > form > header h2 {
   font: 700 18px/1.2 var(--sc-font-display);
   letter-spacing: -0.03em;
   margin: 0;
   flex: 1;
 }
-.sc-dialog > .sc-dialog-body {
+.sc-dialog > .sc-dialog-body,
+.sc-dialog > form > .sc-dialog-body {
   padding: 8px 18px 16px;
   display: flex;
   flex-direction: column;
   gap: 12px;
   overflow: auto;
 }
-.sc-dialog > footer {
+.sc-dialog > footer,
+.sc-dialog > form > footer {
   display: flex;
   justify-content: flex-end;
   gap: 8px;
