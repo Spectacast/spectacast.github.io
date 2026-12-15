@@ -15,16 +15,20 @@
 //   "start": "node src/main.ts --serve --port 4799",  // optional: started here, stopped at the end
 //   "base": "http://127.0.0.1:4799",
 //   "pages": [{ "name": "control", "path": "/" , "waitFor": "#langSeg" },
-//             { "name": "clock", "path": "/clock", "languageMenu": false }],  // follows the browser's language
-//   "ignoreConsole": ["regex of a console error that is expected"],
+//             { "name": "clock", "path": "/clock", "languageMenu": false },  // follows the browser's language
+//             { "name": "org", "path": "/", "click": "a[href^='#org/']" }],  // a click after loading
+//   "ignoreConsole": ["regex of a console error, or of an answer like '401 GET /api/me', that is expected"],
 //   "sameInEveryLanguage": ["OBS", "Zoom", "Spectacast"],  // words that are rightly not translated
 //   "ignoreText": ["^Spectacast Translator \\d"],          // regex of whole texts that may stay English
 //   "storage": { "pass.token": "check" },                  // localStorage set before each page loads
+//   "setup": "node scripts/page-check-setup.mjs",          // run once before start (seed data, sign in)
+//   "storageState": "page-check/state.json",              // cookies the setup saved (Playwright format);
+//                                                         // a page with "signedOut": true opens without them
 //   "out": "page-check"                                    // screenshots folder
 // }
 //
 // Copied into each module by design/sync.sh; change it in the design folder of the website repo.
-import { spawn } from 'node:child_process';
+import { execSync, spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -149,6 +153,8 @@ function wordy(text) {
 }
 
 const problems = [];
+if (config.setup)
+  execSync(config.setup, { stdio: 'inherit', env: { ...process.env, ...(config.env ?? {}) } });
 const server = await start();
 const browser = await chromium.launch();
 try {
@@ -161,6 +167,9 @@ try {
           colorScheme: theme,
           viewport: { width: 1440, height: 900 },
           locale: lang,
+          ...(config.storageState && !spec.signedOut
+            ? { storageState: resolve(config.storageState) }
+            : {}),
         });
         if (config.storage)
           await context.addInitScript(
@@ -173,8 +182,15 @@ try {
         const page = await context.newPage();
         const where = `${spec.name} ${lang} ${theme}`;
         page.on('pageerror', (e) => problems.push(`${where}: script error: ${e.message}`));
+        page.on('response', (r) => {
+          if (r.status() < 400) return;
+          const line = `${r.status()} ${r.request().method()} ${r.url().replace(config.base, '')}`;
+          if (!ignoreConsole.some((re) => re.test(line))) problems.push(`${where}: answer ${line}`);
+        });
         page.on('console', (m) => {
           if (m.type() !== 'error') return;
+          // A failed request is reported above with its address.
+          if (m.text().startsWith('Failed to load resource')) return;
           const text = m.text();
           if (!ignoreConsole.some((r) => r.test(text)))
             problems.push(`${where}: console error: ${text}`);
@@ -184,6 +200,11 @@ try {
           .goto(config.base + spec.path, { waitUntil: 'load', timeout: 20000 })
           .catch((e) => problems.push(`${where}: did not load: ${e.message}`));
         await page.waitForTimeout(spec.settle ?? 1200);
+        if (spec.click)
+          await page
+            .click(spec.click, { timeout: 5000 })
+            .then(() => page.waitForTimeout(spec.settle ?? 1200))
+            .catch(() => problems.push(`${where}: nothing to click at ${spec.click}`));
         if (spec.waitFor)
           await page
             .waitForSelector(spec.waitFor, { timeout: 10000 })
