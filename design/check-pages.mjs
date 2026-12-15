@@ -12,8 +12,10 @@
 //
 // config.json:
 // {
-//   "start": "node src/main.ts --serve --port 4799",  // optional: started here, stopped at the end
-//   "base": "http://127.0.0.1:4799",
+//   "start": "node src/main.ts --serve --port {port}", // optional: started here, stopped at the end
+//   "base": "http://127.0.0.1:{port}",                  // {port}: a free port picked for this run, so two
+//                                                       // runs on one machine never test each other's server
+//                                                       // (also filled in "setup" and "env"; PAGE_CHECK_PORT)
 //   "pages": [{ "name": "control", "path": "/" , "waitFor": "#langSeg" },
 //             { "name": "clock", "path": "/clock", "languageMenu": false },  // follows the browser's language
 //             { "name": "org", "path": "/", "click": "a[href^='#org/']" }],  // a click after loading
@@ -32,12 +34,14 @@
 import { execSync, spawn } from 'node:child_process';
 import { createRequire } from 'node:module';
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { createServer } from 'node:net';
 import { join, resolve } from 'node:path';
 
 const LANGUAGES = ['en', 'de', 'es', 'it'];
 const THEMES = ['light', 'dark'];
 const configPath = resolve(process.argv[2] ?? 'page-check.json');
 const config = JSON.parse(readFileSync(configPath, 'utf8'));
+await fillPort(config);
 const out = resolve(config.out ?? 'page-check');
 const ignoreConsole = (config.ignoreConsole ?? []).map((r) => new RegExp(r));
 const ignoreText = (config.ignoreText ?? []).map((r) => new RegExp(r));
@@ -83,9 +87,48 @@ try {
   process.exit(2);
 }
 
+/** A port nobody listens on now, from the system. */
+function freePort() {
+  return new Promise((done, fail) => {
+    const server = createServer();
+    server.on('error', fail);
+    server.listen(0, '127.0.0.1', () => {
+      const { port } = server.address();
+      server.close(() => done(port));
+    });
+  });
+}
+
+/** Puts one free port in place of {port} in start, base, setup and env (and in PAGE_CHECK_PORT). */
+async function fillPort(c) {
+  const all = JSON.stringify([c.start, c.base, c.setup, c.env]);
+  if (!all.includes('{port}')) return;
+  const port = String(await freePort());
+  const fill = (v) => (typeof v === 'string' ? v.replaceAll('{port}', port) : v);
+  c.start = fill(c.start);
+  c.base = fill(c.base);
+  c.setup = fill(c.setup);
+  c.env = Object.fromEntries(Object.entries(c.env ?? {}).map(([k, v]) => [k, fill(v)]));
+  c.env.PAGE_CHECK_PORT = port;
+}
+
+/** True when something answers at url now. */
+async function answers(url) {
+  try {
+    await fetch(url, { signal: AbortSignal.timeout(2000) });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 /** Starts the module's server and waits until base answers (30 s at most). */
 async function start() {
   if (!config.start) return null;
+  // Something else already on base (another run on this machine, a server left over) would be tested
+  // instead of ours: stop here rather than check the wrong server.
+  if (await answers(config.base))
+    throw new Error(`something already answers at ${config.base}: use "{port}" in start and base`);
   const child = spawn(config.start, {
     shell: true,
     detached: true,
@@ -97,12 +140,13 @@ async function start() {
   child.stderr.on('data', (d) => (log += d));
   for (let i = 0; i < 60; i++) {
     if (child.exitCode !== null) throw new Error(`server stopped at start:\n${log}`);
-    try {
-      await fetch(config.base);
+    if (await answers(config.base)) {
+      // Ours must still be running: a server that could not take the port has stopped by now.
+      await new Promise((r) => setTimeout(r, 300));
+      if (child.exitCode !== null) throw new Error(`server stopped at start:\n${log}`);
       return child;
-    } catch {
-      await new Promise((r) => setTimeout(r, 500));
     }
+    await new Promise((r) => setTimeout(r, 500));
   }
   stop(child);
   throw new Error(`server did not answer at ${config.base} within 30 s:\n${log}`);
