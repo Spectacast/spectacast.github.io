@@ -127,6 +127,16 @@ function visibleTexts() {
     const el = n.parentElement;
     if (!el || el.closest('script,style,noscript,template,[translate="no"],code,pre,kbd,.sc-mono'))
       continue;
+    // Text a page marks as English on purpose (lang="en" inside a page in another language, e.g. a
+    // driver's own help) is not a missing translation.
+    const marked = el.closest('[lang]');
+    if (
+      marked &&
+      marked !== document.documentElement &&
+      marked.lang.startsWith('en') &&
+      !document.documentElement.lang.startsWith('en')
+    )
+      continue;
     if (!el.checkVisibility?.({ checkOpacity: true, checkVisibilityCSS: true })) continue;
     const box = el.getBoundingClientRect();
     if (box.width === 0 || box.height === 0) continue;
