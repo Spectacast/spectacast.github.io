@@ -8,6 +8,7 @@ with every component in light, dark and console.
 |---|---|
 | `spectacast.css` | tokens (`--sc-*`), base (`class="sc"`), components (`sc-btn`, `sc-badge`, `sc-dot`, `sc-table` / `sc-table--wrap`, `sc-tile`, `sc-dialog`, `sc-toast`, `sc-stale`, forms, tabs, chips, meter) |
 | `apps.js` | the app switcher: a header button that lists the Spectacast web apps (Account, Pass, Program, door app) and the desktop downloads; EN/DE/ES/IT |
+| `icons.mjs` | the button icons: edit the list, run `node design/icons.mjs` to rewrite their block in spectacast.css |
 | `tokens.json` | the same values for native code (Mic Android/iOS, Meet and Mic desktop) |
 | `fonts/` | Inter, Inter Tight, JetBrains Mono (latin + latin-ext, variable, SIL OFL) |
 | `guide.html` | brand guide and component sheet |
@@ -58,6 +59,8 @@ Chromium (`npm i --no-save playwright && npx playwright install --with-deps chro
 
 ## Changes
 
+- 0.1.7: button icons (`data-icon="save"` on `sc-btn`, `sc-tab`, `sc-chip`, `sc-header-link`; 40 line icons, list and generator in `icons.mjs`, drawn in the text colour with a 6px gap); `sc-savebar` (one sticky row: Save, Revert and one note slot that never adds a row).
+
 - 0.1.6: `check-pages.mjs`, the page check; `sc-dialog` styles its header, body and footer also inside a `<form method="dialog">` (Pass and Program dialogs had no padding).
 
 - 0.1.5: one app chrome everywhere: language and theme are menu buttons (`sc-menu`, `sc-menu--lang`, `sc-menu--theme`; `languageMenu()`, `themeSwitch()`, `wireMenus()` in apps.js) that keep their size however many languages there are; `--sc-page-x` (24px, 16px on phones) for header and page margins; `sc-header-tools` (right of the header, also on phones), `sc-header-link` (`sc-header-link--icon`: icon only on phones), `sc-header-who`, `sc-subnav` (sections row under the header), `sc-page` / `sc-page--narrow`, `sc-seg--sm` (Director); `apps.js` adds `contactLink()` (website contact form in the page's language) and `themeSwitch()` (the Auto / Light / Dark segment).
@@ -67,4 +70,4 @@ Chromium (`npm i --no-save playwright && npx playwright install --with-deps chro
 - 0.1.1: hover-only actions (`sc-row-actions`, `sc-overlay-actions`) are transparent, not hidden, so the keyboard reaches them.
 - 0.1.0: first version.
 
-Still built per page (candidates for later): row menu / popover, file picker, stepper, sticky save bar, expandable row.
+Still built per page (candidates for later): row menu / popover, file picker, stepper, expandable row.
